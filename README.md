@@ -6,7 +6,7 @@ This project reproduces and stress-tests the study by Gohl and Schrauth (2024), 
 
 ## What has been checked so far
 
-- **Published regressions.** 13 of the 57 regressions in the authors' archived tables (all of Table 1 and Table A.8) have been reproduced in Python from the authors' prepared daily data. Observation counts match exactly. Coefficients and district-clustered standard errors match to four decimal places.
+- **Published regressions.** All 57 regressions in the authors' archived tables have been reproduced from their prepared daily data, in three implementations: Python, pyfixest and R/fixest. Observation counts match exactly. All 62 reported coefficients and standard errors match to the four printed decimals. The Python and R estimates agree to within 1e-10, and pyfixest agrees with both on every coefficient. See [docs/replication.md](docs/replication.md).
 - **Public hourly data.** UBA's hourly data for two Berlin stations are about 99% complete for 2018–2022. This shows that the daily panel can be rebuilt from raw sources.
 - **PM10 and PM2.5.** The pollutant-specific estimates use different samples. On matched station-days, the two PM effects are statistically indistinguishable.
 
@@ -20,8 +20,25 @@ This project reproduces and stress-tests the study by Gohl and Schrauth (2024), 
 
 | Path | Contents |
 |---|---|
+| `src/nine_euro/` | Python package: fixed-effects estimator, the 57 specifications, archived-table parser. |
+| `R/` | Independent R/fixest implementation of the same 57 regressions. |
+| `tests/` | Checks against the archive and between implementations (`pytest`). |
+| `results/` | Estimates from each implementation. |
+| `docs/` | Replication notes. |
 | `pilot/` | Frozen first pilot: Python replication, UBA data audit, cached inputs with pinned hashes, and outputs. See [pilot/README.md](pilot/README.md). |
 | `third_party/gohl_schrauth_2024/` | The authors' Stata code and archived result tables, unchanged. Their `.dta` datasets are not redistributed here. Download them from Mendeley Data. |
+
+## Run the replication
+
+This needs Python 3.12 and the authors' `.dta` files from Mendeley in `third_party/gohl_schrauth_2024/dta/`. From the repository root in PowerShell:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pytest
+```
+
+The R implementation needs R 4.6 and is described in [docs/replication.md](docs/replication.md).
 
 ## Run the pilot
 
@@ -37,5 +54,5 @@ A successful run ends with two `PASS` lines.
 
 ## Credit and licences
 
-- **Gohl and Schrauth's replication package.** Niklas Gohl and Philipp Schrauth (2024), replication package, [Mendeley Data V1](https://doi.org/10.17632/hvk9hknxcm.1), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Their files in `third_party/` are unchanged. This project's changes are filtering, format conversion, extraction of the table targets, and a reimplementation in Python.
+- **Gohl and Schrauth's replication package.** Niklas Gohl and Philipp Schrauth (2024), replication package, [Mendeley Data V1](https://doi.org/10.17632/hvk9hknxcm.1), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Their files in `third_party/` are unchanged. This project's changes are filtering, format conversion, extraction of the table targets, and reimplementations in Python and R.
 - **UBA air-quality data.** Hourly data come from the German Environment Agency, "Umweltbundesamt mit Daten der Messnetze der Länder und des Bundes" ([data and API](https://luftdaten.umweltbundesamt.de/en), [terms of use](https://luftdaten.umweltbundesamt.de/en/disclaimer-privacy-policy-and-copyright)). This project reshapes and summarises them.
