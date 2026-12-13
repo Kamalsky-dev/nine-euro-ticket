@@ -1,0 +1,7 @@
+step,specification,estimate,std_error,nobs,n_clusters,omitted
+W3,working-paper Table 1 column 3,-0.0990739774331,0.023588099457,24279,106,
+A,working-paper specification (Table 1 column 4),-0.0647468630491,0.023434772856,24135,106,weekend
+A2,A without the school-holiday indicator,-0.0750393668916,0.0229907368992,24135,106,weekend
+B,A without school-holiday days,-0.0796503275539,0.0227517716511,21926,106,weekend ferien
+C,A with state-by-year and state-by-month fixed effects,-0.0629419723622,0.0209773230344,24135,106,june weekend
+D,B and C combined: journal specification,-0.0876666179842,0.0207479688258,21926,106,june weekend ferien
