@@ -17,3 +17,5 @@ scratch/
 _site/
 # Raw UBA downloads (pinned by data/uba_manifest.csv)
 data/raw/
+# Caches and panels rebuilt from the raw downloads
+data/derived/
