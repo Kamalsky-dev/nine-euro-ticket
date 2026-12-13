@@ -1,0 +1,17 @@
+# Local Python and editor files
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.idea/
+.vscode/
+.env
+.env.*
+# Original source archive and optional local comparison copy
+originals/
+*.dta
+*.zip
+# New downloads and builds should remain separate from the frozen pilot
+scratch/
+_site/
