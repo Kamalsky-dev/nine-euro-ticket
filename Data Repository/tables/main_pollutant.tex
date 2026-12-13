@@ -1,0 +1,19 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{6}{c}}
+\toprule
+                &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}&\multicolumn{1}{c}{(5)}&\multicolumn{1}{c}{(6)}\\
+                &\multicolumn{1}{c}{log(\pmm)}&\multicolumn{1}{c}{log(\pmmm)}&\multicolumn{1}{c}{log(\no)}&\multicolumn{1}{c}{\pmm}&\multicolumn{1}{c}{\pmmm}&\multicolumn{1}{c}{\no}\\
+\midrule
+Interaction     &  -0.1155\sym{***}&  -0.1536\sym{***}&  -0.1126\sym{***}&  -1.8278\sym{***}&  -1.1237\sym{***}&  -2.7949\sym{***}\\
+                & (0.0260)         & (0.0406)         & (0.0194)         & (0.4464)         & (0.3582)         & (0.6413)         \\
+\midrule
+Observations    &    18641         &    11476         &    21562         &    18641         &    11476         &    21562         \\
+Covariates      &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+Day of Week FE  &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+Year FE         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+Station FE      &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+\hline          &                  &                  &                  &                  &                  &                  \\
+\bottomrule
+\end{tabular}
+}

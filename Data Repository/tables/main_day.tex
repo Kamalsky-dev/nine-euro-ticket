@@ -1,0 +1,20 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{7}{c}}
+\toprule
+                    &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         &\multicolumn{1}{c}{(4)}         &\multicolumn{1}{c}{(5)}         &\multicolumn{1}{c}{(6)}         &\multicolumn{1}{c}{(7)}         \\
+\midrule
+Interaction         &     -0.0877\sym{***}&     -0.0833\sym{***}&     -0.0630\sym{***}&     -0.0089         &     -0.0125         &     -0.0230         &      0.0665\sym{**} \\
+                    &    (0.0207)         &    (0.0200)         &    (0.0157)         &    (0.0172)         &    (0.0170)         &    (0.0168)         &    (0.0314)         \\
+\midrule
+Covariates          &         Yes         &         Yes         &         Yes         &         Yes         &         Yes         &         Yes         &         Yes         \\
+Day of Week FE      &         Yes         &         Yes         &         Yes         &         Yes         &         Yes         &         Yes         &         Yes         \\
+Year FE             &         Yes         &         Yes         &         Yes         &         Yes         &         Yes         &         Yes         &         Yes         \\
+Station FE          &         Yes         &         Yes         &         Yes         &         Yes         &         Yes         &         Yes         &         Yes         \\
+\hline              &                     &                     &                     &                     &                     &                     &                     \\
+Observed Years      &    18,19,22         &    18,19,22         &    18,19,22         &       18,19         &       18,19         &       18,19         &    18,19,22         \\
+Included Months     &    May-June         &    May-July         &  May-August         &    May-June         &    May-July         &  May-August         &  August-Sep         \\
+Observations        &       21926         &       26485         &       30737         &       14523         &       17093         &       20413         &       15054         \\
+\bottomrule
+\end{tabular}
+}

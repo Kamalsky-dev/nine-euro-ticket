@@ -1,0 +1,20 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{3}{c}}
+\toprule
+                    &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
+\midrule
+Interaction         &     -0.1533\sym{***}&     -0.1242\sym{***}&     -0.0942\sym{***}\\
+                    &    (0.0064)         &    (0.0056)         &    (0.0042)         \\
+\midrule
+Covariates          &         Yes         &         Yes         &         Yes         \\
+Day of Week FE      &         Yes         &         Yes         &         Yes         \\
+Year FE             &         Yes         &         Yes         &         Yes         \\
+Station FE          &         Yes         &         Yes         &         Yes         \\
+\hline              &                     &                     &                     \\
+Observed Years      &    18,19,22         &    18,19,22         &    18,19,22         \\
+Included Months     &    May-June         &    May-July         &  May-August         \\
+Observations        &      559158         &      587818         &      778327         \\
+\bottomrule
+\end{tabular}
+}

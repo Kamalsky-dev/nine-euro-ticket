@@ -1,0 +1,19 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{9}{c}}
+\toprule
+                &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}&\multicolumn{1}{c}{(5)}&\multicolumn{1}{c}{(6)}&\multicolumn{1}{c}{(7)}&\multicolumn{1}{c}{(8)}&\multicolumn{1}{c}{(9)}\\
+                &\multicolumn{1}{c}{Core FUA}&\multicolumn{1}{c}{Non Core}&\multicolumn{1}{c}{FUA}&\multicolumn{1}{c}{Non FUA}&\multicolumn{1}{c}{High PT}&\multicolumn{1}{c}{Low PT}&\multicolumn{1}{c}{Weekend}&\multicolumn{1}{c}{Weekday}&\multicolumn{1}{c}{Background St.}\\
+\midrule
+Interaction     &  -0.1095\sym{***}&  -0.0062         &  -0.0985\sym{***}&  -0.0172         &  -0.1019\sym{**} &  -0.0836\sym{***}&   0.0101         &  -0.1244\sym{***}&  -0.0241\sym{**} \\
+                & (0.0208)         & (0.0441)         & (0.0206)         & (0.0690)         & (0.0418)         & (0.0242)         & (0.0391)         & (0.0218)         & (0.0113)         \\
+\midrule
+Covariates      &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+Day of Week FE  &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+Year FE         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+Station FE      &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+\hline          &                  &                  &                  &                  &                  &                  &                  &                  &                  \\
+Observations    &    18001         &     3925         &    19894         &     2032         &     5554         &    16372         &     6211         &    15715         &    42855         \\
+\bottomrule
+\end{tabular}
+}

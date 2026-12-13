@@ -1,0 +1,34 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{5}{c}}
+\toprule
+                &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}&\multicolumn{1}{c}{(5)}\\
+                &\multicolumn{1}{c}{Core FUA}&\multicolumn{1}{c}{FUA}&\multicolumn{1}{c}{High PT}&\multicolumn{1}{c}{Low PT}&\multicolumn{1}{c}{Weekend}\\
+\midrule
+Interaction     &  -0.0565\sym{*}  &  -0.0375         &  -0.0850\sym{***}&  -0.1268\sym{***}&  -0.1524\sym{***}\\
+                & (0.0293)         & (0.0315)         & (0.0214)         & (0.0221)         & (0.0147)         \\
+\addlinespace
+interheterofua\_core&  -0.0360         &                  &                  &                  &                  \\
+                & (0.0266)         &                  &                  &                  &                  \\
+\addlinespace
+interheterofua  &                  &  -0.0543\sym{*}  &                  &                  &                  \\
+                &                  & (0.0284)         &                  &                  &                  \\
+\addlinespace
+interheterohigh\_trans&                  &                  &  -0.0089         &                  &                  \\
+                &                  &                  & (0.0235)         &                  &                  \\
+\addlinespace
+interheteroweekend&                  &                  &                  &   0.1242\sym{***}&                  \\
+                &                  &                  &                  & (0.0191)         &                  \\
+\addlinespace
+interheterobackground&                  &                  &                  &                  &   0.1555\sym{***}\\
+                &                  &                  &                  &                  & (0.0117)         \\
+\midrule
+Covariates      &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+Day of Week FE  &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+Year FE         &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+Station FE      &      Yes         &      Yes         &      Yes         &      Yes         &      Yes         \\
+\hline          &                  &                  &                  &                  &                  \\
+Observations    &    21926         &    21926         &    21926         &    21926         &    64781         \\
+\bottomrule
+\end{tabular}
+}

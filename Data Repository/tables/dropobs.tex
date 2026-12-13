@@ -1,0 +1,18 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{3}{c}}
+\toprule
+                &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
+\midrule
+Interaction     &  -0.0877\sym{***}&  -0.0876\sym{***}&  -0.0829\sym{***}\\
+                & (0.0207)         & (0.0213)         & (0.0211)         \\
+\midrule
+Covariates      &      Yes         &      Yes         &      Yes         \\
+Year FE         &      Yes         &      Yes         &      Yes         \\
+Station FE      &      Yes         &      Yes         &      Yes         \\
+Day of Week FE  &      Yes         &      Yes         &      Yes         \\
+\hline          &                  &                  &                  \\
+Observations    &    21926         &    21660         &    21395         \\
+\bottomrule
+\end{tabular}
+}
