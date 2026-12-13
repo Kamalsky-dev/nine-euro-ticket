@@ -7,6 +7,7 @@ This project reproduces and stress-tests the study by Gohl and Schrauth (2024), 
 ## What has been checked so far
 
 - **Published regressions.** All 57 regressions in the authors' archived tables have been reproduced from their prepared daily data, in three implementations: Python, pyfixest and R/fixest. Observation counts match exactly. All 62 reported coefficients and standard errors match to the four printed decimals. The Python and R estimates agree to within 1e-10, and pyfixest agrees with both on every coefficient. See [docs/replication.md](docs/replication.md).
+- **Background stations.** The authors' two background-station estimates use the same station-days. They differ because the pooled model omits two terms of a triple difference and makes the covariate slopes common to both station types. In a pre-specified comparison of the same pollutant at both station types, NO₂ and PM also fell at background stations. The extra NO₂ decline at traffic stations is −0.039 (95% interval −0.093 to 0.015). See [docs/background_stations.md](docs/background_stations.md).
 - **Public hourly data.** UBA's hourly data for two Berlin stations are about 99% complete for 2018–2022. This shows that the daily panel can be rebuilt from raw sources.
 - **PM10 and PM2.5.** The pollutant-specific estimates use different samples. On matched station-days, the two PM effects are statistically indistinguishable.
 
@@ -24,7 +25,7 @@ This project reproduces and stress-tests the study by Gohl and Schrauth (2024), 
 | `R/` | Independent R/fixest implementation of the same 57 regressions. |
 | `tests/` | Checks against the archive and between implementations (`pytest`). |
 | `results/` | Estimates from each implementation. |
-| `docs/` | Replication notes, and a comparison of the 2022 working paper with the journal version. |
+| `docs/` | Replication notes, the working-paper comparison, and the background-station plan and results. |
 | `pilot/` | Frozen first pilot: Python replication, UBA data audit, cached inputs with pinned hashes, and outputs. See [pilot/README.md](pilot/README.md). |
 | `third_party/gohl_schrauth_2024/` | The authors' Stata code and archived result tables, unchanged. Their `.dta` datasets are not redistributed here. Download them from Mendeley Data. |
 
