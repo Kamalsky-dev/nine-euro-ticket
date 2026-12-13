@@ -15,3 +15,5 @@ originals/
 # New downloads and builds should remain separate from the frozen pilot
 scratch/
 _site/
+# Raw UBA downloads (pinned by data/uba_manifest.csv)
+data/raw/
