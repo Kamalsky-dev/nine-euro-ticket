@@ -1,0 +1,400 @@
+statid,station_name,kreis,year,included_days
+3,"Cottbus, Bahnhofstr.","      Cottbus, kreisfreie Stadt",2018,59
+3,"Cottbus, Bahnhofstr.","      Cottbus, kreisfreie Stadt",2019,50
+3,"Cottbus, Bahnhofstr.","      Cottbus, kreisfreie Stadt",2022,61
+4,"Frankfurt (Oder), Leipziger Str.","      Frankfurt (Oder), kreisfreie Stadt",2018,59
+4,"Frankfurt (Oder), Leipziger Str.","      Frankfurt (Oder), kreisfreie Stadt",2019,50
+4,"Frankfurt (Oder), Leipziger Str.","      Frankfurt (Oder), kreisfreie Stadt",2022,61
+6,"Brandenburg, Neuendorfer Str.","      Brandenburg an der Havel, kreisfreie Stadt",2018,59
+6,"Brandenburg, Neuendorfer Str.","      Brandenburg an der Havel, kreisfreie Stadt",2019,50
+6,"Brandenburg, Neuendorfer Str.","      Brandenburg an der Havel, kreisfreie Stadt",2022,60
+8,"Potsdam, Zeppelinstr.","      Potsdam, kreisfreie Stadt",2018,59
+8,"Potsdam, Zeppelinstr.","      Potsdam, kreisfreie Stadt",2019,50
+8,"Potsdam, Zeppelinstr.","      Potsdam, kreisfreie Stadt",2022,61
+10,"Eberswalde, Breite Strae","      Barnim, Landkreis",2018,59
+10,"Eberswalde, Breite Strae","      Barnim, Landkreis",2019,50
+10,"Eberswalde, Breite Strae","      Barnim, Landkreis",2022,61
+16,"Bernau, Lohmhlenstr.","      Barnim, Landkreis",2018,59
+16,"Bernau, Lohmhlenstr.","      Barnim, Landkreis",2019,50
+16,"Bernau, Lohmhlenstr.","      Barnim, Landkreis",2022,55
+17,"Potsdam, Grobeerenstr.","      Potsdam, kreisfreie Stadt",2018,59
+17,"Potsdam, Grobeerenstr.","      Potsdam, kreisfreie Stadt",2019,50
+17,"Potsdam, Grobeerenstr.","      Potsdam, kreisfreie Stadt",2022,61
+22,"Herzfelde, Hauptstr.","      Märkisch-Oderland, Landkreis",2018,59
+34,Berlin Schildhornstrae,  Berlin,2018,51
+34,Berlin Schildhornstrae,  Berlin,2019,48
+34,Berlin Schildhornstrae,  Berlin,2022,58
+36,Berlin Silbersteinstrae,  Berlin,2018,51
+36,Berlin Silbersteinstrae,  Berlin,2019,48
+36,Berlin Silbersteinstrae,  Berlin,2022,59
+37,Berlin Karl-Marx-Strae,  Berlin,2018,51
+37,Berlin Karl-Marx-Strae,  Berlin,2019,48
+38,Berlin Frankfurter Allee,  Berlin,2018,60
+38,Berlin Frankfurter Allee,  Berlin,2019,50
+38,Berlin Frankfurter Allee,  Berlin,2022,59
+40,Berlin Hardenbergplatz,  Berlin,2018,60
+40,Berlin Hardenbergplatz,  Berlin,2019,50
+40,Berlin Hardenbergplatz,  Berlin,2022,59
+42,Berlin Mariendorfer Damm,  Berlin,2018,51
+42,Berlin Mariendorfer Damm,  Berlin,2019,48
+42,Berlin Mariendorfer Damm,  Berlin,2022,59
+43,Berlin Leipziger Strae (MC),  Berlin,2022,59
+44,Berlin Karl-Marx-Strae II,  Berlin,2022,58
+66,Karlsruhe Reinhold-Frank-Strae,"      Karlsruhe, Stadtkreis",2018,48
+66,Karlsruhe Reinhold-Frank-Strae,"      Karlsruhe, Stadtkreis",2019,49
+66,Karlsruhe Reinhold-Frank-Strae,"      Karlsruhe, Stadtkreis",2022,48
+70,Mannheim Friedrichsring,"      Mannheim, Stadtkreis",2018,48
+70,Mannheim Friedrichsring,"      Mannheim, Stadtkreis",2019,49
+70,Mannheim Friedrichsring,"      Mannheim, Stadtkreis",2022,48
+71,Stuttgart Arnulf-Klett-Platz,"      Stuttgart, Landeshauptstadt, Stadtkreis",2018,48
+71,Stuttgart Arnulf-Klett-Platz,"      Stuttgart, Landeshauptstadt, Stadtkreis",2019,49
+71,Stuttgart Arnulf-Klett-Platz,"      Stuttgart, Landeshauptstadt, Stadtkreis",2022,48
+74,Stuttgart Hohenheimer Strae,"      Stuttgart, Landeshauptstadt, Stadtkreis",2018,48
+74,Stuttgart Hohenheimer Strae,"      Stuttgart, Landeshauptstadt, Stadtkreis",2019,49
+74,Stuttgart Hohenheimer Strae,"      Stuttgart, Landeshauptstadt, Stadtkreis",2022,48
+75,Ludwigsburg Friedrichstrae,"      Ludwigsburg, Landkreis",2018,48
+75,Ludwigsburg Friedrichstrae,"      Ludwigsburg, Landkreis",2019,49
+76,Stuttgart Am Neckartor,"      Stuttgart, Landeshauptstadt, Stadtkreis",2018,48
+76,Stuttgart Am Neckartor,"      Stuttgart, Landeshauptstadt, Stadtkreis",2019,49
+76,Stuttgart Am Neckartor,"      Stuttgart, Landeshauptstadt, Stadtkreis",2022,48
+77,Leonberg Grabenstrae,"      Böblingen, Landkreis",2018,48
+77,Leonberg Grabenstrae,"      Böblingen, Landkreis",2019,49
+77,Leonberg Grabenstrae,"      Böblingen, Landkreis",2022,48
+78,Freiburg Schwarzwaldstrae,"      Freiburg im Breisgau, Stadtkreis",2018,48
+78,Freiburg Schwarzwaldstrae,"      Freiburg im Breisgau, Stadtkreis",2019,49
+78,Freiburg Schwarzwaldstrae,"      Freiburg im Breisgau, Stadtkreis",2022,44
+79,Pfinztal Karlsruher Strae,"      Karlsruhe, Landkreis",2018,48
+79,Pfinztal Karlsruher Strae,"      Karlsruhe, Landkreis",2019,49
+79,Pfinztal Karlsruher Strae,"      Karlsruhe, Landkreis",2022,48
+80,Tbingen Mhlstrae,"      Tübingen, Landkreis",2018,48
+80,Tbingen Mhlstrae,"      Tübingen, Landkreis",2019,49
+80,Tbingen Mhlstrae,"      Tübingen, Landkreis",2022,48
+81,Reutlingen Lederstrae-Ost,"      Reutlingen, Landkreis",2018,48
+81,Reutlingen Lederstrae-Ost,"      Reutlingen, Landkreis",2019,49
+81,Reutlingen Lederstrae-Ost,"      Reutlingen, Landkreis",2022,48
+82,Heilbronn Weinsberger Strae-Ost,"      Heilbronn, Universitätsstadt, Stadtkreis",2018,48
+82,Heilbronn Weinsberger Strae-Ost,"      Heilbronn, Universitätsstadt, Stadtkreis",2019,49
+82,Heilbronn Weinsberger Strae-Ost,"      Heilbronn, Universitätsstadt, Stadtkreis",2022,48
+83,Schramberg Oberndorfer Strae,"      Rottweil, Landkreis",2018,34
+83,Schramberg Oberndorfer Strae,"      Rottweil, Landkreis",2019,49
+83,Schramberg Oberndorfer Strae,"      Rottweil, Landkreis",2022,48
+84,Ludwigsburg Schlossstrae,"      Ludwigsburg, Landkreis",2022,48
+85,Ansbach/Residenzstrae,      Ansbach,2018,48
+85,Ansbach/Residenzstrae,      Ansbach,2019,49
+85,Ansbach/Residenzstrae,      Ansbach,2022,48
+89,Augsburg/Knigsplatz,      Augsburg,2018,48
+89,Augsburg/Knigsplatz,      Augsburg,2019,49
+89,Augsburg/Knigsplatz,      Augsburg,2022,48
+94,Coburg/Lossaustrae,      Coburg,2018,48
+94,Coburg/Lossaustrae,      Coburg,2019,49
+94,Coburg/Lossaustrae,      Coburg,2022,48
+96,Ingolstadt/Rechbergstrae,      Ingolstadt,2018,48
+96,Ingolstadt/Rechbergstrae,      Ingolstadt,2019,49
+96,Ingolstadt/Rechbergstrae,      Ingolstadt,2022,47
+98,Kelheim/Regensburger Strae,"      Kelheim, Landkreis",2018,48
+98,Kelheim/Regensburger Strae,"      Kelheim, Landkreis",2019,49
+98,Kelheim/Regensburger Strae,"      Kelheim, Landkreis",2022,48
+102,Landshut/Podewilsstrae,      Landshut,2018,48
+102,Landshut/Podewilsstrae,      Landshut,2019,49
+102,Landshut/Podewilsstrae,      Landshut,2022,48
+103,Lindau (Bodensee)/Friedrichshafener Strae,"      Lindau (Bodensee), Landkreis",2018,48
+103,Lindau (Bodensee)/Friedrichshafener Strae,"      Lindau (Bodensee), Landkreis",2019,49
+103,Lindau (Bodensee)/Friedrichshafener Strae,"      Lindau (Bodensee), Landkreis",2022,48
+104,Mnchen/Stachus,"      München, Landeshauptstadt",2018,48
+104,Mnchen/Stachus,"      München, Landeshauptstadt",2019,49
+104,Mnchen/Stachus,"      München, Landeshauptstadt",2022,48
+109,Nrnberg/Bahnhof,      Nürnberg,2018,48
+109,Nrnberg/Bahnhof,      Nürnberg,2019,49
+109,Nrnberg/Bahnhof,      Nürnberg,2022,48
+110,Frth/Theresienstrae,      Fürth,2018,48
+110,Frth/Theresienstrae,      Fürth,2019,49
+110,Frth/Theresienstrae,      Fürth,2022,48
+113,Regensburg/Rathaus,      Regensburg,2018,48
+113,Regensburg/Rathaus,      Regensburg,2019,49
+113,Regensburg/Rathaus,      Regensburg,2022,48
+125,Augsburg/Karlstrae,      Augsburg,2018,48
+125,Augsburg/Karlstrae,      Augsburg,2019,49
+125,Augsburg/Karlstrae,      Augsburg,2022,48
+126,Bayreuth/Hohenzollernring,      Bayreuth,2018,48
+126,Bayreuth/Hohenzollernring,      Bayreuth,2019,49
+126,Bayreuth/Hohenzollernring,      Bayreuth,2022,48
+128,Mnchen/Landshuter Allee,"      München, Landeshauptstadt",2018,48
+128,Mnchen/Landshuter Allee,"      München, Landeshauptstadt",2019,49
+128,Mnchen/Landshuter Allee,"      München, Landeshauptstadt",2022,48
+130,Wrzburg/Stadtring Sd,      Würzburg,2018,48
+130,Wrzburg/Stadtring Sd,      Würzburg,2019,49
+130,Wrzburg/Stadtring Sd,      Würzburg,2022,48
+131,Nrnberg/Von-der-Tann-Strae,      Nürnberg,2018,48
+131,Nrnberg/Von-der-Tann-Strae,      Nürnberg,2019,49
+131,Nrnberg/Von-der-Tann-Strae,      Nürnberg,2022,48
+132,Oberaudorf/Inntal-Autobahn,"      Rosenheim, Landkreis",2018,48
+132,Oberaudorf/Inntal-Autobahn,"      Rosenheim, Landkreis",2019,49
+132,Oberaudorf/Inntal-Autobahn,"      Rosenheim, Landkreis",2022,48
+139,Ingolstadt/Mnchener Str.,      Ingolstadt,2022,48
+141,Passau/Angerstr.,      Passau,2022,48
+146,Bremen-Dobben,"      Bremen, kreisfreie Stadt",2018,57
+146,Bremen-Dobben,"      Bremen, kreisfreie Stadt",2019,59
+146,Bremen-Dobben,"      Bremen, kreisfreie Stadt",2022,59
+147,Bremerhaven-Cherbourger Strae,"      Bremerhaven, kreisfreie Stadt",2018,57
+147,Bremerhaven-Cherbourger Strae,"      Bremerhaven, kreisfreie Stadt",2019,59
+147,Bremerhaven-Cherbourger Strae,"      Bremerhaven, kreisfreie Stadt",2022,57
+162,Wiesbaden Ringkirche,"      Wiesbaden, Landeshauptstadt, kreisfreie Stadt",2018,53
+162,Wiesbaden Ringkirche,"      Wiesbaden, Landeshauptstadt, kreisfreie Stadt",2019,61
+162,Wiesbaden Ringkirche,"      Wiesbaden, Landeshauptstadt, kreisfreie Stadt",2022,61
+164,Darmstadt Hgelstrae,"      Darmstadt, kreisfreie Stadt",2018,55
+164,Darmstadt Hgelstrae,"      Darmstadt, kreisfreie Stadt",2019,61
+164,Darmstadt Hgelstrae,"      Darmstadt, kreisfreie Stadt",2022,59
+165,Frankfurt Friedberger Landstrae,"      Frankfurt am Main, kreisfreie Stadt",2018,55
+165,Frankfurt Friedberger Landstrae,"      Frankfurt am Main, kreisfreie Stadt",2019,61
+165,Frankfurt Friedberger Landstrae,"      Frankfurt am Main, kreisfreie Stadt",2022,61
+171,Kassel Fnffensterstrae,"      Kassel, kreisfreie Stadt",2018,55
+171,Kassel Fnffensterstrae,"      Kassel, kreisfreie Stadt",2019,61
+171,Kassel Fnffensterstrae,"      Kassel, kreisfreie Stadt",2022,61
+175,Fulda Petersberger Strae,"      Fulda, Landkreis",2018,55
+175,Fulda Petersberger Strae,"      Fulda, Landkreis",2019,61
+175,Fulda Petersberger Strae,"      Fulda, Landkreis",2022,61
+177,Gieen Westanlage,"      Gießen, Landkreis",2018,55
+177,Gieen Westanlage,"      Gießen, Landkreis",2019,61
+177,Gieen Westanlage,"      Gießen, Landkreis",2022,61
+178,Marburg Universittsstrae,"      Marburg-Biedenkopf, Landkreis",2018,55
+178,Marburg Universittsstrae,"      Marburg-Biedenkopf, Landkreis",2019,61
+178,Marburg Universittsstrae,"      Marburg-Biedenkopf, Landkreis",2022,61
+179,Heppenheim Lehrstrae,"      Bergstraße, Landkreis",2018,55
+179,Heppenheim Lehrstrae,"      Bergstraße, Landkreis",2019,61
+179,Heppenheim Lehrstrae,"      Bergstraße, Landkreis",2022,61
+180,Wiesbaden Schiersteiner Strae,"      Wiesbaden, Landeshauptstadt, kreisfreie Stadt",2018,55
+180,Wiesbaden Schiersteiner Strae,"      Wiesbaden, Landeshauptstadt, kreisfreie Stadt",2019,61
+180,Wiesbaden Schiersteiner Strae,"      Wiesbaden, Landeshauptstadt, kreisfreie Stadt",2022,61
+181,Offenbach Untere Grenzstrae,"      Offenbach am Main, kreisfreie Stadt",2018,55
+181,Offenbach Untere Grenzstrae,"      Offenbach am Main, kreisfreie Stadt",2019,61
+181,Offenbach Untere Grenzstrae,"      Offenbach am Main, kreisfreie Stadt",2022,61
+182,Limburg Schiede,"      Limburg-Weilburg, Landkreis",2018,41
+182,Limburg Schiede,"      Limburg-Weilburg, Landkreis",2019,61
+182,Limburg Schiede,"      Limburg-Weilburg, Landkreis",2022,61
+189,Hamburg Stresemannstrae,  Hamburg,2018,46
+189,Hamburg Stresemannstrae,  Hamburg,2019,51
+189,Hamburg Stresemannstrae,  Hamburg,2022,55
+194,Hamburg Kieler Strae,  Hamburg,2018,46
+194,Hamburg Kieler Strae,  Hamburg,2019,51
+194,Hamburg Kieler Strae,  Hamburg,2022,55
+195,Hamburg Habichtstrae,  Hamburg,2018,46
+195,Hamburg Habichtstrae,  Hamburg,2019,51
+195,Hamburg Habichtstrae,  Hamburg,2022,55
+196,Hamburg Max-Brauer-Allee II (Strae),  Hamburg,2018,46
+196,Hamburg Max-Brauer-Allee II (Strae),  Hamburg,2019,51
+196,Hamburg Max-Brauer-Allee II (Strae),  Hamburg,2022,55
+199,Neubrandenburg,"      Mecklenburgische Seenplatte, Landkreis",2018,59
+199,Neubrandenburg,"      Mecklenburgische Seenplatte, Landkreis",2019,59
+205,Rostock Am Strande,"      Rostock, Hanse- und Universitätsstadt, kreisfreie Stadt",2018,59
+205,Rostock Am Strande,"      Rostock, Hanse- und Universitätsstadt, kreisfreie Stadt",2019,59
+205,Rostock Am Strande,"      Rostock, Hanse- und Universitätsstadt, kreisfreie Stadt",2022,59
+207,Rostock-Holbeinplatz,"      Rostock, Hanse- und Universitätsstadt, kreisfreie Stadt",2018,59
+207,Rostock-Holbeinplatz,"      Rostock, Hanse- und Universitätsstadt, kreisfreie Stadt",2019,59
+207,Rostock-Holbeinplatz,"      Rostock, Hanse- und Universitätsstadt, kreisfreie Stadt",2022,59
+208,Schwerin-Obotritenring,"      Schwerin, Landeshauptstadt, kreisfreie Stadtk",2018,59
+208,Schwerin-Obotritenring,"      Schwerin, Landeshauptstadt, kreisfreie Stadtk",2019,59
+210,Stralsund-Knieperdamm,"      Vorpommern-Rügen, Landkreis",2018,59
+210,Stralsund-Knieperdamm,"      Vorpommern-Rügen, Landkreis",2019,59
+210,Stralsund-Knieperdamm,"      Vorpommern-Rügen, Landkreis",2022,59
+212,Wolgast-Oberwallstrae,"       Vorpommern-Greifswald, Landkreis",2022,49
+214,Neubrandenburg Woldegker Strae,"      Mecklenburgische Seenplatte, Landkreis",2019,59
+214,Neubrandenburg Woldegker Strae,"      Mecklenburgische Seenplatte, Landkreis",2022,58
+215,Schwerin Obotr. West,"      Schwerin, Landeshauptstadt, kreisfreie Stadtk",2022,57
+226,Hannover Verkehr,"      Region Hannover, Landkreis",2018,57
+226,Hannover Verkehr,"      Region Hannover, Landkreis",2019,59
+226,Hannover Verkehr,"      Region Hannover, Landkreis",2022,59
+235,Hildesheim Verkehr,"      Hildesheim, Landkreis",2019,59
+235,Hildesheim Verkehr,"      Hildesheim, Landkreis",2022,59
+236,Osnabrck-Verkehr,"      Osnabrück, kreisfreie Stadt",2018,57
+236,Osnabrck-Verkehr,"      Osnabrück, kreisfreie Stadt",2019,59
+236,Osnabrck-Verkehr,"      Osnabrück, kreisfreie Stadt",2022,59
+237,Gttingen-Verkehr,"      Göttingen, Landkreis",2018,57
+237,Gttingen-Verkehr,"      Göttingen, Landkreis",2019,59
+237,Gttingen-Verkehr,"      Göttingen, Landkreis",2022,59
+238,Barbis-Verkehr,"      Osterode am Harz, Landkreis",2018,56
+239,Braunschweig-Verkehr,"      Braunschweig, kreisfreie Stadt",2018,54
+239,Braunschweig-Verkehr,"      Braunschweig, kreisfreie Stadt",2019,57
+239,Braunschweig-Verkehr,"      Braunschweig, kreisfreie Stadt",2022,59
+241,Oldenburg Heiligengeistwall,"      Oldenburg (Oldenburg), kreisfreie Stadt",2018,57
+241,Oldenburg Heiligengeistwall,"      Oldenburg (Oldenburg), kreisfreie Stadt",2019,59
+241,Oldenburg Heiligengeistwall,"      Oldenburg (Oldenburg), kreisfreie Stadt",2022,59
+242,Wolfsburg Helinger Strae,"      Wolfsburg, kreisfreie Stadt",2018,57
+242,Wolfsburg Helinger Strae,"      Wolfsburg, kreisfreie Stadt",2019,59
+242,Wolfsburg Helinger Strae,"      Wolfsburg, kreisfreie Stadt",2022,59
+255,Essen-Ost Steeler Strae,"      Essen, kreisfreie Stadt",2018,56
+255,Essen-Ost Steeler Strae,"      Essen, kreisfreie Stadt",2019,59
+255,Essen-Ost Steeler Strae,"      Essen, kreisfreie Stadt",2022,57
+269,Dsseldorf Corneliusstrae,"      Düsseldorf, kreisfreie Stadt",2018,56
+269,Dsseldorf Corneliusstrae,"      Düsseldorf, kreisfreie Stadt",2019,59
+269,Dsseldorf Corneliusstrae,"      Düsseldorf, kreisfreie Stadt",2022,57
+273,Mnchengladbach Dsseldorfer Strae,"      Mönchengladbach, kreisfreie Stadt",2018,56
+274,Dortmund Steinstrae,"      Dortmund, kreisfreie Stadt",2018,56
+274,Dortmund Steinstrae,"      Dortmund, kreisfreie Stadt",2019,59
+275,Duisburg Kardinal-Galen-Strae,"      Duisburg, kreisfreie Stadt",2018,56
+275,Duisburg Kardinal-Galen-Strae,"      Duisburg, kreisfreie Stadt",2019,59
+275,Duisburg Kardinal-Galen-Strae,"      Duisburg, kreisfreie Stadt",2022,57
+277,Hagen Graf-von-Galen-Ring,"      Hagen, kreisfreie Stadt",2018,56
+277,Hagen Graf-von-Galen-Ring,"      Hagen, kreisfreie Stadt",2019,59
+277,Hagen Graf-von-Galen-Ring,"      Hagen, kreisfreie Stadt",2022,57
+278,Essen Gladbecker Strae,"      Essen, kreisfreie Stadt",2018,56
+278,Essen Gladbecker Strae,"      Essen, kreisfreie Stadt",2019,59
+278,Essen Gladbecker Strae,"      Essen, kreisfreie Stadt",2022,57
+279,Dortmund Brackeler Strae,"      Dortmund, kreisfreie Stadt",2018,56
+279,Dortmund Brackeler Strae,"      Dortmund, kreisfreie Stadt",2019,59
+279,Dortmund Brackeler Strae,"      Dortmund, kreisfreie Stadt",2022,57
+281,Oberhausen Mlheimer Strae 117,"      Oberhausen, kreisfreie Stadt",2018,56
+281,Oberhausen Mlheimer Strae 117,"      Oberhausen, kreisfreie Stadt",2019,59
+281,Oberhausen Mlheimer Strae 117,"      Oberhausen, kreisfreie Stadt",2022,57
+282,Wuppertal Gathe,"      Wuppertal, kreisfreie Stadt",2018,56
+282,Wuppertal Gathe,"      Wuppertal, kreisfreie Stadt",2019,59
+282,Wuppertal Gathe,"      Wuppertal, kreisfreie Stadt",2022,57
+283,Bielefeld Detmolder Strae,"      Bielefeld, kreisfreie Stadt",2018,56
+283,Bielefeld Detmolder Strae,"      Bielefeld, kreisfreie Stadt",2019,59
+283,Bielefeld Detmolder Strae,"      Bielefeld, kreisfreie Stadt",2022,57
+284,Solingen Konrad-Adenauer-Strae,"      Solingen, kreisfreie Stadt",2018,56
+284,Solingen Konrad-Adenauer-Strae,"      Solingen, kreisfreie Stadt",2019,59
+284,Solingen Konrad-Adenauer-Strae,"      Solingen, kreisfreie Stadt",2022,57
+285,Aachen Wilhelmstrae,      Städteregion Aachen (einschl. Stadt Aachen),2018,56
+285,Aachen Wilhelmstrae,      Städteregion Aachen (einschl. Stadt Aachen),2019,59
+285,Aachen Wilhelmstrae,      Städteregion Aachen (einschl. Stadt Aachen),2022,57
+286,Gelsenkirchen Kurt-Schumacher-Strae,"      Gelsenkirchen, kreisfreie Stadt",2018,54
+286,Gelsenkirchen Kurt-Schumacher-Strae,"      Gelsenkirchen, kreisfreie Stadt",2019,59
+286,Gelsenkirchen Kurt-Schumacher-Strae,"      Gelsenkirchen, kreisfreie Stadt",2022,57
+287,Kln Clevischer Ring,"      Köln, kreisfreie Stadt",2018,55
+287,Kln Clevischer Ring,"      Köln, kreisfreie Stadt",2019,59
+287,Kln Clevischer Ring,"      Köln, kreisfreie Stadt",2022,57
+288,Kln Turiner Strae,"      Köln, kreisfreie Stadt",2018,55
+288,Kln Turiner Strae,"      Köln, kreisfreie Stadt",2019,59
+288,Kln Turiner Strae,"      Köln, kreisfreie Stadt",2022,57
+290,Mnchengladbach Friedrich-Ebert-Strae,"      Mönchengladbach, kreisfreie Stadt",2018,56
+290,Mnchengladbach Friedrich-Ebert-Strae,"      Mönchengladbach, kreisfreie Stadt",2019,59
+290,Mnchengladbach Friedrich-Ebert-Strae,"      Mönchengladbach, kreisfreie Stadt",2022,57
+291,Mnster Weseler Strae,"      Münster, kreisfreie Stadt",2018,56
+291,Mnster Weseler Strae,"      Münster, kreisfreie Stadt",2019,59
+291,Mnster Weseler Strae,"      Münster, kreisfreie Stadt",2022,57
+292,Leverkusen Gustav-Heinemann-Strae,"      Leverkusen, kreisfreie Stadt",2018,56
+292,Leverkusen Gustav-Heinemann-Strae,"      Leverkusen, kreisfreie Stadt",2019,59
+292,Leverkusen Gustav-Heinemann-Strae,"      Leverkusen, kreisfreie Stadt",2022,57
+294,Gladbeck Goethestrae,"      Recklinghausen, Kreis",2018,56
+294,Gladbeck Goethestrae,"      Recklinghausen, Kreis",2019,59
+297,Bielefeld Herforder Strae,"      Bielefeld, kreisfreie Stadt",2018,56
+297,Bielefeld Herforder Strae,"      Bielefeld, kreisfreie Stadt",2019,59
+299,Oberhausen Duisburger Strae,"      Oberhausen, kreisfreie Stadt",2022,57
+304,Mainz-Parcusstrae,"      Mainz, kreisfreie Stadt",2018,56
+304,Mainz-Parcusstrae,"      Mainz, kreisfreie Stadt",2019,60
+304,Mainz-Parcusstrae,"      Mainz, kreisfreie Stadt",2022,61
+305,Mainz-Rheinallee,"      Mainz, kreisfreie Stadt",2018,56
+305,Mainz-Rheinallee,"      Mainz, kreisfreie Stadt",2019,60
+305,Mainz-Rheinallee,"      Mainz, kreisfreie Stadt",2022,61
+312,Trier-Ostallee,"      Trier, kreisfreie Stadt",2018,56
+312,Trier-Ostallee,"      Trier, kreisfreie Stadt",2019,60
+312,Trier-Ostallee,"      Trier, kreisfreie Stadt",2022,61
+315,Worms-Hagenstrae,"      Worms, kreisfreie Stadt",2018,56
+315,Worms-Hagenstrae,"      Worms, kreisfreie Stadt",2019,60
+315,Worms-Hagenstrae,"      Worms, kreisfreie Stadt",2022,61
+316,Koblenz-Friedrich-Ebert-Ring,"      Koblenz, kreisfreie Stadt",2018,56
+316,Koblenz-Friedrich-Ebert-Ring,"      Koblenz, kreisfreie Stadt",2019,60
+316,Koblenz-Friedrich-Ebert-Ring,"      Koblenz, kreisfreie Stadt",2022,55
+318,Frankenthal-Europaring,"      Frankenthal (Pfalz), kreisfreie Stadt",2018,56
+318,Frankenthal-Europaring,"      Frankenthal (Pfalz), kreisfreie Stadt",2019,59
+318,Frankenthal-Europaring,"      Frankenthal (Pfalz), kreisfreie Stadt",2022,61
+320,Ludwigshafen-Heinigstrae,"      Ludwigshafen am Rhein, kreisfreie Stadt",2018,56
+320,Ludwigshafen-Heinigstrae,"      Ludwigshafen am Rhein, kreisfreie Stadt",2019,60
+320,Ludwigshafen-Heinigstrae,"      Ludwigshafen am Rhein, kreisfreie Stadt",2022,61
+321,Koblenz-Hohenfelder Strae,"      Koblenz, kreisfreie Stadt",2018,56
+321,Koblenz-Hohenfelder Strae,"      Koblenz, kreisfreie Stadt",2019,60
+321,Koblenz-Hohenfelder Strae,"      Koblenz, kreisfreie Stadt",2022,61
+322,Neuwied-Hermannstrae,"      Neuwied, Landkreis",2018,56
+322,Neuwied-Hermannstrae,"      Neuwied, Landkreis",2019,60
+322,Neuwied-Hermannstrae,"      Neuwied, Landkreis",2022,61
+331,Flensburg,"      Flensburg, kreisfreie Stadt",2018,59
+331,Flensburg,"      Flensburg, kreisfreie Stadt",2019,59
+331,Flensburg,"      Flensburg, kreisfreie Stadt",2022,58
+333,Itzehoe Lindenstr.,"      Steinburg, Landkreis",2018,59
+333,Itzehoe Lindenstr.,"      Steinburg, Landkreis",2019,59
+334,Kiel-Bahnhofstr. Verk.,"      Kiel, Landeshauptstadt, kreisfreie Stadt",2018,59
+334,Kiel-Bahnhofstr. Verk.,"      Kiel, Landeshauptstadt, kreisfreie Stadt",2019,59
+334,Kiel-Bahnhofstr. Verk.,"      Kiel, Landeshauptstadt, kreisfreie Stadt",2022,58
+335,Norderstedt,"      Segeberg, Landkreis",2018,59
+335,Norderstedt,"      Segeberg, Landkreis",2019,59
+335,Norderstedt,"      Segeberg, Landkreis",2022,58
+337,Kiel-Theodor-Heuss-Ring,"      Kiel, Landeshauptstadt, kreisfreie Stadt",2018,59
+337,Kiel-Theodor-Heuss-Ring,"      Kiel, Landeshauptstadt, kreisfreie Stadt",2019,59
+337,Kiel-Theodor-Heuss-Ring,"      Kiel, Landeshauptstadt, kreisfreie Stadt",2022,58
+338,Lbeck Moislinger Allee,"      Lübeck, Hansestadt, kreisfreie Stadt",2018,59
+338,Lbeck Moislinger Allee,"      Lübeck, Hansestadt, kreisfreie Stadt",2019,59
+338,Lbeck Moislinger Allee,"      Lübeck, Hansestadt, kreisfreie Stadt",2022,58
+339,Lbeck Fackenburger Allee,"      Lübeck, Hansestadt, kreisfreie Stadt",2018,59
+339,Lbeck Fackenburger Allee,"      Lübeck, Hansestadt, kreisfreie Stadt",2019,59
+339,Lbeck Fackenburger Allee,"      Lübeck, Hansestadt, kreisfreie Stadt",2022,58
+351,Saarbrcken-Verkehr,"      Saarbrücken, Regionalverband",2018,52
+351,Saarbrcken-Verkehr,"      Saarbrücken, Regionalverband",2019,61
+351,Saarbrcken-Verkehr,"      Saarbrücken, Regionalverband",2022,56
+352,Ottweiler,"      Neunkirchen, Landkreis",2018,55
+352,Ottweiler,"      Neunkirchen, Landkreis",2019,61
+352,Ottweiler,"      Neunkirchen, Landkreis",2022,54
+355,Borna,"      Leipzig, Landkreis",2018,59
+355,Borna,"      Leipzig, Landkreis",2019,59
+355,Borna,"      Leipzig, Landkreis",2022,59
+358,Grlitz,"      Görlitz, Landkreis",2018,59
+358,Grlitz,"      Görlitz, Landkreis",2019,59
+358,Grlitz,"      Görlitz, Landkreis",2022,59
+360,Leipzig-Mitte,"      Leipzig, Stadt",2018,59
+360,Leipzig-Mitte,"      Leipzig, Stadt",2019,59
+360,Leipzig-Mitte,"      Leipzig, Stadt",2022,59
+367,Dresden-Nord,"      Dresden, Stadt",2018,59
+367,Dresden-Nord,"      Dresden, Stadt",2019,59
+367,Dresden-Nord,"      Dresden, Stadt",2022,59
+369,Plauen-Sd,      Vogtlandkreis,2018,59
+369,Plauen-Sd,      Vogtlandkreis,2019,59
+369,Plauen-Sd,      Vogtlandkreis,2022,57
+371,Leipzig Ltzner Str. ,"      Leipzig, Stadt",2018,59
+371,Leipzig Ltzner Str. ,"      Leipzig, Stadt",2019,59
+371,Leipzig Ltzner Str. ,"      Leipzig, Stadt",2022,59
+376,Chemnitz-Leipziger Str.,"      Chemnitz, Stadt",2018,59
+376,Chemnitz-Leipziger Str.,"      Chemnitz, Stadt",2019,59
+376,Chemnitz-Leipziger Str.,"      Chemnitz, Stadt",2022,59
+377,Dresden-Bergstr.,"      Dresden, Stadt",2018,59
+377,Dresden-Bergstr.,"      Dresden, Stadt",2019,59
+377,Dresden-Bergstr.,"      Dresden, Stadt",2022,59
+378,Zwickau-Werdauer Str.,"      Zwickau, Landkreis",2018,59
+378,Zwickau-Werdauer Str.,"      Zwickau, Landkreis",2019,59
+378,Zwickau-Werdauer Str.,"      Zwickau, Landkreis",2022,59
+391,Halle/Merseburger Strasse,"      Halle (Saale), kreisfreie Stadt",2018,48
+394,Dessau Albrechtsplatz,"      Dessau-Roßlau, kreisfreie Stadt",2018,48
+394,Dessau Albrechtsplatz,"      Dessau-Roßlau, kreisfreie Stadt",2019,57
+395,Wittenberg/Dessauer Strasse,"      Wittenberg, Landkreis",2018,48
+395,Wittenberg/Dessauer Strasse,"      Wittenberg, Landkreis",2019,57
+395,Wittenberg/Dessauer Strasse,"      Wittenberg, Landkreis",2022,54
+396,Aschersleben,      Salzlandkreis,2018,48
+396,Aschersleben,      Salzlandkreis,2019,57
+396,Aschersleben,      Salzlandkreis,2022,54
+398,Halle/Paracelsusstr.,"      Halle (Saale), kreisfreie Stadt",2018,48
+398,Halle/Paracelsusstr.,"      Halle (Saale), kreisfreie Stadt",2019,57
+398,Halle/Paracelsusstr.,"      Halle (Saale), kreisfreie Stadt",2022,54
+399,Magdeburg Schleinufer,"      Magdeburg, kreisfreie Stadt",2018,48
+399,Magdeburg Schleinufer,"      Magdeburg, kreisfreie Stadt",2019,57
+399,Magdeburg Schleinufer,"      Magdeburg, kreisfreie Stadt",2022,54
+403,Weienfels/Am Krug,      Burgenlandkreis,2018,48
+403,Weienfels/Am Krug,      Burgenlandkreis,2019,57
+403,Weienfels/Am Krug,      Burgenlandkreis,2022,54
+404,Magdeburg/Guericke-Stra.,"      Magdeburg, kreisfreie Stadt",2018,48
+404,Magdeburg/Guericke-Stra.,"      Magdeburg, kreisfreie Stadt",2019,57
+404,Magdeburg/Guericke-Stra.,"      Magdeburg, kreisfreie Stadt",2022,54
+405,Halle/Riebeckplatz,"      Halle (Saale), kreisfreie Stadt",2019,28
+405,Halle/Riebeckplatz,"      Halle (Saale), kreisfreie Stadt",2022,53
+406,Dessau/Rolau,"      Dessau-Roßlau, kreisfreie Stadt",2022,54
+419,Erfurt Bergstr.,"      Erfurt, kreisfreie Stadt",2018,59
+419,Erfurt Bergstr.,"      Erfurt, kreisfreie Stadt",2019,59
+419,Erfurt Bergstr.,"      Erfurt, kreisfreie Stadt",2022,59
+422,Suhl F.-Knig-Str,"      Suhl, kreisfreie Stadt",2018,59
+422,Suhl F.-Knig-Str,"      Suhl, kreisfreie Stadt",2019,59
+422,Suhl F.-Knig-Str,"      Suhl, kreisfreie Stadt",2022,59
+423,Erfurt Heinrichstr,"      Erfurt, kreisfreie Stadt",2019,59
+423,Erfurt Heinrichstr,"      Erfurt, kreisfreie Stadt",2022,59
+424,Weimar Steubenstr.,"      Weimar, kreisfreie Stadt",2018,59
+424,Weimar Steubenstr.,"      Weimar, kreisfreie Stadt",2019,59
+424,Weimar Steubenstr.,"      Weimar, kreisfreie Stadt",2022,59
+425,Mhlhausen Wanfrieder Str,      Unstrut-Hainich-Kreis,2018,59
+425,Mhlhausen Wanfrieder Str,      Unstrut-Hainich-Kreis,2019,59
+425,Mhlhausen Wanfrieder Str,      Unstrut-Hainich-Kreis,2022,59
