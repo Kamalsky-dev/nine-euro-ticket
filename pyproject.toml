@@ -1,0 +1,13 @@
+[project]
+name = "nine-euro"
+version = "0.1.0"
+description = "Replication and extension of Gohl & Schrauth (2024), the effect of Germany's 9-euro ticket on air quality"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+filterwarnings = [
+    # pyfixest reports regressors absorbed by the fixed effects, which Stata also omits
+    "ignore:.*collinear regressors? (was|were) dropped:UserWarning",
+]
