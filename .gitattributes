@@ -1,7 +1,7 @@
 # Hashed pilot inputs must stay byte-identical on every platform.
 # baseline_inputs.csv records their SHA-256; line-ending conversion would break the check.
-raw/** -text
-reference/** -text
+pilot/raw/** -text
+pilot/reference/** -text
 *.gz binary
 *.dta binary
 *.pdf binary

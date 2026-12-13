@@ -1,18 +1,18 @@
-# Germany’s €9 ticket | Replication and data checks
+# Pilot: replication and data checks (frozen)
 
-Start with [PROJECT.md](PROJECT.md) for context and the next experiment. Open **Findings.html** for the results. The two scripts below work independently. All inputs needed for an offline run are included. This is a feasibility study for a research portfolio. It does not estimate individual travel choices.
+This folder holds the project's first pilot. Its code, inputs and outputs are kept unchanged as a baseline. See the repository [README](../README.md) for the project context. Open **Findings.html** for the pilot's static summary. The two scripts below work independently. All inputs needed for an offline run are included. The pilot does not estimate individual travel choices.
 
 ## Reproduce the checks
 
-In the configured Windows folder, double-click **Run_Pilot.cmd**. For a fresh copy, unzip the folder and use Python 3.12 in a new environment. Run the following in PowerShell from the project directory.
+Double-click **Run_Pilot.cmd** in this folder. For a fresh setup, create the environment at the repository root with Python 3.12. Then run the pilot from the repository root in PowerShell:
 
 ```powershell
 py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe run_pilot.py
+.\.venv\Scripts\python.exe -m pip install -r pilot\requirements.txt
+.\.venv\Scripts\python.exe pilot\run_pilot.py
 ```
 
-The runner checks all 49 inputs using baseline_inputs.csv. It also compares the filtered dataset with originals/air_pollution.dta when that optional file is present. It runs audit.py and replicate.py in sequence. To run only one script, replace run_pilot.py above with its filename.
+The runner checks all 49 inputs using baseline_inputs.csv. It also compares the filtered dataset with originals/air_pollution.dta (inside this folder) when that optional file is present. It runs audit.py and replicate.py in sequence. To run only one script, replace pilot\run_pilot.py above with pilot\audit.py or pilot\replicate.py.
 
 The scripts overwrite their own result CSVs. Findings.html is a static summary of the included run. When changing a specification, read the new CSVs directly.
 
