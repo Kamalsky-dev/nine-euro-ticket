@@ -1,0 +1,4 @@
+pollutant,possible_hours,berlin_paired_hours,berlin_paired_pct,screened_cities
+PM10,35064,34759,99.13,41
+NO2,35064,34678,98.899,44
+PM2.5,35064,34764,99.144,16

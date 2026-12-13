@@ -1,0 +1,25 @@
+year,code,station,type,pollutant,expected,observed,missing,percent_present
+2019,DEBE065,Berlin Frankfurter Allee,traffic,PM10,8760,8733,27,99.692
+2019,DEBE065,Berlin Frankfurter Allee,traffic,NO2,8760,8723,37,99.578
+2019,DEBE065,Berlin Frankfurter Allee,traffic,PM2.5,8760,8728,32,99.635
+2019,DEBE034,Berlin Neukölln,background,PM10,8760,8685,75,99.144
+2019,DEBE034,Berlin Neukölln,background,NO2,8760,8676,84,99.041
+2019,DEBE034,Berlin Neukölln,background,PM2.5,8760,8684,76,99.132
+2020,DEBE065,Berlin Frankfurter Allee,traffic,PM10,8784,8671,113,98.714
+2020,DEBE065,Berlin Frankfurter Allee,traffic,NO2,8784,8752,32,99.636
+2020,DEBE065,Berlin Frankfurter Allee,traffic,PM2.5,8784,8671,113,98.714
+2020,DEBE034,Berlin Neukölln,background,PM10,8784,8776,8,99.909
+2020,DEBE034,Berlin Neukölln,background,NO2,8784,8739,45,99.488
+2020,DEBE034,Berlin Neukölln,background,PM2.5,8784,8776,8,99.909
+2021,DEBE065,Berlin Frankfurter Allee,traffic,PM10,8760,8736,24,99.726
+2021,DEBE065,Berlin Frankfurter Allee,traffic,NO2,8760,8736,24,99.726
+2021,DEBE065,Berlin Frankfurter Allee,traffic,PM2.5,8760,8736,24,99.726
+2021,DEBE034,Berlin Neukölln,background,PM10,8760,8725,35,99.6
+2021,DEBE034,Berlin Neukölln,background,NO2,8760,8633,127,98.55
+2021,DEBE034,Berlin Neukölln,background,PM2.5,8760,8725,35,99.6
+2022,DEBE065,Berlin Frankfurter Allee,traffic,PM10,8760,8744,16,99.817
+2022,DEBE065,Berlin Frankfurter Allee,traffic,NO2,8760,8736,24,99.726
+2022,DEBE065,Berlin Frankfurter Allee,traffic,PM2.5,8760,8754,6,99.932
+2022,DEBE034,Berlin Neukölln,background,PM10,8760,8742,18,99.795
+2022,DEBE034,Berlin Neukölln,background,NO2,8760,8735,25,99.715
+2022,DEBE034,Berlin Neukölln,background,PM2.5,8760,8753,7,99.92
