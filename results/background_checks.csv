@@ -1,0 +1,18 @@
+check,station_type,value,n
+"index equals min(100, max of sub-indices)",traffic,1,108520
+share of May-June days set by no2,traffic,0.423105436573,24280
+share of May-June days set by pm10,traffic,0.388838550247,24280
+share of May-June days set by pm25,traffic,0.188014827018,24280
+"index equals min(100, max of sub-indices)",background,1,214727
+share of May-June days set by o3,background,0.785806532245,48008
+share of May-June days set by pm10,background,0.113272787869,48008
+share of May-June days set by pm25,background,0.0731544742543,48008
+share of May-June days set by no2,background,0.0277453757707,48008
+"non-missing lnno2day, May-June, no school holidays",traffic,21695,22069
+"non-missing lnpm10day, May-June, no school holidays",traffic,18761,22069
+"non-missing lnpm25day, May-June, no school holidays",traffic,11568,22069
+"non-missing lno3day, May-June, no school holidays",traffic,1789,22069
+"non-missing lnno2day, May-June, no school holidays",background,41874,43694
+"non-missing lnpm10day, May-June, no school holidays",background,36997,43694
+"non-missing lnpm25day, May-June, no school holidays",background,21738,43694
+"non-missing lno3day, May-June, no school holidays",background,38445,43694

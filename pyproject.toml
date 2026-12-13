@@ -10,4 +10,5 @@ testpaths = ["tests"]
 filterwarnings = [
     # pyfixest reports regressors absorbed by the fixed effects, which Stata also omits
     "ignore:.*collinear regressors? (was|were) dropped:UserWarning",
+    "ignore:Dropped [0-9]+ rows? in singleton:UserWarning",
 ]

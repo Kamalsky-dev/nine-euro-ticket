@@ -30,6 +30,7 @@ class Fit:
     coef: dict[str, float]
     se: dict[str, float]
     se_raw: dict[str, float]       # sandwich SE before the small-sample factor
+    vcov: pd.DataFrame             # covariance of the kept coefficients, with the small-sample factor
     nobs: int
     n_clusters: int | None
     k: int
@@ -148,5 +149,6 @@ def fit(df: pd.DataFrame, outcome: str, regressors: list[str], fes: list[tuple[s
     se = se_raw * np.sqrt(factor)
     return Fit(
         coef=dict(zip(names, beta)), se=dict(zip(names, se)), se_raw=dict(zip(names, se_raw)),
+        vcov=pd.DataFrame(sandwich * factor, index=names, columns=names),
         nobs=n, n_clusters=g, k=k, omitted=omitted, sample=df if keep_sample else None,
     )
