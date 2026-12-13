@@ -24,7 +24,7 @@ This project reproduces and stress-tests the study by Gohl and Schrauth (2024), 
 | `R/` | Independent R/fixest implementation of the same 57 regressions. |
 | `tests/` | Checks against the archive and between implementations (`pytest`). |
 | `results/` | Estimates from each implementation. |
-| `docs/` | Replication notes. |
+| `docs/` | Replication notes, and a comparison of the 2022 working paper with the journal version. |
 | `pilot/` | Frozen first pilot: Python replication, UBA data audit, cached inputs with pinned hashes, and outputs. See [pilot/README.md](pilot/README.md). |
 | `third_party/gohl_schrauth_2024/` | The authors' Stata code and archived result tables, unchanged. Their `.dta` datasets are not redistributed here. Download them from Mendeley Data. |
 

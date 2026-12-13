@@ -1,6 +1,6 @@
 # Reproducing the archived regressions
 
-This note documents how the 57 regressions in the replication package of Gohl and Schrauth (2024) were reproduced from the authors' prepared daily data. Their package ([Mendeley Data, doi:10.17632/hvk9hknxcm.1](https://doi.org/10.17632/hvk9hknxcm.1)) contains the Stata code (`Tables.do`) and the 11 result tables it writes. Each regression here mirrors one in `Tables.do`.
+This note documents how the 57 regressions in the replication package of Gohl and Schrauth (2024) were reproduced from the authors' prepared daily data. Their package ([Mendeley Data, doi:10.17632/hvk9hknxcm.1](https://doi.org/10.17632/hvk9hknxcm.1)) contains the Stata code (`Tables.do`) and the 11 result tables it writes. Each regression here mirrors one in `Tables.do`. How the journal version differs from the 2022 working paper is set out in [wp_vs_jue.md](wp_vs_jue.md).
 
 ## Result
 
