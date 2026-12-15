@@ -9,6 +9,8 @@ Steps, as fixed in the plan:
    candidate is penalised both for values the archive lacks and for values it misses.
 4. Select, per variable, the candidate with the highest share (ties: smaller median absolute
    difference); accept the variable if the share is at least 95%.
+   Break the non-matching station-days down by year, month and station (and, descriptively, by state
+   network), and list the requests for which UBA returned no data.
 5. Resolve the five stations matched only to candidates (accepted if one candidate reaches 90%).
 6. Rebuild the sub-indices and indices from the rebuilt daily maxima, and run checks R1-R3.
 
@@ -329,6 +331,57 @@ def index_agreement(chosen: dict, resolved: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def _tally(m: pd.DataFrame) -> pd.Series:
+    signed = m.value - m.archived
+    return pd.Series(dict(
+        station_days=len(m), matched=int(m.match.sum()), share=m.match.mean(),
+        archived_only=int((m.archived.notna() & m.value.isna()).sum()),
+        rebuilt_only=int((m.archived.isna() & m.value.notna()).sum()),
+        differ=int((m.archived.notna() & m.value.notna() & ~m.match).sum()),
+        median_absdiff=float(np.nanmedian(m.absdiff)) if m.absdiff.notna().any() else np.nan,
+        mean_signed_diff=float(np.nanmean(signed)) if signed.notna().any() else np.nan))
+
+
+def mismatches(chosen: dict) -> pd.DataFrame:
+    """Where the selected definitions fail to match, on the name-matched stations (plan: by station,
+    month and year). Levels: year; year x month; year x state network (the two letters after 'DE' in
+    the UBA code, a descriptive grouping not named in the plan); year x station, kept only where some
+    station-day does not match. 'differ' counts days with both values present but more than the
+    tolerance apart; 'archived_only' and 'rebuilt_only' count days with one value missing."""
+    codes = named_codes()
+    rows = []
+    for p in POLLUTANTS:
+        u = universe(p, codes)
+        for family, (pattern, _, _) in FAMILIES.items():
+            archived = pattern.format(p=p)
+            m = compare(u, archived, candidate_values(p, family)[chosen[archived]])
+            m = m[m.either].copy()
+            m["year"], m["month"] = m.date.dt.year, m.date.dt.month
+            m["network"] = m.uba_code.astype(str).str[2:4]
+            for level, keys in [("year", ["year"]), ("month", ["year", "month"]),
+                                ("network", ["year", "network"]), ("station", ["year", "statid", "uba_code"])]:
+                t = m.groupby(keys, observed=True)[["archived", "value", "absdiff", "match"]].apply(_tally).reset_index()
+                if level == "station":
+                    t = t[t.share < 1]
+                rows.append(t.assign(variable=archived, level=level))
+    out = pd.concat(rows, ignore_index=True)
+    first = ["variable", "level", "year", "month", "network", "statid", "uba_code"]
+    for c in first:
+        if c not in out:
+            out[c] = np.nan
+    for c in ["month", "statid", "station_days", "matched", "archived_only", "rebuilt_only", "differ"]:
+        out[c] = out[c].astype("Int64")
+    return out[first + [c for c in out.columns if c not in first]]
+
+
+def empty_responses() -> pd.DataFrame:
+    """Requests for which UBA returned no hourly value."""
+    from .uba_download import plan
+    man = pd.read_csv(MANIFEST)
+    e = plan().merge(man[["file", "n_values"]], on="file")
+    return e[e.n_values == 0].drop(columns="n_values").sort_values(["role", "uba_code", "year", "component"])
+
+
 def main() -> None:
     verify_manifest()
     scores, chosen = select()
@@ -336,6 +389,11 @@ def main() -> None:
     sel = scores[scores.selected].drop(columns="selected").assign(accepted=lambda x: x.share >= SHARE_VARIABLE)
     sel.to_csv(RESULTS / "rebuild_selected.csv", index=False, float_format="%.6g")
     print(sel[["variable", "window", "clock", "completeness", "share", "median_absdiff", "accepted"]].to_string(index=False))
+    miss = mismatches(chosen)
+    miss.to_csv(RESULTS / "rebuild_mismatches.csv", index=False, float_format="%.6g")
+    print(miss[miss.level == "year"][["variable", "year", "station_days", "share", "archived_only",
+                                      "rebuilt_only", "differ"]].to_string(index=False))
+    empty_responses().to_csv(RESULTS / "rebuild_empty_responses.csv", index=False)
     resolved = resolve(chosen)
     resolved.to_csv(RESULTS / "rebuild_stations.csv", index=False, float_format="%.6g")
     print(resolved[["statid", "station_name", "uba_code", "station_days", "share", "accepted"]].to_string(index=False))

@@ -1,0 +1,11 @@
+statid,station_name,uba_code,station_days,matched,share,median_absdiff,archived_only,rebuilt_only,passes,accepted
+36,Berlin Silbersteinstrae,DEBE063,7365,7363,0.999728,0.0653343,0,0,True,True
+36,Berlin Silbersteinstrae,DEBE127,7365,0,0,,7365,0,False,False
+36,Berlin Silbersteinstrae,DEBE108,7365,0,0,,7365,0,False,False
+42,Berlin Mariendorfer Damm,DEBE069,7362,7351,0.998506,0.0670837,0,0,True,True
+42,Berlin Mariendorfer Damm,DEBE119,7362,0,0,,7362,0,False,False
+42,Berlin Mariendorfer Damm,DEBE095,7362,0,0,,7362,0,False,False
+133,Bad Hindelang/Oberjoch,DEBY122,7292,6988,0.95831,0.0732591,0,2,True,True
+133,Bad Hindelang/Oberjoch,DEBY201,7290,0,0,,7290,0,False,False
+166,Linden/Leihgestern,DEHE042,4902,4900,0.999592,0.0672569,0,0,True,True
+306,Westpfalz-Waldmohr,DERP013,7353,7345,0.998912,0.0650239,0,3,True,True

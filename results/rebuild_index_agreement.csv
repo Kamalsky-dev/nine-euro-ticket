@@ -1,0 +1,3 @@
+index,archived,rebuilt,both,median_absdiff,share_within_1,share_within_2
+aqi,108501,108372,108372,0.1724,0.951666,0.978417
+aqiback,214732,213909,213909,0.125003,0.972657,0.983507

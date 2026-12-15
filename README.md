@@ -8,7 +8,7 @@ This project reproduces and stress-tests the study by Gohl and Schrauth (2024), 
 
 - **Published regressions.** All 57 regressions in the authors' archived tables have been reproduced from their prepared daily data, in three implementations: Python, pyfixest and R/fixest. Observation counts match exactly. All 62 reported coefficients and standard errors match to the four printed decimals. The Python and R estimates agree to within 1e-10, and pyfixest agrees with both on every coefficient. See [docs/replication.md](docs/replication.md).
 - **Background stations.** The authors' two background-station estimates use the same station-days. They differ because the pooled model omits two terms of a triple difference and makes the covariate slopes common to both station types. In a pre-specified comparison of the same pollutant at both station types, NO₂ and PM also fell at background stations. The extra NO₂ decline at traffic stations is −0.039 (95% interval −0.093 to 0.015). See [docs/background_stations.md](docs/background_stations.md).
-- **Public hourly data.** UBA's hourly data for two Berlin stations are about 99% complete for 2018–2022. This shows that the daily panel can be rebuilt from raw sources.
+- **Daily panel rebuilt from UBA hourly data.** The authors' daily values are daily maxima over 24 hours and means over the hours starting 5:00 to 19:00, on UBA's fixed-CET calendar day. Rebuilt this way, 2018 and 2019 match the archive on at least 98.7% of station-days. In 2022, UBA's current data differ from the archived values at some state networks, mostly for particulate matter. The headline estimate on the rebuilt index is −0.083 (SE 0.020), next to the archived −0.088 (0.021). See [docs/panel_rebuild.md](docs/panel_rebuild.md).
 - **PM10 and PM2.5.** The pollutant-specific estimates use different samples. On matched station-days, the two PM effects are statistically indistinguishable.
 
 ## How to read the results
@@ -21,11 +21,12 @@ This project reproduces and stress-tests the study by Gohl and Schrauth (2024), 
 
 | Path | Contents |
 |---|---|
-| `src/nine_euro/` | Python package: fixed-effects estimator, the 57 specifications, archived-table parser. |
+| `src/nine_euro/` | Python package: fixed-effects estimator, the 57 specifications, archived-table parser, background-station analysis, UBA download and panel rebuild. |
 | `R/` | Independent R/fixest implementation of the same 57 regressions. |
 | `tests/` | Checks against the archive and between implementations (`pytest`). |
-| `results/` | Estimates from each implementation. |
-| `docs/` | Replication notes, the working-paper comparison, and the background-station plan and results. |
+| `results/` | Estimates from each implementation, the station crosswalk, and the panel-rebuild comparisons. |
+| `docs/` | Replication notes, the working-paper comparison, and the plans and results for the background stations and the panel rebuild. |
+| `data/uba_manifest.csv` | Hashes and URLs of the downloaded UBA hourly data (the data themselves are not in Git). |
 | `pilot/` | Frozen first pilot: Python replication, UBA data audit, cached inputs with pinned hashes, and outputs. See [pilot/README.md](pilot/README.md). |
 | `third_party/gohl_schrauth_2024/` | The authors' Stata code and archived result tables, unchanged. Their `.dta` datasets are not redistributed here. Download them from Mendeley Data. |
 
@@ -40,6 +41,18 @@ py -3.12 -m venv .venv
 ```
 
 The R implementation needs R 4.6 and is described in [docs/replication.md](docs/replication.md).
+
+## Rebuild the daily panel
+
+The rebuild reads UBA's hourly data from `data/raw/uba/`, which is not in Git. `data/uba_manifest.csv` records the SHA-256 of every response used here, and the rebuild stops if a file does not match. To download the data again, move the manifest aside first; the downloader then writes a new one. UBA revises its data, so a new download can differ from the one used here, and comparing the two manifests shows which files changed. From the repository root in PowerShell:
+
+```powershell
+$env:PYTHONPATH = "src"
+.\.venv\Scripts\python.exe -m nine_euro.uba_download
+.\.venv\Scripts\python.exe -m nine_euro.rebuild
+```
+
+The download makes 3,560 requests and took about an hour and a half here.
 
 ## Run the pilot
 

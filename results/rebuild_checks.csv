@@ -1,0 +1,14 @@
+check,table,column,outcome,estimate,std_error,nobs
+archived index,main_day,1,aqi,-0.0876666,0.020748,21926
+R1 rebuilt index,main_day,1,aqi,-0.0827853,0.0201188,21908
+"R2 rebuilt index, CAQI grid throughout",main_day,1,aqi,-0.0836732,0.020045,21908
+"R3 rebuilt index, local time",main_day,1,aqi,-0.0869005,0.0207631,21909
+archived pollutant,main_pollutant,1,lnpm10day,-0.115506,0.0259521,18641
+archived pollutant,main_pollutant,2,lnpm25day,-0.15364,0.0406499,11476
+archived pollutant,main_pollutant,3,lnno2day,-0.112572,0.0194097,21562
+"rebuilt pollutant, selected clock (reference for R3)",main_pollutant,1,lnpm10day,-0.121107,0.0252736,18629
+"rebuilt pollutant, selected clock (reference for R3)",main_pollutant,2,lnpm25day,-0.136798,0.0397554,11423
+"rebuilt pollutant, selected clock (reference for R3)",main_pollutant,3,lnno2day,-0.111909,0.0192485,21539
+"R3 rebuilt pollutant, local time",main_pollutant,1,lnpm10day,-0.119803,0.0249348,18630
+"R3 rebuilt pollutant, local time",main_pollutant,2,lnpm25day,-0.133326,0.039253,11424
+"R3 rebuilt pollutant, local time",main_pollutant,3,lnno2day,-0.108356,0.0191149,21539

@@ -1,0 +1,13 @@
+variable,pollutant,family,window,clock,completeness,station_days,matched,share,median_absdiff,archived_only,rebuilt_only,accepted
+maxpm10,pm10,max,24h,cet,any,268910,238108,0.885456,0.285999,664,141,False
+pm10day,pm10,day,5-19,cet,any,268795,240083,0.893183,0.0618663,667,26,False
+pm10,pm10,mean24,24h,cet,any,268910,239938,0.892261,0.0498689,664,141,False
+maxo3,o3,max,24h,cet,any,195657,190379,0.973024,0.254692,1426,438,True
+o3day,o3,day,5-19,cet,any,195610,189774,0.970165,0.0531437,1429,391,True
+o3,o3,mean24,24h,cet,any,195657,189604,0.969063,0.0423622,1426,438,True
+maxno2,no2,max,24h,cet,any,308038,301303,0.978136,0.252998,1276,92,True
+no2day,no2,day,5-19,cet,any,307992,300914,0.977019,0.0533331,1281,46,True
+no2,no2,mean24,24h,cet,any,308038,300761,0.976376,0.0427426,1276,92,True
+maxpm25,pm25,max,24h,cet,any,163687,136505,0.833939,0.280001,892,2229,False
+pm25day,pm25,day,5-19,cet,any,163635,140526,0.858777,0.0658935,897,2177,False
+pm25,pm25,mean24,24h,cet,any,163687,140370,0.857551,0.0529165,892,2229,False
