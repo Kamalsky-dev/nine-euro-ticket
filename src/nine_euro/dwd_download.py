@@ -66,7 +66,7 @@ def listing_file(folder: str) -> str:
     return f"{folder}/historical_listing.html"
 
 
-def plan(listings: dict[str, bytes]) -> pd.DataFrame:
+def plan(listings: dict[str, bytes], period: tuple[str, str] = PERIOD) -> pd.DataFrame:
     """One row per station file to request, read from the directory listings."""
     rows = []
     for folder, (product, station_list, _) in COLLECTIONS.items():
@@ -78,7 +78,7 @@ def plan(listings: dict[str, bytes]) -> pd.DataFrame:
         pattern = re.compile(rf"tageswerte_{product}_(\d{{5}})_(\d{{8}})_(\d{{8}})_hist\.zip")
         for name, size in found.items():
             m = pattern.fullmatch(name)
-            if m and m.group(3) >= PERIOD[0] and m.group(2) <= PERIOD[1]:
+            if m and m.group(3) >= period[0] and m.group(2) <= period[1]:
                 rows.append(dict(folder=folder, name=name, station=m.group(1), bytes=int(size)))
     out = pd.DataFrame(rows)
     out["file"] = out.folder + "/" + out.name

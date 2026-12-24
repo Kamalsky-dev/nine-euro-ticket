@@ -10,6 +10,7 @@ This project reproduces and stress-tests the study by Gohl and Schrauth (2024), 
 - **Background stations.** The authors' two background-station estimates use the same station-days. They differ because the pooled model omits two terms of a triple difference and makes the covariate slopes common to both station types. In a pre-specified comparison of the same pollutant at both station types, NO₂ and PM also fell at background stations. The extra NO₂ decline at traffic stations is −0.039 (95% interval −0.093 to 0.015). See [docs/background_stations.md](docs/background_stations.md).
 - **Daily panel rebuilt from UBA hourly data.** The authors' daily values are daily maxima over 24 hours and means over the hours starting 5:00 to 19:00, on UBA's fixed-CET calendar day. Rebuilt this way, 2018 and 2019 match the archive on at least 98.7% of station-days. In 2022, UBA's current data differ from the archived values at some state networks, mostly for particulate matter. The headline estimate on the rebuilt index is −0.083 (SE 0.020), next to the archived −0.088 (0.021). See [docs/panel_rebuild.md](docs/panel_rebuild.md).
 - **Weather controls rebuilt from DWD data.** The matching rule in the authors' working paper, applied to public station data, reproduces 97.7–99.2% of the archived measurements. With both pollution and weather rebuilt, the headline estimate is −0.083 (SE 0.020). See [docs/weather_rebuild.md](docs/weather_rebuild.md).
+- **Robustness.** In a pre-specified set of 432 models per outcome, the estimate for the air quality index is not robust: the median is −0.026, and its sign depends on the control for fuel prices. The NO₂ estimate is negative in 98% of the models (median −0.074), but about half its size without fuel prices. Allowing for shocks shared by all stations on the same day widens both headline intervals to include zero. Flexible weather controls with double machine learning change less: −0.073 (0.021) for the index and −0.106 (0.019) for NO₂. See [docs/robustness.md](docs/robustness.md).
 - **PM10 and PM2.5.** The pollutant-specific estimates use different samples. On matched station-days, the two PM effects are statistically indistinguishable.
 
 ## How to read the results
@@ -22,12 +23,12 @@ This project reproduces and stress-tests the study by Gohl and Schrauth (2024), 
 
 | Path | Contents |
 |---|---|
-| `src/nine_euro/` | Python package: fixed-effects estimator, the 57 specifications, archived-table parser, background-station analysis, UBA and DWD downloads, panel and weather rebuilds. |
+| `src/nine_euro/` | Python package: fixed-effects estimator, the 57 specifications, archived-table parser, background-station analysis, data downloads, panel and weather rebuilds, robustness analysis, causal machine learning and figures. |
 | `R/` | Independent R/fixest implementation of the same 57 regressions. |
 | `tests/` | Checks against the archive and between implementations (`pytest`). |
-| `results/` | Estimates from each implementation, the station crosswalk, and the panel- and weather-rebuild comparisons. |
-| `docs/` | Replication notes, the working-paper comparison, and the plans and results for the background stations and the two rebuilds. |
-| `data/` | Hashes and URLs of the downloaded UBA and DWD data (the data themselves are not in Git). |
+| `results/` | Estimates from each implementation, the station crosswalk, the panel- and weather-rebuild comparisons, and the robustness and machine-learning estimates. |
+| `docs/` | Replication notes, the working-paper comparison, and the plans and results for the background stations, the two rebuilds and the robustness analysis, and the plan for the comparison with normal years. |
+| `data/` | Hashes and URLs of the downloaded data (the data themselves are not in Git). |
 | `pilot/` | Frozen first pilot: Python replication, UBA data audit, cached inputs with pinned hashes, and outputs. See [pilot/README.md](pilot/README.md). |
 | `third_party/gohl_schrauth_2024/` | The authors' Stata code and archived result tables, unchanged. Their `.dta` datasets are not redistributed here. Download them from Mendeley Data. |
 
@@ -60,6 +61,24 @@ The weather rebuild works the same way, from DWD's daily station files in `data/
 ```powershell
 .\.venv\Scripts\python.exe -m nine_euro.dwd_download
 .\.venv\Scripts\python.exe -m nine_euro.weather
+```
+
+## Run the robustness analysis
+
+This needs the authors' `.dta` files and both rebuilds above. It takes about five minutes:
+
+```powershell
+.\.venv\Scripts\python.exe -m nine_euro.robustness
+.\.venv\Scripts\python.exe -m nine_euro.causal_ml
+.\.venv\Scripts\python.exe -m nine_euro.figures
+```
+
+## Data for the comparison with normal years
+
+The comparison is planned in [docs/normal_years_plan.md](docs/normal_years_plan.md) and has not been run yet. Its data (2,764 files from the European Environment Agency, DWD, the Kultusministerkonferenz and the European Commission) are pinned by `data/normal_years_manifest.csv`:
+
+```powershell
+.\.venv\Scripts\python.exe -m nine_euro.normal_years_download
 ```
 
 ## Run the pilot
