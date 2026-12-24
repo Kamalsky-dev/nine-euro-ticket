@@ -9,6 +9,8 @@ before it as reference years; for 2022 the reference years are 2018 and 2019. No
 A-fuel: the same with one fuel-price slope per year.
 Comparison B: one weather-adjusted May-to-June change per year.
 S1-S4: sensitivity checks for the log index in comparison A.
+Not in the plan, added after the results were known: the traffic-minus-background comparison with fuel prices,
+and its reconciliation with the archive-based estimate in docs/background_stations.md (`reconcile`).
 
 Details the plan leaves open, fixed before any estimate was computed:
 - the plan's minimum of 30 traffic stations counts the stations in the estimation sample of a model. In
@@ -49,7 +51,8 @@ OUTCOMES = {"log index": "y_index", "log NO2": "y_no2", "log PM10": "y_pm10", "l
 DIFFERENCE = "log NO2, traffic minus background"
 CORPUS_CHRISTI = (5, 6, 7, 8, 9, 10, 14, 16)      # states where the archive marks it
 WHIT_SUNDAY = (12,)
-WORKERS = 6
+WORKERS = 8
+UNPLANNED = "not planned: A-fuel for the difference"
 
 
 # --- calendar --------------------------------------------------------------------------------
@@ -276,7 +279,8 @@ def specifications() -> list[dict]:
     out += [dict(comparison="S1 index without PM2.5", outcome="log index", y="y_index_no_pm25"),
             dict(comparison="S2 school holidays kept", **index, holidays="kept"),
             dict(comparison="S3 stations with 75% coverage", **index, balanced=True),
-            dict(comparison="S4 all other normal years", **index, all_years=True)]
+            dict(comparison="S4 all other normal years", **index, all_years=True),
+            dict(comparison=UNPLANNED, outcome=DIFFERENCE, y="y_no2", difference=True, fuel=True)]
     return out
 
 
@@ -351,6 +355,22 @@ def deviation(g: pd.DataFrame, trend: bool) -> dict:
                 trend_per_year=float(beta[1]) if trend else np.nan)
 
 
+# --- not in the plan ---------------------------------------------------------------------------
+
+def reconcile() -> pd.DataFrame:
+    """The archive-based DDD-S for log NO2 (docs/background_stations.md) with and without fuel prices."""
+    spec = next(s for s in background.part_b() if (s.model, s.outcome) == background.PRIMARY)
+    d, y, x = background.design(spec)
+    d["fuel_t"] = d.meanfuel * d.traffic
+    plain = [v for v in x if not v.startswith("fuel_")]
+    rows = []
+    for name, regressors in {"one slope per year and station type": x, "one slope for traffic stations, all years": [*plain, "fuel_t"],
+                             "none": plain}.items():
+        f = hdfe.fit(d, y, regressors, spec.fes, "kreis")
+        rows.append(dict(fuel_prices=name, **rb.interval(f.coef["treat_t"], f.se["treat_t"], f.n_clusters), nobs=f.nobs))
+    return pd.DataFrame(rows)
+
+
 # --- run ---------------------------------------------------------------------------------------
 
 def save(t: pd.DataFrame, name: str, show: bool = True) -> None:
@@ -384,10 +404,11 @@ def main() -> None:
         return
     tasks = [(s, year) for s in specifications() for year in TREATED]
     with ProcessPoolExecutor(WORKERS, initializer=_init, initargs=(d,)) as pool:
-        yearly = pool.map(estimate, tasks, chunksize=4)
+        yearly = pool.map(estimate, tasks, chunksize=1)
         pooled = pool.map(series, OUTCOMES.items())
         t, b = pd.DataFrame(yearly), pd.concat(pooled, ignore_index=True)
-    save(t, "estimates")
+    save(reconcile(), "reconcile")
+    save(t, "estimates", show=False)
     save(compare_years(t), "summary")
     save(b, "series")
     save(pd.DataFrame([deviation(g, trend) for _, g in b.groupby("outcome", sort=False) for trend in (False, True)]), "series_summary")

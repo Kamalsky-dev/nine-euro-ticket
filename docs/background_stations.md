@@ -59,7 +59,7 @@ DDD-F's traffic effects reproduce the archived coefficients for the three pollut
 
 **How to read this:**
 - **Background declines.** At background stations, NO₂, PM10 and PM2.5 fell in June 2022 relative to May, against the 2018–2019 pattern (DDD-F), and all three intervals exclude zero. The index fell less at background stations (−0.024). That is consistent with the index there mostly tracking ozone, which this plan did not estimate.
-- **NO₂ at traffic stations.** The decline is larger at traffic stations than at background stations: −0.056 [−0.105, −0.006] in DDD-F. The state-day comparison (DDD-S), the pre-specified primary estimate, gives −0.039 with an interval that includes zero. Its placebo is close to zero.
+- **NO₂ at traffic stations.** The decline is larger at traffic stations than at background stations: −0.056 [−0.105, −0.006] in DDD-F. The state-day comparison (DDD-S), the pre-specified primary estimate, gives −0.039 with an interval that includes zero. Its placebo is close to zero. Like the main estimate, it depends on the control for fuel prices: without them it is −0.090 ([normal_years.md](normal_years.md), added later).
 - **PM.** The differences are not distinguishable from zero in either specification. The placebo estimates are larger in absolute value than the DDD-S estimates, so these comparisons carry little information.
 
 ## What this does and does not show

@@ -87,7 +87,7 @@ The two cluster counts for districts are for the index and for NO₂.
 
 - **Why the date matters.** The ticket started everywhere on the same day, and weather and pollution episodes reach many stations at once. Two stations on the same day are therefore not independent observations. District clustering does not allow for this.
 - **Few weeks.** Only five calendar weeks fall in June 2022, so the week-clustered standard errors may themselves be too small.
-- **What clustering cannot show.** None of these standard errors measures how much the May-to-June change varies from one year to another. That is the subject of the comparison with [normal years](normal_years_plan.md).
+- **What clustering cannot show.** None of these standard errors measures how much the May-to-June change varies from one year to another. That is the subject of the comparison with [normal years](normal_years.md).
 
 ## Part 3: one change at a time
 

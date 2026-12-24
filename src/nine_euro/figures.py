@@ -109,10 +109,34 @@ def weekly_path() -> None:
     save(fig, "weekly_path")
 
 
+def normal_years() -> None:
+    """The same model with every year as the treatment year: without and with fuel prices."""
+    t = pd.read_csv(RESULTS / "normal_years_estimates.csv")
+    fig, axes = plt.subplots(2, 2, figsize=(9, 5.6), sharex=True, sharey="row", layout="constrained")
+    for row, (comparison, label) in zip(axes, [("A", "without fuel prices"), ("A-fuel", "with fuel prices")]):
+        for ax, outcome, title in zip(row, ["log index", "log NO2"], ["Air quality index", "NO₂"]):
+            g = t[(t.comparison == comparison) & (t.outcome == outcome)].reset_index(drop=True)
+            now = g[g.year == 2022].iloc[0]
+            ax.axhline(0, color=INK, lw=0.8)
+            ax.axhline(now.estimate, color=BLUE, lw=0.9, ls=(0, (4, 3)), zorder=1)
+            for part, color, name in [(g[g.year != 2022], "#8c8c8c", "years without a ticket"), (g[g.year == 2022], BLUE, "2022")]:
+                ax.vlines(part.year, part.ci_low, part.ci_high, color=color, lw=2)
+                ax.scatter(part.year, part.estimate, s=36, color=color, zorder=3, edgecolors="white", linewidths=1, label=name)
+            ax.set_title(f"{title}, {label}")
+            ax.set_xticks([2007, 2010, 2013, 2016, 2019, 2022])
+            ax.grid(axis="y", color=GRID, lw=0.6)
+            ax.set_axisbelow(True)
+            percent(ax)
+    axes[0, 0].legend(frameon=False, fontsize=8, loc="upper right", ncols=2)
+    fig.supylabel("Change in June of the year shown (100 × log points)", fontsize=9)
+    save(fig, "normal_years")
+
+
 def main() -> None:
     curve()
     clustering()
     weekly_path()
+    normal_years()
 
 
 if __name__ == "__main__":

@@ -96,7 +96,7 @@ def absorbed_dof(groups: list[np.ndarray]) -> int:
             block = np.bincount(ga * nb + gb, minlength=na * nb).reshape(na, nb).astype(float)
             gram[offsets[a]:offsets[a + 1], offsets[b]:offsets[b + 1]] = block
             gram[offsets[b]:offsets[b + 1], offsets[a]:offsets[a + 1]] = block.T
-    return int(np.linalg.matrix_rank(gram))
+    return int(np.linalg.matrix_rank(gram, hermitian=True))      # symmetric: eigenvalues instead of an SVD
 
 
 def nested(fe_ids: np.ndarray, cluster_ids: np.ndarray) -> bool:

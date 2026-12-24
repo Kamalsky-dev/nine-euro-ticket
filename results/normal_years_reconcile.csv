@@ -1,0 +1,4 @@
+fuel_prices,estimate,std_error,ci_low,ci_high,nobs
+one slope per year and station type,-0.038981955,0.027577082,-0.093326978,0.015363067,62590
+"one slope for traffic stations, all years",-0.053477539,0.019698041,-0.092295661,-0.014659418,62590
+none,-0.09041492,0.014877224,-0.11973285,-0.061096986,62590
