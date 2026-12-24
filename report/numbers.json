@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-24",
+ "headline": {
+  "index": "−0.088",
+  "se": "0.021",
+  "percent": "8%",
+  "no2": "−0.113",
+  "no2_percent": "11%"
+ },
+ "replication": {
+  "regressions": 57,
+  "coefficients": 62,
+  "observations": "21,926",
+  "districts": 106,
+  "match_early": "98.7%",
+  "match_late_low": "62%",
+  "match_late_high": "94%",
+  "weather_low": "97.7%",
+  "weather_high": "99.2%"
+ },
+ "choices": [
+  [
+   "Published model",
+   "−0.088 (0.021)",
+   "−0.113 (0.019)"
+  ],
+  [
+   "Pollution and weather rebuilt from raw data",
+   "−0.083 (0.020)",
+   "−0.111 (0.019)"
+  ],
+  [
+   "One common fuel-price slope",
+   "−0.039 (0.015)",
+   "−0.091 (0.016)"
+  ],
+  [
+   "No fuel prices",
+   "+0.003 (0.013)",
+   "−0.052 (0.013)"
+  ],
+  [
+   "Flexible weather controls (double machine learning, lasso)",
+   "−0.073 (0.021)",
+   "−0.106 (0.019)"
+  ],
+  [
+   "Published model, SE clustered by date",
+   "−0.088 (0.057)",
+   "−0.113 (0.061)"
+  ],
+  [
+   "Published model, SE clustered by calendar week",
+   "−0.088 (0.096)",
+   "−0.113 (0.066)"
+  ]
+ ],
+ "robustness": {
+  "models": 432,
+  "price_fall": "10.6",
+  "price_part": "+0.090",
+  "week_slope": "+0.0040",
+  "headline_slope": "−0.0085",
+  "may_range": "0.26",
+  "district_ci": "[−0.129, −0.047]",
+  "date_ci": "[−0.200, +0.025]",
+  "date_ci_no2": "[−0.233, +0.008]",
+  "index_median": "−0.026",
+  "index_negative": "65%",
+  "index_low": "−0.130",
+  "index_high": "+0.063",
+  "no2_median": "−0.074",
+  "no2_negative": "98%",
+  "no2_low": "−0.194",
+  "no2_high": "+0.003",
+  "trees_index": "−0.051",
+  "trees_no2": "−0.069",
+  "models_per_option": 144
+ },
+ "years": {
+  "count": 13,
+  "total": 14,
+  "floor": "0.071",
+  "index": "+0.013",
+  "index_rank": "10th",
+  "index_lower": 9,
+  "index_low": "−0.092",
+  "index_high": "+0.049",
+  "spread": "0.046",
+  "se": "0.012",
+  "ratio": "4",
+  "fuel": "−0.137",
+  "fuel_year": "2010",
+  "fuel_year_estimate": "−0.197",
+  "fuel_ratio": "8",
+  "fuel_spread": "0.113",
+  "series": "−0.042",
+  "series_ci": "[−0.126, +0.041]",
+  "price_shift": "−0.050",
+  "pm25_share": "85%",
+  "pm25_both": "99%",
+  "difference": "−0.096",
+  "difference_fuel": "−0.016",
+  "difference_fuel_rank": "8th"
+ },
+ "years_table": [
+  [
+   "Air quality index",
+   "no",
+   "+0.013",
+   "10 of 14",
+   "0.643",
+   "0.046",
+   "0.012",
+   "0.032"
+  ],
+  [
+   "NO₂",
+   "no",
+   "−0.048",
+   "3 of 14",
+   "0.357",
+   "0.050",
+   "0.014",
+   "0.031"
+  ],
+  [
+   "PM10",
+   "no",
+   "−0.025",
+   "4 of 14",
+   "0.643",
+   "0.099",
+   "0.016",
+   "0.059"
+  ],
+  [
+   "PM2.5",
+   "no",
+   "+0.035",
+   "4 of 7",
+   "0.857",
+   "0.116",
+   "0.032",
+   "0.086"
+  ],
+  [
+   "NO₂, traffic minus background",
+   "no",
+   "−0.096",
+   "1 of 14",
+   "0.071",
+   "0.043",
+   "0.018",
+   "0.029"
+  ],
+  [
+   "Air quality index",
+   "yes",
+   "−0.137",
+   "2 of 14",
+   "0.286",
+   "0.113",
+   "0.014",
+   "0.043"
+  ],
+  [
+   "NO₂",
+   "yes",
+   "−0.094",
+   "2 of 14",
+   "0.429",
+   "0.099",
+   "0.015",
+   "0.038"
+  ],
+  [
+   "PM10",
+   "yes",
+   "−0.217",
+   "1 of 14",
+   "0.214",
+   "0.185",
+   "0.019",
+   "0.079"
+  ],
+  [
+   "PM2.5",
+   "yes",
+   "−0.188",
+   "2 of 7",
+   "0.429",
+   "0.202",
+   "0.036",
+   "0.119"
+  ],
+  [
+   "NO₂, traffic minus background †",
+   "yes",
+   "−0.016",
+   "8 of 14",
+   "0.929",
+   "0.058",
+   "0.021",
+   "0.038"
+  ]
+ ],
+ "background": {
+  "decline": "−0.057",
+  "decline_ci": "[−0.093, −0.021]",
+  "difference": "−0.039",
+  "difference_ci": "[−0.093, +0.015]",
+  "difference_none": "−0.090"
+ }
+}

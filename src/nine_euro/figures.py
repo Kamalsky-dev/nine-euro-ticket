@@ -37,10 +37,10 @@ def percent(ax, axis: str = "y") -> None:
     getattr(ax, f"{axis}axis").set_major_formatter(lambda v, _: f"{100 * v:+.0f}".replace("-", "−") if abs(v) > 1e-9 else "0")
 
 
-def curve() -> None:
+def curve(size=(9, 4)):
     """Estimates sorted within each fuel-price option, options side by side."""
     t = pd.read_csv(RESULTS / "robustness_curve.csv")
-    fig, axes = plt.subplots(1, 2, figsize=(9, 4), sharey=True, layout="constrained")
+    fig, axes = plt.subplots(1, 2, figsize=size, sharey=True, layout="constrained")
     for ax, outcome, title in zip(axes, ["log index", "log NO2"], ["Air quality index", "NO₂"]):
         ax.axhline(0, color=INK, lw=0.8)
         start, ticks = 0, []
@@ -60,17 +60,17 @@ def curve() -> None:
         ax.set_xticks(*zip(*ticks))
         ax.tick_params(axis="x", labelcolor=INK, length=0)
         ax.set_title(title)
-        ax.set_xlabel("Control for fuel prices (144 models each, ordered by estimate)")
+        ax.set_xlabel("Control for fuel prices" + (" (144 models each, ordered by estimate)" if size[0] > 8 else ""))
         ax.grid(axis="y", color=GRID, lw=0.6)
         ax.set_axisbelow(True)
         percent(ax)
     axes[0].set_ylabel("Change in June 2022 (100 × log points)")
-    save(fig, "specification_curve")
+    return fig
 
 
-def clustering() -> None:
+def clustering(size=(9, 2.9)):
     t = pd.read_csv(RESULTS / "robustness_clustering.csv")
-    fig, axes = plt.subplots(1, 2, figsize=(9, 2.9), sharey=True, sharex=True, layout="constrained")
+    fig, axes = plt.subplots(1, 2, figsize=size, sharey=True, sharex=True, layout="constrained")
     for ax, outcome, title in zip(axes, ["log index", "log NO2"], ["Air quality index", "NO₂"]):
         g = t[t.outcome == outcome].reset_index(drop=True)
         ax.axvline(0, color=INK, lw=0.8)
@@ -85,12 +85,12 @@ def clustering() -> None:
         percent(ax, "x")
     axes[0].invert_yaxis()
     axes[0].set_ylabel("Standard errors clustered by")
-    save(fig, "clustering")
+    return fig
 
 
-def weekly_path() -> None:
+def weekly_path(size=(9, 3.4)):
     t = pd.read_csv(RESULTS / "robustness_weekly_path.csv")
-    fig, axes = plt.subplots(1, 2, figsize=(9, 3.4), sharey=True, layout="constrained")
+    fig, axes = plt.subplots(1, 2, figsize=size, sharey=True, layout="constrained")
     for ax, outcome, title in zip(axes, ["log index", "log NO2"], ["Air quality index", "NO₂"]):
         g = t[t.outcome == outcome].sort_values("block")
         ax.axhline(0, color=INK, lw=0.8)
@@ -106,13 +106,13 @@ def weekly_path() -> None:
         ax.set_axisbelow(True)
         percent(ax)
     axes[0].set_ylabel("2022 minus 2018/19, relative to\n25–31 May (100 × log points)")
-    save(fig, "weekly_path")
+    return fig
 
 
-def normal_years() -> None:
+def normal_years(size=(9, 5.6)):
     """The same model with every year as the treatment year: without and with fuel prices."""
     t = pd.read_csv(RESULTS / "normal_years_estimates.csv")
-    fig, axes = plt.subplots(2, 2, figsize=(9, 5.6), sharex=True, sharey="row", layout="constrained")
+    fig, axes = plt.subplots(2, 2, figsize=size, sharex=True, sharey="row", layout="constrained")
     for row, (comparison, label) in zip(axes, [("A", "without fuel prices"), ("A-fuel", "with fuel prices")]):
         for ax, outcome, title in zip(row, ["log index", "log NO2"], ["Air quality index", "NO₂"]):
             g = t[(t.comparison == comparison) & (t.outcome == outcome)].reset_index(drop=True)
@@ -128,15 +128,15 @@ def normal_years() -> None:
             ax.set_axisbelow(True)
             percent(ax)
     axes[0, 0].legend(frameon=False, fontsize=8, loc="upper right", ncols=2)
-    fig.supylabel("Change in June of the year shown (100 × log points)", fontsize=9)
-    save(fig, "normal_years")
+    fig.supylabel("Change in June of the year shown (100 × log points)", fontsize=plt.rcParams["font.size"])
+    return fig
 
 
 def main() -> None:
-    curve()
-    clustering()
-    weekly_path()
-    normal_years()
+    save(curve(), "specification_curve")
+    save(clustering(), "clustering")
+    save(weekly_path(), "weekly_path")
+    save(normal_years(), "normal_years")
 
 
 if __name__ == "__main__":
