@@ -1,0 +1,4 @@
+variable,station_years,share_found,share_best_is_primary,share_found_and_primary
+temperature,1179,1,0.99067,0.99067
+windspeed,1180,0.992373,1,0.992373
+niederschlag,1186,1,0.948567,0.948567

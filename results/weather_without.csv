@@ -1,0 +1,9 @@
+variable,statid,dwd_within_75km,eligible,rule_finds_station
+temperature,133,16,2,True
+temperature,157,27,3,True
+temperature,430,19,0,False
+temperature,435,13,0,False
+windspeed,133,17,1,True
+windspeed,157,14,1,True
+windspeed,430,10,0,False
+niederschlag,157,117,7,True

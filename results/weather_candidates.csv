@@ -1,0 +1,25 @@
+variable,network,day,window,station_days,matched,share,median_absdiff,missing,selected,accepted
+temperature,kl,D,by year,319438,316766,0.991635,1.90735e-07,8,True,True
+temperature,kl,D,pooled,319438,313712,0.982075,1.90735e-07,554,False,False
+temperature,kl,D-1,by year,319438,5997,0.0187736,1.4,14,False,False
+temperature,kl,D-1,pooled,319438,5996,0.0187705,1.4,560,False,False
+temperature,kl,D+1,pooled,319438,5994,0.0187642,1.4,558,False,False
+temperature,kl,D+1,by year,319438,5985,0.018736,1.4,12,False,False
+windspeed,kl,D,by year,316674,314206,0.992206,4.76837e-08,6,True,True
+windspeed,kl,D,pooled,316674,309108,0.976108,4.76837e-08,548,False,False
+windspeed,kl,D-1,by year,316674,12617,0.0398422,0.7,52,False,False
+windspeed,kl,D+1,pooled,316674,12586,0.0397443,0.7,670,False,False
+windspeed,kl,D+1,by year,316674,12583,0.0397349,0.7,46,False,False
+windspeed,kl,D-1,pooled,316674,12569,0.0396907,0.7,677,False,False
+niederschlag,kl+rr,D,by year,320438,313218,0.977468,0,94,True,True
+niederschlag,kl+rr,D,pooled,320438,309097,0.964608,0,546,False,False
+niederschlag,kl,D,by year,320438,256963,0.801912,0,1091,False,False
+niederschlag,kl,D,pooled,320438,255900,0.798594,0,1640,False,False
+niederschlag,kl+rr,D-1,by year,320438,137029,0.42763,0.3,98,False,False
+niederschlag,kl+rr,D+1,by year,320438,136887,0.427187,0.3,96,False,False
+niederschlag,kl,D-1,by year,320438,136046,0.424563,0.3,1094,False,False
+niederschlag,kl,D+1,by year,320438,135808,0.42382,0.3,1092,False,False
+niederschlag,kl,D-1,pooled,320438,135616,0.423221,0.3,1643,False,False
+niederschlag,kl+rr,D-1,pooled,320438,135432,0.422647,0.3,556,False,False
+niederschlag,kl,D+1,pooled,320438,135373,0.422462,0.3,1641,False,False
+niederschlag,kl+rr,D+1,pooled,320438,135220,0.421985,0.3,552,False,False

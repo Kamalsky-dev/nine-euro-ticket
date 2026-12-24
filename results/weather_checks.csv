@@ -1,0 +1,12 @@
+check,table,column,outcome,estimate,std_error,nobs
+"archived index, archived weather",main_day,1,aqi,-0.0876666,0.020748,21926
+"W1 archived index, rebuilt weather",main_day,1,aqi,-0.0880685,0.020416,22056
+"W2 as W1, gaps not filled",main_day,1,aqi,-0.0907908,0.0207942,21705
+"R1 rebuilt index, archived weather",main_day,1,aqi,-0.0827853,0.0201188,21908
+"W3 rebuilt index, rebuilt weather",main_day,1,aqi,-0.0831373,0.0198199,22038
+"archived pollutant, archived weather",main_pollutant,1,lnpm10day,-0.115506,0.0259521,18641
+"archived pollutant, archived weather",main_pollutant,2,lnpm25day,-0.15364,0.0406499,11476
+"archived pollutant, archived weather",main_pollutant,3,lnno2day,-0.112572,0.0194097,21562
+"W3 rebuilt pollutant, rebuilt weather",main_pollutant,1,lnpm10day,-0.120806,0.0250814,18736
+"W3 rebuilt pollutant, rebuilt weather",main_pollutant,2,lnpm25day,-0.135607,0.0398704,11502
+"W3 rebuilt pollutant, rebuilt weather",main_pollutant,3,lnno2day,-0.110951,0.0188723,21669

@@ -1,0 +1,4 @@
+variable,station_days,rebuilt,rebuilt_as_fill,share_within_tolerance,median_absdiff,p95_absdiff
+temperature,552,452,445,0.0706522,0.315041,0.836849
+windspeed,2125,2028,1740,0.0625882,0.443062,1.75147
+niederschlag,1126,968,793,0.100355,0.272652,4.97028

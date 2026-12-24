@@ -1,6 +1,6 @@
 # Did Germany's €9 ticket clean the air? A replication
 
-This project reproduces and stress-tests the study by Gohl and Schrauth (2024), *Ticket to Paradise? The Effect of a Public Transport Subsidy on Air Quality* ([Journal of Urban Economics](https://doi.org/10.1016/j.jue.2024.103643)). It builds on the authors' published [replication package](https://doi.org/10.17632/hvk9hknxcm.1) and on public data from the German Environment Agency (UBA). The analysis aims for correctness and transparency, and every reported number comes from code in this repository.
+This project reproduces and stress-tests the study by Gohl and Schrauth (2024), *Ticket to Paradise? The Effect of a Public Transport Subsidy on Air Quality* ([Journal of Urban Economics](https://doi.org/10.1016/j.jue.2024.103643)). It builds on the authors' published [replication package](https://doi.org/10.17632/hvk9hknxcm.1) and on public data from the German Environment Agency (UBA) and the German weather service (DWD). The analysis aims for correctness and transparency, and every reported number comes from code in this repository.
 
 **Status: work in progress.**
 
@@ -9,6 +9,7 @@ This project reproduces and stress-tests the study by Gohl and Schrauth (2024), 
 - **Published regressions.** All 57 regressions in the authors' archived tables have been reproduced from their prepared daily data, in three implementations: Python, pyfixest and R/fixest. Observation counts match exactly. All 62 reported coefficients and standard errors match to the four printed decimals. The Python and R estimates agree to within 1e-10, and pyfixest agrees with both on every coefficient. See [docs/replication.md](docs/replication.md).
 - **Background stations.** The authors' two background-station estimates use the same station-days. They differ because the pooled model omits two terms of a triple difference and makes the covariate slopes common to both station types. In a pre-specified comparison of the same pollutant at both station types, NO₂ and PM also fell at background stations. The extra NO₂ decline at traffic stations is −0.039 (95% interval −0.093 to 0.015). See [docs/background_stations.md](docs/background_stations.md).
 - **Daily panel rebuilt from UBA hourly data.** The authors' daily values are daily maxima over 24 hours and means over the hours starting 5:00 to 19:00, on UBA's fixed-CET calendar day. Rebuilt this way, 2018 and 2019 match the archive on at least 98.7% of station-days. In 2022, UBA's current data differ from the archived values at some state networks, mostly for particulate matter. The headline estimate on the rebuilt index is −0.083 (SE 0.020), next to the archived −0.088 (0.021). See [docs/panel_rebuild.md](docs/panel_rebuild.md).
+- **Weather controls rebuilt from DWD data.** The matching rule in the authors' working paper, applied to public station data, reproduces 97.7–99.2% of the archived measurements. With both pollution and weather rebuilt, the headline estimate is −0.083 (SE 0.020). See [docs/weather_rebuild.md](docs/weather_rebuild.md).
 - **PM10 and PM2.5.** The pollutant-specific estimates use different samples. On matched station-days, the two PM effects are statistically indistinguishable.
 
 ## How to read the results
@@ -21,12 +22,12 @@ This project reproduces and stress-tests the study by Gohl and Schrauth (2024), 
 
 | Path | Contents |
 |---|---|
-| `src/nine_euro/` | Python package: fixed-effects estimator, the 57 specifications, archived-table parser, background-station analysis, UBA download and panel rebuild. |
+| `src/nine_euro/` | Python package: fixed-effects estimator, the 57 specifications, archived-table parser, background-station analysis, UBA and DWD downloads, panel and weather rebuilds. |
 | `R/` | Independent R/fixest implementation of the same 57 regressions. |
 | `tests/` | Checks against the archive and between implementations (`pytest`). |
-| `results/` | Estimates from each implementation, the station crosswalk, and the panel-rebuild comparisons. |
-| `docs/` | Replication notes, the working-paper comparison, and the plans and results for the background stations and the panel rebuild. |
-| `data/uba_manifest.csv` | Hashes and URLs of the downloaded UBA hourly data (the data themselves are not in Git). |
+| `results/` | Estimates from each implementation, the station crosswalk, and the panel- and weather-rebuild comparisons. |
+| `docs/` | Replication notes, the working-paper comparison, and the plans and results for the background stations and the two rebuilds. |
+| `data/` | Hashes and URLs of the downloaded UBA and DWD data (the data themselves are not in Git). |
 | `pilot/` | Frozen first pilot: Python replication, UBA data audit, cached inputs with pinned hashes, and outputs. See [pilot/README.md](pilot/README.md). |
 | `third_party/gohl_schrauth_2024/` | The authors' Stata code and archived result tables, unchanged. Their `.dta` datasets are not redistributed here. Download them from Mendeley Data. |
 
@@ -54,6 +55,13 @@ $env:PYTHONPATH = "src"
 
 The download makes 3,560 requests and took about an hour and a half here.
 
+The weather rebuild works the same way, from DWD's daily station files in `data/raw/dwd/` (2,877 files, 469 MB) and `data/dwd_manifest.csv`. It uses the station results of the panel rebuild:
+
+```powershell
+.\.venv\Scripts\python.exe -m nine_euro.dwd_download
+.\.venv\Scripts\python.exe -m nine_euro.weather
+```
+
 ## Run the pilot
 
 The pilot needs Python 3.12 and runs from the repository root in PowerShell. No Stata licence or paid data is needed.
@@ -70,3 +78,4 @@ A successful run ends with two `PASS` lines.
 
 - **Gohl and Schrauth's replication package.** Niklas Gohl and Philipp Schrauth (2024), replication package, [Mendeley Data V1](https://doi.org/10.17632/hvk9hknxcm.1), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Their files in `third_party/` are unchanged. This project's changes are filtering, format conversion, extraction of the table targets, and reimplementations in Python and R.
 - **UBA air-quality data.** Hourly data come from the German Environment Agency, "Umweltbundesamt mit Daten der Messnetze der Länder und des Bundes" ([data and API](https://luftdaten.umweltbundesamt.de/en), [terms of use](https://luftdaten.umweltbundesamt.de/en/disclaimer-privacy-policy-and-copyright)). This project reshapes and summarises them.
+- **DWD weather data.** Daily station observations come from the Deutscher Wetterdienst, Climate Data Center ([data](https://opendata.dwd.de/climate_environment/CDC/), [CC BY 4.0](https://opendata.dwd.de/climate_environment/CDC/Terms_of_use.txt)). This project matches, fills and reshapes them.
