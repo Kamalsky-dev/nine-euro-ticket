@@ -1,0 +1,13 @@
+dataset,offset,measure,value,n,chosen
+verified,-1,"share of station-days matching, no2day",0.47157419,208279,False
+verified,-1,"share of station-days matching, maxno2",0.92093995,208310,False
+verified,0,"share of station-days matching, no2day",0.99363834,208279,True
+verified,0,"share of station-days matching, maxno2",0.99865102,208306,True
+verified,1,"share of station-days matching, no2day",0.47789098,208286,False
+verified,1,"share of station-days matching, maxno2",0.89579723,208315,False
+airbase,-1,stations whose profile fits best,6,342,False
+airbase,0,stations whose profile fits best,333,342,True
+airbase,1,stations whose profile fits best,3,342,False
+airbase,-1,median correlation of profiles,0.88282698,342,False
+airbase,0,median correlation of profiles,0.98513124,342,True
+airbase,1,median correlation of profiles,0.862763,342,False

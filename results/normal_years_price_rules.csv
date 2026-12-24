@@ -1,0 +1,3 @@
+rule,correlation,mean_difference,days,chosen
+latest Monday,0.65285005,3.8445526,183,False
+straight line,0.87898573,3.7115835,183,True

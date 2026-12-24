@@ -37,6 +37,7 @@ from .dwd_download import COLLECTIONS, MANIFEST, RAW
 
 DERIVED = ROOT / "data" / "derived"
 KEEP = ("2009-12-31", "2022-10-01")       # days read from each file (one spare day at each end)
+KEEP_HISTORY = ("2004-12-31", "2022-10-01")   # the same for the comparison with normal years (history=True)
 YEARS = (2018, 2019, 2022)                # the archive's years; days are 1 January to 30 September
 VARIABLES = {"temperature": "tempsq", "windspeed": "windsq", "niederschlag": "rainsq"}
 PRODUCT = {"temperature": "TMK", "windspeed": "FM"}
@@ -79,8 +80,8 @@ def clean(values: pd.DataFrame, name: str) -> pd.DataFrame:
     return out
 
 
-def read_station_file(raw: bytes, folder: str, name: str) -> pd.DataFrame:
-    """Daily values of one station file, restricted to KEEP: station, date and the plan's columns."""
+def read_station_file(raw: bytes, folder: str, name: str, keep: tuple[str, str] = KEEP) -> pd.DataFrame:
+    """Daily values of one station file, restricted to `keep`: station, date and the plan's columns."""
     columns = list(COLLECTIONS[folder][2])
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
         data = [n for n in z.namelist() if n.startswith("produkt_")]
@@ -89,28 +90,41 @@ def read_station_file(raw: bytes, folder: str, name: str) -> pd.DataFrame:
                     usecols=lambda c: c.strip() in {"STATIONS_ID", "MESS_DATUM", *columns})
     d.columns = [c.strip() for c in d.columns]
     d["date"] = pd.to_datetime(d.MESS_DATUM.astype(str), format="%Y%m%d")
-    d = d[d.date.between(*KEEP)]
+    d = d[d.date.between(*keep)]
     values = clean(d[columns].astype(np.float64), name)
     return pd.concat([d[["STATIONS_ID", "date"]].rename(columns={"STATIONS_ID": "station"}), values], axis=1)
 
 
-@lru_cache(maxsize=1)
-def dwd_values() -> dict[str, pd.DataFrame]:
-    """TMK, FM, RSK and RS as day x station tables."""
+def dwd_files(history: bool) -> pd.DataFrame:
+    """Station files: file (folder/name), sha256 and path. With `history`, also the files of stations that
+    closed before 2018, downloaded for the comparison with normal years."""
     man = pd.read_csv(MANIFEST)
-    man = man[man.file.str.endswith(".zip")].sort_values("file")
-    key = hashlib.sha256("".join([*man.sha256, *KEEP]).encode()).hexdigest()[:16]
+    man["path"] = [RAW / f for f in man.file]
+    if history:
+        from . import normal_years_download as ny
+        more = pd.read_csv(ny.MANIFEST)
+        more = more[more.file.str.startswith("dwd/")]
+        more["path"] = [ny.RAW / f for f in more.file]
+        man = pd.concat([man, more.assign(file=more.file.str.removeprefix("dwd/"))], ignore_index=True)
+    return man[man.file.str.endswith(".zip")].sort_values("file")
+
+
+@lru_cache(maxsize=None)
+def dwd_values(history: bool = False) -> dict[str, pd.DataFrame]:
+    """TMK, FM, RSK and RS as day x station tables."""
+    man, keep = dwd_files(history), KEEP_HISTORY if history else KEEP
+    key = hashlib.sha256("".join([*man.sha256, *keep]).encode()).hexdigest()[:16]
     cache = DERIVED / f"dwd_daily_{key}.pkl"
     if cache.exists():
         return pd.read_pickle(cache)
 
-    def read(file: str) -> tuple[str, pd.DataFrame]:
+    def read(file: str, path) -> tuple[str, pd.DataFrame]:
         folder, name = file.split("/")
-        return folder, read_station_file((RAW / file).read_bytes(), folder, name)
+        return folder, read_station_file(path.read_bytes(), folder, name, keep)
 
     with ThreadPoolExecutor(6) as pool:
-        parts = list(pool.map(read, man.file))
-    days = pd.date_range(*KEEP)
+        parts = list(pool.map(read, man.file, man.path))
+    days = pd.date_range(*keep)
     out = {}
     for folder, (_, _, columns) in COLLECTIONS.items():
         d = pd.concat([x for f, x in parts if f == folder], ignore_index=True)
@@ -138,9 +152,9 @@ def station_list(folder: str) -> pd.DataFrame:
 
 
 @lru_cache(maxsize=None)
-def source(variable: str, network: str) -> tuple[pd.DataFrame, pd.DataFrame]:
+def source(variable: str, network: str, history: bool = False) -> tuple[pd.DataFrame, pd.DataFrame]:
     """(day x station values, station list) for one variable and candidate network."""
-    v = dwd_values()
+    v = dwd_values(history)
     kl = station_list("kl")
     if variable != "niederschlag":
         x = v[PRODUCT[variable]]
@@ -205,9 +219,9 @@ def monitors() -> pd.DataFrame:
 
 
 @lru_cache(maxsize=None)
-def nearby(variable: str, network: str) -> dict[int, pd.DataFrame]:
+def nearby(variable: str, network: str, history: bool = False) -> dict[int, pd.DataFrame]:
     """DWD stations within 75 km of each monitoring station, closest first: station, km, eligible."""
-    _, stations = source(variable, network)
+    _, stations = source(variable, network, history)
     out = {}
     for m in monitors().itertuples(index=False):
         box = stations[(np.abs(stations.lat - m.lat) < 1) & (np.abs(stations.lon - m.lon) < 1.5)]
@@ -269,10 +283,10 @@ def match_station(values: np.ndarray, position: dict, near: pd.DataFrame) -> tup
 
 
 @lru_cache(maxsize=None)
-def rebuild(variable: str, definition: Definition, windows: tuple | None = None) -> pd.DataFrame:
+def rebuild(variable: str, definition: Definition, windows: tuple | None = None, history: bool = False) -> pd.DataFrame:
     """statid, date, primary (DWD station), measured (primary's value) and value (gaps filled)."""
-    x, _ = source(variable, definition.network)
-    near = nearby(variable, definition.network)
+    x, _ = source(variable, definition.network, history)
+    near = nearby(variable, definition.network, history)
     position = {s: i for i, s in enumerate(x.columns)}
     parts = []
     for years in windows or WINDOWS[definition.window]:
@@ -446,11 +460,12 @@ def precipitation_products() -> pd.DataFrame:
 
 # --- checks W1-W3 ----------------------------------------------------------------------------
 
-def weather_panel(chosen: dict[str, Definition], filled: bool = True, windows: tuple | None = None) -> pd.DataFrame:
+def weather_panel(chosen: dict[str, Definition], filled: bool = True, windows: tuple | None = None,
+                  history: bool = False) -> pd.DataFrame:
     """statid, date and the six weather terms, stored as float like the authors' variables."""
     out = None
     for variable, square in VARIABLES.items():
-        r = rebuild(variable, chosen[variable], windows)
+        r = rebuild(variable, chosen[variable], windows, history)
         t = r[["statid", "date"]].assign(**{variable: specs.f32(r.value if filled else r.measured)})
         t[square] = specs.f32(t[variable] ** 2)
         out = t if out is None else out.merge(t, on=["statid", "date"], how="outer")
