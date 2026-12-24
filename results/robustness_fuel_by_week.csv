@@ -1,0 +1,5 @@
+outcome,fuel,june_minus_may,slope_2022,slope_2022_se,nobs
+log index,by year,0.057840364,0.0040302726,0.0019572108,21926
+log index,none,0.021518545,,,21926
+log NO2,by year,-0.038965027,0.0002016691,0.0023405275,21562
+log NO2,none,-0.037409436,,,21562

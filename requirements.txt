@@ -3,4 +3,7 @@ numpy==2.1.2
 pandas==3.0.1
 scipy==1.18.1
 pyfixest==0.70.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+pyarrow==27.0.0
 pytest==9.2.0

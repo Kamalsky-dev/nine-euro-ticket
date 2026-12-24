@@ -130,7 +130,7 @@ None of these outcomes shows that the ticket did or did not reduce pollution. Th
 - **Price:** the mean of the Bulletin's Euro-super 95 and diesel prices, weighted two to one, because the authors' `meanfuel` is the mean of E5, E10 and diesel.
 - **From weeks to days:** either the latest Monday's price or a straight line between Mondays. The version with the higher within-year correlation with the archive's daily national mean price, over May and June of 2018, 2019 and 2022, is used in every year.
 - **Check first:** the headline model on the archive, with the Bulletin's price in place of the authors' daily district price. If the estimate moves by more than one standard error (0.021), the weekly national price is a poor substitute, and this is stated next to every A-fuel result.
-- **Outcomes and reported quantities** as in comparison A, without the traffic-minus-background model, which has no fuel-price term (all stations in a state share the national price on a given day).
+- **Outcomes and reported quantities** as in comparison A, without the traffic-minus-background model, which is planned without fuel prices (its state × day effects already absorb a national price).
 - **Reading:** the rules above apply to A-fuel separately. Comparison A stays the pre-specified primary comparison. A-fuel is reported next to it and labelled as added after the robustness results were known.
 
 **Also added.** Next to the average district-clustered standard error, the average standard error clustered by date. The robustness analysis showed that the second is almost three times the first for the headline. If date clustering describes the uncertainty well, it should be close to the spread of the normal-year estimates.

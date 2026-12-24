@@ -1,0 +1,119 @@
+"""Figures for the write-ups, drawn from the stored results only.
+
+Usage (from the repository root, with src/ on the Python path):
+    python -m nine_euro.figures    # writes docs/figures/*.png
+"""
+from __future__ import annotations
+
+import matplotlib
+
+matplotlib.use("Agg")
+
+import matplotlib.pyplot as plt
+import pandas as pd
+
+from . import RESULTS, ROOT
+
+OUT = ROOT / "docs" / "figures"
+INK, MUTED, GRID = "#191919", "#666666", "#e4e4e4"
+BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"
+FUEL = {"by year": (BLUE, "one slope per year\n(authors)"), "common": (ORANGE, "one common\nslope"),
+        "none": (AQUA, "none")}
+plt.rcParams.update({
+    "font.family": "DejaVu Sans", "font.size": 9, "axes.edgecolor": MUTED, "axes.labelcolor": INK, "text.color": INK,
+    "xtick.color": MUTED, "ytick.color": MUTED, "axes.spines.top": False, "axes.spines.right": False,
+    "axes.titlesize": 10, "axes.titleweight": "bold", "axes.titlelocation": "left", "figure.dpi": 100,
+})
+
+
+def save(fig, name: str) -> None:
+    OUT.mkdir(parents=True, exist_ok=True)
+    fig.savefig(OUT / f"{name}.png", dpi=200, facecolor="white", metadata={"Software": None})
+    plt.close(fig)
+
+
+def percent(ax, axis: str = "y") -> None:
+    """Log changes shown as 100 x log points."""
+    getattr(ax, f"{axis}axis").set_major_formatter(lambda v, _: f"{100 * v:+.0f}".replace("-", "−") if abs(v) > 1e-9 else "0")
+
+
+def curve() -> None:
+    """Estimates sorted within each fuel-price option, options side by side."""
+    t = pd.read_csv(RESULTS / "robustness_curve.csv")
+    fig, axes = plt.subplots(1, 2, figsize=(9, 4), sharey=True, layout="constrained")
+    for ax, outcome, title in zip(axes, ["log index", "log NO2"], ["Air quality index", "NO₂"]):
+        ax.axhline(0, color=INK, lw=0.8)
+        start, ticks = 0, []
+        for option, (color, label) in FUEL.items():
+            g = t[(t.outcome == outcome) & (t.fuel == option)].sort_values("estimate").reset_index(drop=True)
+            x = start + g.index.to_numpy()
+            ax.vlines(x, g.ci_low, g.ci_high, color="#d9d9d9", lw=0.7, zorder=1)
+            ax.scatter(x, g.estimate, s=8, color=color, zorder=2, linewidths=0)
+            ticks.append((start + len(g) / 2, label))
+            if g.authors.any():
+                i = int(g.index[g.authors][0])
+                ax.scatter(x[i], g.estimate[i], s=38, color=color, edgecolors=INK, linewidths=1, zorder=4)
+                ax.annotate(f"authors' model: {100 * g.estimate[i]:.1f}".replace("-", "−"), (x[i], g.estimate[i]),
+                            xytext=(x[i] + 38, g.estimate[i] - 0.095), fontsize=8.5, va="center",
+                            arrowprops=dict(arrowstyle="-", color=INK, lw=0.8))
+            start += len(g) + 25
+        ax.set_xticks(*zip(*ticks))
+        ax.tick_params(axis="x", labelcolor=INK, length=0)
+        ax.set_title(title)
+        ax.set_xlabel("Control for fuel prices (144 models each, ordered by estimate)")
+        ax.grid(axis="y", color=GRID, lw=0.6)
+        ax.set_axisbelow(True)
+        percent(ax)
+    axes[0].set_ylabel("Change in June 2022 (100 × log points)")
+    save(fig, "specification_curve")
+
+
+def clustering() -> None:
+    t = pd.read_csv(RESULTS / "robustness_clustering.csv")
+    fig, axes = plt.subplots(1, 2, figsize=(9, 2.9), sharey=True, sharex=True, layout="constrained")
+    for ax, outcome, title in zip(axes, ["log index", "log NO2"], ["Air quality index", "NO₂"]):
+        g = t[t.outcome == outcome].reset_index(drop=True)
+        ax.axvline(0, color=INK, lw=0.8)
+        ax.hlines(g.index, g.ci_low, g.ci_high, color=BLUE, lw=2)
+        ax.scatter(g.estimate, g.index, s=36, color=BLUE, zorder=3, edgecolors="white", linewidths=1)
+        ax.set_title(title)
+        ax.set_yticks(g.index, g.clustering)
+        ax.tick_params(axis="y", labelcolor=INK, length=0)
+        ax.grid(axis="x", color=GRID, lw=0.6)
+        ax.set_axisbelow(True)
+        ax.set_xlabel("Change in June 2022 (100 × log points)")
+        percent(ax, "x")
+    axes[0].invert_yaxis()
+    axes[0].set_ylabel("Standard errors clustered by")
+    save(fig, "clustering")
+
+
+def weekly_path() -> None:
+    t = pd.read_csv(RESULTS / "robustness_weekly_path.csv")
+    fig, axes = plt.subplots(1, 2, figsize=(9, 3.4), sharey=True, layout="constrained")
+    for ax, outcome, title in zip(axes, ["log index", "log NO2"], ["Air quality index", "NO₂"]):
+        g = t[t.outcome == outcome].sort_values("block")
+        ax.axhline(0, color=INK, lw=0.8)
+        ax.axvline(-0.5, color=MUTED, lw=0.9, ls=(0, (4, 3)))
+        ax.text(-0.42, 0.97, "ticket and fuel-tax cut\nstart, 1 June", transform=ax.get_xaxis_transform(), fontsize=8,
+                color=MUTED, va="top")
+        ax.vlines(g.block, g.ci_low, g.ci_high, color=BLUE, lw=2)
+        ax.scatter(g.block, g.estimate, s=36, color=BLUE, zorder=3, edgecolors="white", linewidths=1)
+        ax.set_title(title)
+        ax.set_ylim(top=0.31)
+        ax.set_xticks(g.block, [d.replace(" ", "\n").replace("-", "–") for d in g.days], fontsize=8)
+        ax.grid(axis="y", color=GRID, lw=0.6)
+        ax.set_axisbelow(True)
+        percent(ax)
+    axes[0].set_ylabel("2022 minus 2018/19, relative to\n25–31 May (100 × log points)")
+    save(fig, "weekly_path")
+
+
+def main() -> None:
+    curve()
+    clustering()
+    weekly_path()
+
+
+if __name__ == "__main__":
+    main()

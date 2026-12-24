@@ -1,0 +1,865 @@
+outcome,fuel,weather,holidays,fixed_effects,reference,stations,data,estimate,std_error,ci_low,ci_high,nobs,n_clusters,authors
+log index,by year,quadratic,dropped,"state-year, state-month",2018 and 2019,all,archived,-0.087666618,0.020747969,-0.12880601,-0.046527228,21926,106,True
+log index,by year,quadratic,dropped,"state-year, state-month",2018 and 2019,all,rebuilt,-0.083137276,0.019819853,-0.12243638,-0.043838169,22038,106,False
+log index,by year,quadratic,dropped,"state-year, state-month",2018 and 2019,balanced,archived,-0.07813153,0.022219333,-0.12224854,-0.034014522,19795,95,False
+log index,by year,quadratic,dropped,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.071526502,0.021117227,-0.11345525,-0.029597753,19765,95,False
+log index,by year,quadratic,dropped,"state-year, state-month",2018,all,archived,-0.10734368,0.023384564,-0.15371095,-0.060976404,14549,106,False
+log index,by year,quadratic,dropped,"state-year, state-month",2018,all,rebuilt,-0.099660612,0.022275643,-0.1438291,-0.055492126,14652,106,False
+log index,by year,quadratic,dropped,"state-year, state-month",2018,balanced,archived,-0.09895125,0.024773611,-0.14813984,-0.049762664,13131,95,False
+log index,by year,quadratic,dropped,"state-year, state-month",2018,balanced,rebuilt,-0.088600483,0.023464221,-0.13518924,-0.042011722,13143,95,False
+log index,by year,quadratic,dropped,"state-year, state-month",2019,all,archived,-0.080252226,0.022449372,-0.12477526,-0.035729191,14780,104,False
+log index,by year,quadratic,dropped,"state-year, state-month",2019,all,rebuilt,-0.077435245,0.021921532,-0.12091143,-0.033959056,14786,104,False
+log index,by year,quadratic,dropped,"state-year, state-month",2019,balanced,archived,-0.072650997,0.024253237,-0.12079329,-0.024508702,13713,97,False
+log index,by year,quadratic,dropped,"state-year, state-month",2019,balanced,rebuilt,-0.068385638,0.023569812,-0.11517134,-0.021599932,13635,97,False
+log index,by year,quadratic,dropped,"year, month",2018 and 2019,all,archived,-0.079650328,0.022751772,-0.12476289,-0.034537767,21926,106,False
+log index,by year,quadratic,dropped,"year, month",2018 and 2019,all,rebuilt,-0.074548238,0.021327706,-0.11683714,-0.032259336,22038,106,False
+log index,by year,quadratic,dropped,"year, month",2018 and 2019,balanced,archived,-0.073045136,0.023970673,-0.12063947,-0.025450803,19795,95,False
+log index,by year,quadratic,dropped,"year, month",2018 and 2019,balanced,rebuilt,-0.067916796,0.022456485,-0.11250467,-0.023328919,19765,95,False
+log index,by year,quadratic,dropped,"year, month",2018,all,archived,-0.10176678,0.024234597,-0.14981951,-0.053714053,14549,106,False
+log index,by year,quadratic,dropped,"year, month",2018,all,rebuilt,-0.093786001,0.022821741,-0.1390373,-0.048534704,14652,106,False
+log index,by year,quadratic,dropped,"year, month",2018,balanced,archived,-0.092693761,0.025448856,-0.14322306,-0.04216446,13131,95,False
+log index,by year,quadratic,dropped,"year, month",2018,balanced,rebuilt,-0.083889109,0.024045124,-0.13163127,-0.03614695,13143,95,False
+log index,by year,quadratic,dropped,"year, month",2019,all,archived,-0.070841402,0.023859043,-0.11816019,-0.023522618,14780,104,False
+log index,by year,quadratic,dropped,"year, month",2019,all,rebuilt,-0.067963788,0.022879063,-0.11333901,-0.022588563,14786,104,False
+log index,by year,quadratic,dropped,"year, month",2019,balanced,archived,-0.067196354,0.025072186,-0.11696425,-0.017428459,13713,97,False
+log index,by year,quadratic,dropped,"year, month",2019,balanced,rebuilt,-0.063908164,0.023939879,-0.11142845,-0.01638788,13635,97,False
+log index,by year,quadratic,dropped,"station-year, station-month",2018 and 2019,all,archived,-0.12019438,0.023359744,-0.16651244,-0.073876325,21926,106,False
+log index,by year,quadratic,dropped,"station-year, station-month",2018 and 2019,all,rebuilt,-0.11168597,0.022963075,-0.1572175,-0.066154432,22038,106,False
+log index,by year,quadratic,dropped,"station-year, station-month",2018 and 2019,balanced,archived,-0.11860635,0.024858643,-0.16796377,-0.06924893,19795,95,False
+log index,by year,quadratic,dropped,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.10802348,0.024355142,-0.15638119,-0.059665775,19765,95,False
+log index,by year,quadratic,dropped,"station-year, station-month",2018,all,archived,-0.13038875,0.023961484,-0.17789995,-0.082877552,14549,106,False
+log index,by year,quadratic,dropped,"station-year, station-month",2018,all,rebuilt,-0.12066923,0.023444932,-0.1671562,-0.074182263,14652,106,False
+log index,by year,quadratic,dropped,"station-year, station-month",2018,balanced,archived,-0.13004744,0.025159662,-0.18000254,-0.080092344,13131,95,False
+log index,by year,quadratic,dropped,"station-year, station-month",2018,balanced,rebuilt,-0.11828191,0.024533484,-0.16699372,-0.069570103,13143,95,False
+log index,by year,quadratic,dropped,"station-year, station-month",2019,all,archived,-0.10587338,0.028172805,-0.16174749,-0.049999265,14780,104,False
+log index,by year,quadratic,dropped,"station-year, station-month",2019,all,rebuilt,-0.10025003,0.027928822,-0.15564027,-0.044859803,14786,104,False
+log index,by year,quadratic,dropped,"station-year, station-month",2019,balanced,archived,-0.10661934,0.029564818,-0.16530504,-0.047933638,13713,97,False
+log index,by year,quadratic,dropped,"station-year, station-month",2019,balanced,rebuilt,-0.099331558,0.029259893,-0.15741199,-0.04125113,13635,97,False
+log index,by year,quadratic,kept,"state-year, state-month",2018 and 2019,all,archived,-0.062941972,0.020977323,-0.10453613,-0.021347816,24135,106,False
+log index,by year,quadratic,kept,"state-year, state-month",2018 and 2019,all,rebuilt,-0.058225883,0.020127448,-0.098134895,-0.018316871,24245,106,False
+log index,by year,quadratic,kept,"state-year, state-month",2018 and 2019,balanced,archived,-0.055539709,0.022386595,-0.099988818,-0.011090599,21816,95,False
+log index,by year,quadratic,kept,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.048690697,0.021403373,-0.091187597,-0.0061937971,21751,95,False
+log index,by year,quadratic,kept,"state-year, state-month",2018,all,archived,-0.06728804,0.024280504,-0.11543179,-0.019144287,16067,106,False
+log index,by year,quadratic,kept,"state-year, state-month",2018,all,rebuilt,-0.060039397,0.023281559,-0.10620243,-0.013876367,16167,106,False
+log index,by year,quadratic,kept,"state-year, state-month",2018,balanced,archived,-0.059992438,0.025473185,-0.11057004,-0.0094148316,14506,95,False
+log index,by year,quadratic,kept,"state-year, state-month",2018,balanced,rebuilt,-0.04982291,0.024291226,-0.098053709,-0.0015921113,14494,95,False
+log index,by year,quadratic,kept,"state-year, state-month",2019,all,archived,-0.057776283,0.020890975,-0.099208605,-0.016343962,16135,104,False
+log index,by year,quadratic,kept,"state-year, state-month",2019,all,rebuilt,-0.054396922,0.020351094,-0.094758517,-0.014035327,16139,104,False
+log index,by year,quadratic,kept,"state-year, state-month",2019,balanced,archived,-0.052527207,0.022702055,-0.097590431,-0.0074639835,14964,97,False
+log index,by year,quadratic,kept,"state-year, state-month",2019,balanced,rebuilt,-0.047873468,0.02205932,-0.091660871,-0.0040860648,14864,97,False
+log index,by year,quadratic,kept,"year, month",2018 and 2019,all,archived,-0.064746863,0.023434773,-0.11121369,-0.018280037,24135,106,False
+log index,by year,quadratic,kept,"year, month",2018 and 2019,all,rebuilt,-0.059310473,0.022028339,-0.1029886,-0.015632345,24245,106,False
+log index,by year,quadratic,kept,"year, month",2018 and 2019,balanced,archived,-0.060874446,0.024544269,-0.10960767,-0.012141225,21816,95,False
+log index,by year,quadratic,kept,"year, month",2018 and 2019,balanced,rebuilt,-0.054201444,0.023036133,-0.099940227,-0.0084626613,21751,95,False
+log index,by year,quadratic,kept,"year, month",2018,all,archived,-0.07448357,0.025948928,-0.1259355,-0.023031639,16067,106,False
+log index,by year,quadratic,kept,"year, month",2018,all,rebuilt,-0.06681266,0.024605422,-0.11560067,-0.018024653,16167,106,False
+log index,by year,quadratic,kept,"year, month",2018,balanced,archived,-0.067207633,0.027061102,-0.12093808,-0.013477181,14506,95,False
+log index,by year,quadratic,kept,"year, month",2018,balanced,rebuilt,-0.057996429,0.025755005,-0.1091336,-0.0068592622,14494,95,False
+log index,by year,quadratic,kept,"year, month",2019,all,archived,-0.054290952,0.022629436,-0.099171102,-0.0094108033,16135,104,False
+log index,by year,quadratic,kept,"year, month",2019,all,rebuilt,-0.05036101,0.021504946,-0.093010999,-0.0077110209,16139,104,False
+log index,by year,quadratic,kept,"year, month",2019,balanced,archived,-0.05291918,0.02366148,-0.099886846,-0.0059515146,14964,97,False
+log index,by year,quadratic,kept,"year, month",2019,balanced,rebuilt,-0.047366612,0.022305414,-0.091642508,-0.0030907154,14864,97,False
+log index,by year,quadratic,kept,"station-year, station-month",2018 and 2019,all,archived,-0.091634134,0.023229032,-0.13769301,-0.045575255,24135,106,False
+log index,by year,quadratic,kept,"station-year, station-month",2018 and 2019,all,rebuilt,-0.083064733,0.022773317,-0.12822001,-0.037909453,24245,106,False
+log index,by year,quadratic,kept,"station-year, station-month",2018 and 2019,balanced,archived,-0.09132496,0.024468941,-0.13990862,-0.042741304,21816,95,False
+log index,by year,quadratic,kept,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.080716677,0.023946912,-0.12826383,-0.033169523,21751,95,False
+log index,by year,quadratic,kept,"station-year, station-month",2018,all,archived,-0.090400976,0.024050965,-0.1380896,-0.042712355,16067,106,False
+log index,by year,quadratic,kept,"station-year, station-month",2018,all,rebuilt,-0.080919741,0.023571196,-0.12765707,-0.034182414,16167,106,False
+log index,by year,quadratic,kept,"station-year, station-month",2018,balanced,archived,-0.089779034,0.024933687,-0.13928545,-0.040272614,14506,95,False
+log index,by year,quadratic,kept,"station-year, station-month",2018,balanced,rebuilt,-0.078229079,0.024387078,-0.12665019,-0.029807965,14494,95,False
+log index,by year,quadratic,kept,"station-year, station-month",2019,all,archived,-0.081100659,0.026304993,-0.13327041,-0.028930911,16135,104,False
+log index,by year,quadratic,kept,"station-year, station-month",2019,all,rebuilt,-0.075084709,0.025844189,-0.12634056,-0.023828856,16139,104,False
+log index,by year,quadratic,kept,"station-year, station-month",2019,balanced,archived,-0.084008561,0.027506829,-0.13860918,-0.029407937,14964,97,False
+log index,by year,quadratic,kept,"station-year, station-month",2019,balanced,rebuilt,-0.076424049,0.027009186,-0.13003686,-0.022811239,14864,97,False
+log index,by year,flexible,dropped,"state-year, state-month",2018 and 2019,all,archived,-0.076174274,0.020462459,-0.11674755,-0.035600997,21882,106,False
+log index,by year,flexible,dropped,"state-year, state-month",2018 and 2019,all,rebuilt,-0.070750121,0.019628106,-0.10966903,-0.031831213,22036,106,False
+log index,by year,flexible,dropped,"state-year, state-month",2018 and 2019,balanced,archived,-0.06612782,0.021901749,-0.10961426,-0.022641384,19760,95,False
+log index,by year,flexible,dropped,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.05918204,0.020891397,-0.1006624,-0.017701681,19764,95,False
+log index,by year,flexible,dropped,"state-year, state-month",2018,all,archived,-0.072847153,0.023033565,-0.11851846,-0.02717585,14512,106,False
+log index,by year,flexible,dropped,"state-year, state-month",2018,all,rebuilt,-0.065031661,0.021898848,-0.10845303,-0.021610292,14651,106,False
+log index,by year,flexible,dropped,"state-year, state-month",2018,balanced,archived,-0.06550037,0.024625225,-0.11439433,-0.016606409,13101,95,False
+log index,by year,flexible,dropped,"state-year, state-month",2018,balanced,rebuilt,-0.054534503,0.023303858,-0.10080486,-0.0082641469,13143,95,False
+log index,by year,flexible,dropped,"state-year, state-month",2019,all,archived,-0.072800019,0.021895417,-0.11622441,-0.029375623,14761,104,False
+log index,by year,flexible,dropped,"state-year, state-month",2019,all,rebuilt,-0.069263437,0.021425545,-0.11175595,-0.026770922,14784,104,False
+log index,by year,flexible,dropped,"state-year, state-month",2019,balanced,archived,-0.065368544,0.023751556,-0.11251501,-0.018222078,13700,97,False
+log index,by year,flexible,dropped,"state-year, state-month",2019,balanced,rebuilt,-0.061886764,0.023190273,-0.10791909,-0.015854437,13634,97,False
+log index,by year,flexible,dropped,"year, month",2018 and 2019,all,archived,-0.067757062,0.023376268,-0.11410788,-0.021406241,21882,106,False
+log index,by year,flexible,dropped,"year, month",2018 and 2019,all,rebuilt,-0.062270671,0.022129997,-0.10615037,-0.018390975,22036,106,False
+log index,by year,flexible,dropped,"year, month",2018 and 2019,balanced,archived,-0.060862672,0.024622562,-0.10975135,-0.011973998,19760,95,False
+log index,by year,flexible,dropped,"year, month",2018 and 2019,balanced,rebuilt,-0.055888708,0.023215903,-0.10198443,-0.0097929881,19764,95,False
+log index,by year,flexible,dropped,"year, month",2018,all,archived,-0.069538302,0.024968049,-0.11904533,-0.020031273,14512,106,False
+log index,by year,flexible,dropped,"year, month",2018,all,rebuilt,-0.062012615,0.023625565,-0.10885775,-0.015167484,14651,106,False
+log index,by year,flexible,dropped,"year, month",2018,balanced,archived,-0.061161232,0.026280142,-0.11334107,-0.0089813938,13101,95,False
+log index,by year,flexible,dropped,"year, month",2018,balanced,rebuilt,-0.0526834,0.025069663,-0.1024598,-0.0029069962,13143,95,False
+log index,by year,flexible,dropped,"year, month",2019,all,archived,-0.065432076,0.024531215,-0.11408395,-0.016780198,14761,104,False
+log index,by year,flexible,dropped,"year, month",2019,all,rebuilt,-0.062291058,0.023590876,-0.109078,-0.015504119,14784,104,False
+log index,by year,flexible,dropped,"year, month",2019,balanced,archived,-0.06187567,0.025736224,-0.11296167,-0.010789669,13700,97,False
+log index,by year,flexible,dropped,"year, month",2019,balanced,rebuilt,-0.059761819,0.024656182,-0.10870395,-0.010819684,13634,97,False
+log index,by year,flexible,dropped,"station-year, station-month",2018 and 2019,all,archived,-0.091103761,0.022062963,-0.13485054,-0.04735698,21882,106,False
+log index,by year,flexible,dropped,"station-year, station-month",2018 and 2019,all,rebuilt,-0.081707826,0.021782308,-0.12489812,-0.038517534,22036,106,False
+log index,by year,flexible,dropped,"station-year, station-month",2018 and 2019,balanced,archived,-0.08939554,0.023576032,-0.1362063,-0.042584776,19760,95,False
+log index,by year,flexible,dropped,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.078492029,0.023223259,-0.12460235,-0.032381705,19764,95,False
+log index,by year,flexible,dropped,"station-year, station-month",2018,all,archived,-0.084388711,0.022681723,-0.12936238,-0.039415045,14512,106,False
+log index,by year,flexible,dropped,"station-year, station-month",2018,all,rebuilt,-0.074563917,0.022109118,-0.11840221,-0.03072562,14651,106,False
+log index,by year,flexible,dropped,"station-year, station-month",2018,balanced,archived,-0.08521232,0.023760355,-0.13238906,-0.038035579,13101,95,False
+log index,by year,flexible,dropped,"station-year, station-month",2018,balanced,rebuilt,-0.072735686,0.023112126,-0.11862535,-0.026846019,13143,95,False
+log index,by year,flexible,dropped,"station-year, station-month",2019,all,archived,-0.087151942,0.027553145,-0.14179711,-0.032506777,14761,104,False
+log index,by year,flexible,dropped,"station-year, station-month",2019,all,rebuilt,-0.080881556,0.027293943,-0.13501265,-0.026750457,14784,104,False
+log index,by year,flexible,dropped,"station-year, station-month",2019,balanced,archived,-0.08699633,0.02895732,-0.14447616,-0.029516504,13700,97,False
+log index,by year,flexible,dropped,"station-year, station-month",2019,balanced,rebuilt,-0.080936073,0.028782186,-0.13806826,-0.023803885,13634,97,False
+log index,by year,flexible,kept,"state-year, state-month",2018 and 2019,all,archived,-0.048163993,0.020371999,-0.088557903,-0.0077700827,24088,106,False
+log index,by year,flexible,kept,"state-year, state-month",2018 and 2019,all,rebuilt,-0.043071643,0.019571641,-0.081878591,-0.0042646944,24243,106,False
+log index,by year,flexible,kept,"state-year, state-month",2018 and 2019,balanced,archived,-0.039935125,0.021758568,-0.083137272,0.0032670215,21778,95,False
+log index,by year,flexible,kept,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.032714652,0.020924593,-0.074260922,0.0088316179,21750,95,False
+log index,by year,flexible,kept,"state-year, state-month",2018,all,archived,-0.033103361,0.023215195,-0.079134803,0.012928082,16028,106,False
+log index,by year,flexible,kept,"state-year, state-month",2018,all,rebuilt,-0.026560058,0.022382974,-0.070941361,0.017821245,16166,106,False
+log index,by year,flexible,kept,"state-year, state-month",2018,balanced,archived,-0.0267992,0.024775456,-0.075991447,0.022393048,14474,95,False
+log index,by year,flexible,kept,"state-year, state-month",2018,balanced,rebuilt,-0.016581475,0.023646432,-0.063532019,0.03036907,14494,95,False
+log index,by year,flexible,kept,"state-year, state-month",2019,all,archived,-0.05053606,0.020564662,-0.091321216,-0.0097509043,16114,104,False
+log index,by year,flexible,kept,"state-year, state-month",2019,all,rebuilt,-0.046771513,0.02005191,-0.086539747,-0.00700328,16137,104,False
+log index,by year,flexible,kept,"state-year, state-month",2019,balanced,archived,-0.045887747,0.022446219,-0.09044314,-0.0013323547,14949,97,False
+log index,by year,flexible,kept,"state-year, state-month",2019,balanced,rebuilt,-0.041625281,0.021857431,-0.08501194,0.0017613766,14863,97,False
+log index,by year,flexible,kept,"year, month",2018 and 2019,all,archived,-0.052271983,0.023547778,-0.098962876,-0.0055810898,24088,106,False
+log index,by year,flexible,kept,"year, month",2018 and 2019,all,rebuilt,-0.046710369,0.022245986,-0.09082005,-0.0026006885,24243,106,False
+log index,by year,flexible,kept,"year, month",2018 and 2019,balanced,archived,-0.047823962,0.024626219,-0.096719898,0.0010719744,21778,95,False
+log index,by year,flexible,kept,"year, month",2018 and 2019,balanced,rebuilt,-0.041069247,0.023303115,-0.087338128,0.0051996342,21750,95,False
+log index,by year,flexible,kept,"year, month",2018,all,archived,-0.04470481,0.025805656,-0.095872659,0.0064630382,16028,106,False
+log index,by year,flexible,kept,"year, month",2018,all,rebuilt,-0.038080316,0.024769997,-0.087194645,0.011034012,16166,106,False
+log index,by year,flexible,kept,"year, month",2018,balanced,archived,-0.038051388,0.027141116,-0.09194071,0.015837934,14474,95,False
+log index,by year,flexible,kept,"year, month",2018,balanced,rebuilt,-0.029401094,0.026033478,-0.081091174,0.022288987,14494,95,False
+log index,by year,flexible,kept,"year, month",2019,all,archived,-0.049096811,0.022990941,-0.09469392,-0.0034997021,16114,104,False
+log index,by year,flexible,kept,"year, month",2019,all,rebuilt,-0.045176991,0.021895215,-0.088600987,-0.0017529959,16137,104,False
+log index,by year,flexible,kept,"year, month",2019,balanced,archived,-0.047926168,0.023890414,-0.095348266,-0.00050407077,14949,97,False
+log index,by year,flexible,kept,"year, month",2019,balanced,rebuilt,-0.043112063,0.022622799,-0.088017965,0.0017938387,14863,97,False
+log index,by year,flexible,kept,"station-year, station-month",2018 and 2019,all,archived,-0.057631012,0.021463818,-0.1001898,-0.015072225,24088,106,False
+log index,by year,flexible,kept,"station-year, station-month",2018 and 2019,all,rebuilt,-0.048970908,0.021022555,-0.090654751,-0.007287064,24243,106,False
+log index,by year,flexible,kept,"station-year, station-month",2018 and 2019,balanced,archived,-0.057040416,0.022597174,-0.10190763,-0.012173197,21778,95,False
+log index,by year,flexible,kept,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.046184849,0.022144026,-0.090152331,-0.0022173665,21750,95,False
+log index,by year,flexible,kept,"station-year, station-month",2018,all,archived,-0.043284232,0.021994757,-0.086895773,0.00032730919,16028,106,False
+log index,by year,flexible,kept,"station-year, station-month",2018,all,rebuilt,-0.034595428,0.021660336,-0.077543873,0.0083530162,16166,106,False
+log index,by year,flexible,kept,"station-year, station-month",2018,balanced,archived,-0.044105417,0.022899901,-0.089573707,0.001362873,14474,95,False
+log index,by year,flexible,kept,"station-year, station-month",2018,balanced,rebuilt,-0.032429048,0.022315987,-0.076737965,0.011879868,14494,95,False
+log index,by year,flexible,kept,"station-year, station-month",2019,all,archived,-0.061887624,0.025338024,-0.11213962,-0.01163563,16114,104,False
+log index,by year,flexible,kept,"station-year, station-month",2019,all,rebuilt,-0.055446854,0.024743136,-0.10451903,-0.0063746794,16137,104,False
+log index,by year,flexible,kept,"station-year, station-month",2019,balanced,archived,-0.064779016,0.026579437,-0.11753878,-0.012019251,14949,97,False
+log index,by year,flexible,kept,"station-year, station-month",2019,balanced,rebuilt,-0.057552224,0.026049922,-0.10926091,-0.0058435384,14863,97,False
+log index,common,quadratic,dropped,"state-year, state-month",2018 and 2019,all,archived,-0.03893815,0.015382789,-0.069439378,-0.0084369222,21926,106,False
+log index,common,quadratic,dropped,"state-year, state-month",2018 and 2019,all,rebuilt,-0.035725299,0.014678119,-0.064829296,-0.0066213009,22038,106,False
+log index,common,quadratic,dropped,"state-year, state-month",2018 and 2019,balanced,archived,-0.036224393,0.016148138,-0.0682869,-0.0041618855,19795,95,False
+log index,common,quadratic,dropped,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.031584374,0.015310733,-0.061984194,-0.0011845538,19765,95,False
+log index,common,quadratic,dropped,"state-year, state-month",2018,all,archived,-0.097124314,0.021667164,-0.1400863,-0.054162331,14549,106,False
+log index,common,quadratic,dropped,"state-year, state-month",2018,all,rebuilt,-0.089423679,0.020598092,-0.13026589,-0.048581468,14652,106,False
+log index,common,quadratic,dropped,"state-year, state-month",2018,balanced,archived,-0.090249653,0.022944263,-0.13580602,-0.044693281,13131,95,False
+log index,common,quadratic,dropped,"state-year, state-month",2018,balanced,rebuilt,-0.080019669,0.021684432,-0.12307462,-0.036964721,13143,95,False
+log index,common,quadratic,dropped,"state-year, state-month",2019,all,archived,-0.031709179,0.018415692,-0.068232361,0.004814002,14780,104,False
+log index,common,quadratic,dropped,"state-year, state-month",2019,all,rebuilt,-0.029612749,0.017857185,-0.065028263,0.0058027663,14786,104,False
+log index,common,quadratic,dropped,"state-year, state-month",2019,balanced,archived,-0.029413807,0.018950267,-0.06702979,0.0082021764,13713,97,False
+log index,common,quadratic,dropped,"state-year, state-month",2019,balanced,rebuilt,-0.026446379,0.018324586,-0.062820395,0.0099276376,13635,97,False
+log index,common,quadratic,dropped,"year, month",2018 and 2019,all,archived,-0.02269825,0.015902995,-0.054230952,0.0088344517,21926,106,False
+log index,common,quadratic,dropped,"year, month",2018 and 2019,all,rebuilt,-0.01916207,0.015308802,-0.049516597,0.011192456,22038,106,False
+log index,common,quadratic,dropped,"year, month",2018 and 2019,balanced,archived,-0.019038073,0.016768207,-0.052331741,0.014255595,19795,95,False
+log index,common,quadratic,dropped,"year, month",2018 and 2019,balanced,rebuilt,-0.016449354,0.01607255,-0.04836178,0.015463071,19765,95,False
+log index,common,quadratic,dropped,"year, month",2018,all,archived,-0.090150518,0.02180263,-0.13338111,-0.04691993,14549,106,False
+log index,common,quadratic,dropped,"year, month",2018,all,rebuilt,-0.082145534,0.020704013,-0.12319777,-0.0410933,14652,106,False
+log index,common,quadratic,dropped,"year, month",2018,balanced,archived,-0.082213808,0.023031624,-0.12794364,-0.036483978,13131,95,False
+log index,common,quadratic,dropped,"year, month",2018,balanced,rebuilt,-0.073684504,0.02195204,-0.11727079,-0.030098214,13143,95,False
+log index,common,quadratic,dropped,"year, month",2019,all,archived,-0.0072846267,0.018517192,-0.044009109,0.029439856,14780,104,False
+log index,common,quadratic,dropped,"year, month",2019,all,rebuilt,-0.0056206177,0.018113132,-0.041543742,0.030302507,14786,104,False
+log index,common,quadratic,dropped,"year, month",2019,balanced,archived,-0.0059066959,0.019183526,-0.043985693,0.032172302,13713,97,False
+log index,common,quadratic,dropped,"year, month",2019,balanced,rebuilt,-0.0058813026,0.018722388,-0.043044949,0.031282344,13635,97,False
+log index,common,quadratic,dropped,"station-year, station-month",2018 and 2019,all,archived,-0.035247414,0.014568848,-0.064134749,-0.0063600791,21926,106,False
+log index,common,quadratic,dropped,"station-year, station-month",2018 and 2019,all,rebuilt,-0.032079521,0.013977946,-0.059795206,-0.0043638354,22038,106,False
+log index,common,quadratic,dropped,"station-year, station-month",2018 and 2019,balanced,archived,-0.040344575,0.014925983,-0.069980464,-0.010708687,19795,95,False
+log index,common,quadratic,dropped,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.035946256,0.014282471,-0.064304437,-0.0075880756,19765,95,False
+log index,common,quadratic,dropped,"station-year, station-month",2018,all,archived,-0.10200136,0.019802964,-0.14126698,-0.062735742,14549,106,False
+log index,common,quadratic,dropped,"station-year, station-month",2018,all,rebuilt,-0.094010524,0.019026206,-0.13173598,-0.056285072,14652,106,False
+log index,common,quadratic,dropped,"station-year, station-month",2018,balanced,archived,-0.10401475,0.020553348,-0.14482391,-0.0632056,13131,95,False
+log index,common,quadratic,dropped,"station-year, station-month",2018,balanced,rebuilt,-0.09426465,0.019704317,-0.13338803,-0.055141267,13143,95,False
+log index,common,quadratic,dropped,"station-year, station-month",2019,all,archived,-0.027950392,0.018011076,-0.063671114,0.0077703306,14780,104,False
+log index,common,quadratic,dropped,"station-year, station-month",2019,all,rebuilt,-0.025524321,0.017600333,-0.060430431,0.0093817885,14786,104,False
+log index,common,quadratic,dropped,"station-year, station-month",2019,balanced,archived,-0.032252172,0.018230318,-0.068439068,0.0039347238,13713,97,False
+log index,common,quadratic,dropped,"station-year, station-month",2019,balanced,rebuilt,-0.028951197,0.017795142,-0.064274275,0.0063718816,13635,97,False
+log index,common,quadratic,kept,"state-year, state-month",2018 and 2019,all,archived,-0.020834644,0.015347211,-0.051265329,0.0095960409,24135,106,False
+log index,common,quadratic,kept,"state-year, state-month",2018 and 2019,all,rebuilt,-0.017581857,0.014744645,-0.046817764,0.011654049,24245,106,False
+log index,common,quadratic,kept,"state-year, state-month",2018 and 2019,balanced,archived,-0.01911948,0.016131117,-0.05114819,0.012909231,21816,95,False
+log index,common,quadratic,kept,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.014483141,0.015432694,-0.045125116,0.016158835,21751,95,False
+log index,common,quadratic,kept,"state-year, state-month",2018,all,archived,-0.059194481,0.022644197,-0.10409374,-0.014295222,16067,106,False
+log index,common,quadratic,kept,"state-year, state-month",2018,all,rebuilt,-0.052096175,0.021687235,-0.095097956,-0.0090943932,16167,106,False
+log index,common,quadratic,kept,"state-year, state-month",2018,balanced,archived,-0.052894047,0.023827098,-0.10020331,-0.0055847848,14506,95,False
+log index,common,quadratic,kept,"state-year, state-month",2018,balanced,rebuilt,-0.043008774,0.022692198,-0.088064666,0.0020471171,14494,95,False
+log index,common,quadratic,kept,"state-year, state-month",2019,all,archived,-0.01196003,0.016831108,-0.045340564,0.021420503,16135,104,False
+log index,common,quadratic,kept,"state-year, state-month",2019,all,rebuilt,-0.009449467,0.016315341,-0.041807097,0.022908163,16139,104,False
+log index,common,quadratic,kept,"state-year, state-month",2019,balanced,archived,-0.010488782,0.017257133,-0.04474392,0.023766356,14964,97,False
+log index,common,quadratic,kept,"state-year, state-month",2019,balanced,rebuilt,-0.007414444,0.01670131,-0.040566281,0.025737393,14864,97,False
+log index,common,quadratic,kept,"year, month",2018 and 2019,all,archived,-0.01377416,0.0161857,-0.045867414,0.018319094,24135,106,False
+log index,common,quadratic,kept,"year, month",2018 and 2019,all,rebuilt,-0.010014298,0.015595609,-0.04093751,0.020908915,24245,106,False
+log index,common,quadratic,kept,"year, month",2018 and 2019,balanced,archived,-0.012368037,0.01702494,-0.046171455,0.02143538,21816,95,False
+log index,common,quadratic,kept,"year, month",2018 and 2019,balanced,rebuilt,-0.0085564345,0.016451117,-0.041220512,0.024107643,21751,95,False
+log index,common,quadratic,kept,"year, month",2018,all,archived,-0.063290746,0.023319858,-0.10952972,-0.017051775,16067,106,False
+log index,common,quadratic,kept,"year, month",2018,all,rebuilt,-0.055733598,0.022287489,-0.099925571,-0.011541626,16167,106,False
+log index,common,quadratic,kept,"year, month",2018,balanced,archived,-0.056749043,0.024483197,-0.105361,-0.0081370823,14506,95,False
+log index,common,quadratic,kept,"year, month",2018,balanced,rebuilt,-0.04811731,0.023532663,-0.094841964,-0.0013926566,14494,95,False
+log index,common,quadratic,kept,"year, month",2019,all,archived,0.0029022389,0.017092163,-0.030996035,0.036800513,16135,104,False
+log index,common,quadratic,kept,"year, month",2019,all,rebuilt,0.0053991066,0.016590899,-0.027505029,0.038303242,16139,104,False
+log index,common,quadratic,kept,"year, month",2019,balanced,archived,0.0023830361,0.017607239,-0.032567057,0.037333129,14964,97,False
+log index,common,quadratic,kept,"year, month",2019,balanced,rebuilt,0.0042752716,0.017145777,-0.029758827,0.03830937,14864,97,False
+log index,common,quadratic,kept,"station-year, station-month",2018 and 2019,all,archived,-0.022195747,0.01432412,-0.050597832,0.0062063369,24135,106,False
+log index,common,quadratic,kept,"station-year, station-month",2018 and 2019,all,rebuilt,-0.01869717,0.013799481,-0.046058991,0.0086646513,24245,106,False
+log index,common,quadratic,kept,"station-year, station-month",2018 and 2019,balanced,archived,-0.026851619,0.014779016,-0.056195703,0.0024924646,21816,95,False
+log index,common,quadratic,kept,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.022135509,0.014255261,-0.050439663,0.0061686455,21751,95,False
+log index,common,quadratic,kept,"station-year, station-month",2018,all,archived,-0.070102478,0.020202326,-0.11015996,-0.030044998,16067,106,False
+log index,common,quadratic,kept,"station-year, station-month",2018,all,rebuilt,-0.062429776,0.019553872,-0.10120149,-0.02365806,16167,106,False
+log index,common,quadratic,kept,"station-year, station-month",2018,balanced,archived,-0.071057785,0.020914944,-0.1125849,-0.029530674,14506,95,False
+log index,common,quadratic,kept,"station-year, station-month",2018,balanced,rebuilt,-0.061501604,0.020205699,-0.10162049,-0.021382714,14494,95,False
+log index,common,quadratic,kept,"station-year, station-month",2019,all,archived,-0.011643478,0.016496362,-0.044360121,0.021073166,16135,104,False
+log index,common,quadratic,kept,"station-year, station-month",2019,all,rebuilt,-0.0085103989,0.016028231,-0.040298614,0.023277816,16139,104,False
+log index,common,quadratic,kept,"station-year, station-month",2019,balanced,archived,-0.015958889,0.016732818,-0.049173271,0.017255492,14964,97,False
+log index,common,quadratic,kept,"station-year, station-month",2019,balanced,rebuilt,-0.012118173,0.016315463,-0.044504111,0.020267766,14864,97,False
+log index,common,flexible,dropped,"state-year, state-month",2018 and 2019,all,archived,-0.040664315,0.015059921,-0.070525356,-0.010803274,21882,106,False
+log index,common,flexible,dropped,"state-year, state-month",2018 and 2019,all,rebuilt,-0.037019176,0.014578647,-0.065925941,-0.0081124118,22036,106,False
+log index,common,flexible,dropped,"state-year, state-month",2018 and 2019,balanced,archived,-0.036901374,0.015891594,-0.068454506,-0.0053482422,19760,95,False
+log index,common,flexible,dropped,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.032077304,0.015209292,-0.06227571,-0.0018788973,19764,95,False
+log index,common,flexible,dropped,"state-year, state-month",2018,all,archived,-0.068416802,0.021488103,-0.11102374,-0.025809862,14512,106,False
+log index,common,flexible,dropped,"state-year, state-month",2018,all,rebuilt,-0.06065487,0.020482322,-0.10126753,-0.020042208,14651,106,False
+log index,common,flexible,dropped,"state-year, state-month",2018,balanced,archived,-0.06192078,0.022953283,-0.10749506,-0.016346498,13101,95,False
+log index,common,flexible,dropped,"state-year, state-month",2018,balanced,rebuilt,-0.051118939,0.021742821,-0.09428982,-0.0079480571,13143,95,False
+log index,common,flexible,dropped,"state-year, state-month",2019,all,archived,-0.029162276,0.017660788,-0.064188284,0.0058637316,14761,104,False
+log index,common,flexible,dropped,"state-year, state-month",2019,all,rebuilt,-0.026819566,0.017216802,-0.060965032,0.0073259006,14784,104,False
+log index,common,flexible,dropped,"state-year, state-month",2019,balanced,archived,-0.027103193,0.018233473,-0.06329635,0.0090899634,13700,97,False
+log index,common,flexible,dropped,"state-year, state-month",2019,balanced,rebuilt,-0.024918359,0.01768379,-0.060020405,0.010183686,13634,97,False
+log index,common,flexible,dropped,"year, month",2018 and 2019,all,archived,-0.022745463,0.01580184,-0.054077594,0.0085866676,21882,106,False
+log index,common,flexible,dropped,"year, month",2018 and 2019,all,rebuilt,-0.019111923,0.01559204,-0.050028059,0.011804212,22036,106,False
+log index,common,flexible,dropped,"year, month",2018 and 2019,balanced,archived,-0.017767621,0.016682017,-0.050890157,0.015354915,19760,95,False
+log index,common,flexible,dropped,"year, month",2018 and 2019,balanced,rebuilt,-0.015411186,0.016198286,-0.047573262,0.01675089,19764,95,False
+log index,common,flexible,dropped,"year, month",2018,all,archived,-0.062064698,0.0221161,-0.10591684,-0.018212556,14512,106,False
+log index,common,flexible,dropped,"year, month",2018,all,rebuilt,-0.054533721,0.021189746,-0.096549073,-0.012518368,14651,106,False
+log index,common,flexible,dropped,"year, month",2018,balanced,archived,-0.054257948,0.023428803,-0.10077639,-0.00773951,13101,95,False
+log index,common,flexible,dropped,"year, month",2018,balanced,rebuilt,-0.046011669,0.022640999,-0.090965903,-0.0010574346,13143,95,False
+log index,common,flexible,dropped,"year, month",2019,all,archived,-0.008880313,0.018704518,-0.045976314,0.028215688,14761,104,False
+log index,common,flexible,dropped,"year, month",2019,all,rebuilt,-0.0072701913,0.018423856,-0.043809565,0.029269182,14784,104,False
+log index,common,flexible,dropped,"year, month",2019,balanced,archived,-0.0073652414,0.019414258,-0.045902238,0.031171756,13700,97,False
+log index,common,flexible,dropped,"year, month",2019,balanced,rebuilt,-0.0084908341,0.018830136,-0.045868359,0.028886691,13634,97,False
+log index,common,flexible,dropped,"station-year, station-month",2018 and 2019,all,archived,-0.03805987,0.013988195,-0.065795877,-0.010323864,21882,106,False
+log index,common,flexible,dropped,"station-year, station-month",2018 and 2019,all,rebuilt,-0.034689598,0.013648573,-0.061752197,-0.0076269989,22036,106,False
+log index,common,flexible,dropped,"station-year, station-month",2018 and 2019,balanced,archived,-0.041628191,0.014550031,-0.070517618,-0.012738763,19760,95,False
+log index,common,flexible,dropped,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.03735185,0.014083006,-0.065313988,-0.0093897121,19764,95,False
+log index,common,flexible,dropped,"station-year, station-month",2018,all,archived,-0.073115588,0.01946212,-0.11170538,-0.034525799,14512,106,False
+log index,common,flexible,dropped,"station-year, station-month",2018,all,rebuilt,-0.065213414,0.018750011,-0.10239122,-0.028035607,14651,106,False
+log index,common,flexible,dropped,"station-year, station-month",2018,balanced,archived,-0.075582518,0.020248194,-0.11578578,-0.035379253,13101,95,False
+log index,common,flexible,dropped,"station-year, station-month",2018,balanced,rebuilt,-0.065461551,0.019452753,-0.10408545,-0.026837654,13143,95,False
+log index,common,flexible,dropped,"station-year, station-month",2019,all,archived,-0.022949385,0.017142546,-0.056947583,0.011048812,14761,104,False
+log index,common,flexible,dropped,"station-year, station-month",2019,all,rebuilt,-0.020681307,0.016831923,-0.054063456,0.012700842,14784,104,False
+log index,common,flexible,dropped,"station-year, station-month",2019,balanced,archived,-0.027189003,0.017376079,-0.061680247,0.0073022421,13700,97,False
+log index,common,flexible,dropped,"station-year, station-month",2019,balanced,rebuilt,-0.024944095,0.017071491,-0.058830736,0.0089425463,13634,97,False
+log index,common,flexible,kept,"state-year, state-month",2018 and 2019,all,archived,-0.02063685,0.01497762,-0.050334703,0.0090610026,24088,106,False
+log index,common,flexible,kept,"state-year, state-month",2018 and 2019,all,rebuilt,-0.017188968,0.014563778,-0.04606625,0.011688314,24243,106,False
+log index,common,flexible,kept,"state-year, state-month",2018 and 2019,balanced,archived,-0.0174424,0.015681158,-0.048577707,0.013692906,21778,95,False
+log index,common,flexible,kept,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.012587148,0.015170989,-0.042709502,0.017535206,21750,95,False
+log index,common,flexible,kept,"state-year, state-month",2018,all,archived,-0.031567051,0.021884545,-0.074960061,0.011825958,16028,106,False
+log index,common,flexible,kept,"state-year, state-month",2018,all,rebuilt,-0.025219966,0.021160299,-0.06717693,0.016736998,16166,106,False
+log index,common,flexible,kept,"state-year, state-month",2018,balanced,archived,-0.025475655,0.023415691,-0.071968059,0.021016749,14474,95,False
+log index,common,flexible,kept,"state-year, state-month",2018,balanced,rebuilt,-0.015496053,0.022369818,-0.059911852,0.028919746,14494,95,False
+log index,common,flexible,kept,"state-year, state-month",2019,all,archived,-0.010412702,0.016291609,-0.042723266,0.021897861,16114,104,False
+log index,common,flexible,kept,"state-year, state-month",2019,all,rebuilt,-0.007940543,0.015891616,-0.039457814,0.023576728,16137,104,False
+log index,common,flexible,kept,"state-year, state-month",2019,balanced,archived,-0.009419646,0.016629477,-0.042428896,0.023589604,14949,97,False
+log index,common,flexible,kept,"state-year, state-month",2019,balanced,rebuilt,-0.0069911812,0.016120578,-0.038990276,0.025007914,14863,97,False
+log index,common,flexible,kept,"year, month",2018 and 2019,all,archived,-0.013230364,0.015908555,-0.044774091,0.018313362,24088,106,False
+log index,common,flexible,kept,"year, month",2018 and 2019,all,rebuilt,-0.0094622352,0.015581047,-0.040356574,0.021432103,24243,106,False
+log index,common,flexible,kept,"year, month",2018 and 2019,balanced,archived,-0.010156623,0.016614783,-0.043145664,0.022832417,21778,95,False
+log index,common,flexible,kept,"year, month",2018 and 2019,balanced,rebuilt,-0.0064327334,0.016264355,-0.038725991,0.025860524,21750,95,False
+log index,common,flexible,kept,"year, month",2018,all,archived,-0.037884159,0.02296723,-0.083423934,0.0076556161,16028,106,False
+log index,common,flexible,kept,"year, month",2018,all,rebuilt,-0.031346942,0.022329678,-0.075622568,0.012928684,16166,106,False
+log index,common,flexible,kept,"year, month",2018,balanced,archived,-0.031360885,0.024338377,-0.079685303,0.016963532,14474,95,False
+log index,common,flexible,kept,"year, month",2018,balanced,rebuilt,-0.023194405,0.023666854,-0.070185498,0.023796688,14494,95,False
+log index,common,flexible,kept,"year, month",2019,all,archived,0.0010809122,0.017039101,-0.032712125,0.034873949,16114,104,False
+log index,common,flexible,kept,"year, month",2019,all,rebuilt,0.0032893574,0.016670379,-0.029772409,0.036351123,16137,104,False
+log index,common,flexible,kept,"year, month",2019,balanced,archived,0.00058571618,0.017392418,-0.033937961,0.035109393,14949,97,False
+log index,common,flexible,kept,"year, month",2019,balanced,rebuilt,0.0016213062,0.0169051,-0.031935053,0.035177665,14863,97,False
+log index,common,flexible,kept,"station-year, station-month",2018 and 2019,all,archived,-0.023291482,0.013807985,-0.050670166,0.0040872016,24088,106,False
+log index,common,flexible,kept,"station-year, station-month",2018 and 2019,all,rebuilt,-0.019688009,0.013479335,-0.046415041,0.0070390234,24243,106,False
+log index,common,flexible,kept,"station-year, station-month",2018 and 2019,balanced,archived,-0.026157567,0.014238826,-0.054429089,0.0021139552,21778,95,False
+log index,common,flexible,kept,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.021316326,0.013886903,-0.048889098,0.0062564461,21750,95,False
+log index,common,flexible,kept,"station-year, station-month",2018,all,archived,-0.042800124,0.019241063,-0.080951597,-0.0046486499,16028,106,False
+log index,common,flexible,kept,"station-year, station-month",2018,all,rebuilt,-0.035915836,0.01879873,-0.073190246,0.0013585728,16166,106,False
+log index,common,flexible,kept,"station-year, station-month",2018,balanced,archived,-0.044276209,0.020076377,-0.084138327,-0.0044140913,14474,95,False
+log index,common,flexible,kept,"station-year, station-month",2018,balanced,rebuilt,-0.034608272,0.019376221,-0.073080214,0.0038636693,14494,95,False
+log index,common,flexible,kept,"station-year, station-month",2019,all,archived,-0.0079735639,0.015825251,-0.039359216,0.023412088,16114,104,False
+log index,common,flexible,kept,"station-year, station-month",2019,all,rebuilt,-0.0051780384,0.015433156,-0.035786063,0.025429986,16137,104,False
+log index,common,flexible,kept,"station-year, station-month",2019,balanced,archived,-0.012350736,0.015941768,-0.043994896,0.019293423,14949,97,False
+log index,common,flexible,kept,"station-year, station-month",2019,balanced,rebuilt,-0.0093560812,0.015606516,-0.040334771,0.021622608,14863,97,False
+log index,none,quadratic,dropped,"state-year, state-month",2018 and 2019,all,archived,0.0027712789,0.012767956,-0.02254522,0.028087778,21926,106,False
+log index,none,quadratic,dropped,"state-year, state-month",2018 and 2019,all,rebuilt,0.0057300587,0.01238357,-0.018824273,0.030284391,22038,106,False
+log index,none,quadratic,dropped,"state-year, state-month",2018 and 2019,balanced,archived,0.0098896439,0.013530362,-0.016975207,0.036754495,19795,95,False
+log index,none,quadratic,dropped,"state-year, state-month",2018 and 2019,balanced,rebuilt,0.013439369,0.013105539,-0.012581987,0.039460725,19765,95,False
+log index,none,quadratic,dropped,"state-year, state-month",2018,all,archived,0.0032736505,0.015653679,-0.027764703,0.034312004,14549,106,False
+log index,none,quadratic,dropped,"state-year, state-month",2018,all,rebuilt,0.0078054224,0.015328954,-0.022589062,0.038199907,14652,106,False
+log index,none,quadratic,dropped,"state-year, state-month",2018,balanced,archived,0.011990773,0.016567809,-0.020905,0.044886545,13131,95,False
+log index,none,quadratic,dropped,"state-year, state-month",2018,balanced,rebuilt,0.017265143,0.016215538,-0.014931188,0.049461475,13143,95,False
+log index,none,quadratic,dropped,"state-year, state-month",2019,all,archived,0.014843025,0.015487649,-0.015873075,0.045559124,14780,104,False
+log index,none,quadratic,dropped,"state-year, state-month",2019,all,rebuilt,0.015081457,0.015090189,-0.014846373,0.045009288,14786,104,False
+log index,none,quadratic,dropped,"state-year, state-month",2019,balanced,archived,0.019049078,0.016108674,-0.012926388,0.051024544,13713,97,False
+log index,none,quadratic,dropped,"state-year, state-month",2019,balanced,rebuilt,0.019848513,0.015703692,-0.011323069,0.051020096,13635,97,False
+log index,none,quadratic,dropped,"year, month",2018 and 2019,all,archived,0.0077308401,0.01232415,-0.016705674,0.032167354,21926,106,False
+log index,none,quadratic,dropped,"year, month",2018 and 2019,all,rebuilt,0.010718843,0.012144295,-0.01336105,0.034798737,22038,106,False
+log index,none,quadratic,dropped,"year, month",2018 and 2019,balanced,archived,0.015038703,0.013135542,-0.011042224,0.04111963,19795,95,False
+log index,none,quadratic,dropped,"year, month",2018 and 2019,balanced,rebuilt,0.017594836,0.012943114,-0.0081040204,0.043293693,19765,95,False
+log index,none,quadratic,dropped,"year, month",2018,all,archived,0.0058649237,0.015105084,-0.024085668,0.035815515,14549,106,False
+log index,none,quadratic,dropped,"year, month",2018,all,rebuilt,0.010160022,0.014907965,-0.019399719,0.039719762,14652,106,False
+log index,none,quadratic,dropped,"year, month",2018,balanced,archived,0.016206906,0.015903472,-0.015369811,0.047783623,13131,95,False
+log index,none,quadratic,dropped,"year, month",2018,balanced,rebuilt,0.020515033,0.015736665,-0.010730484,0.051760551,13143,95,False
+log index,none,quadratic,dropped,"year, month",2019,all,archived,0.02255719,0.015141085,-0.0074715816,0.052585962,14780,104,False
+log index,none,quadratic,dropped,"year, month",2019,all,rebuilt,0.022708346,0.014798039,-0.0066400739,0.052056765,14786,104,False
+log index,none,quadratic,dropped,"year, month",2019,balanced,archived,0.025328649,0.015933028,-0.0062981626,0.05695546,13713,97,False
+log index,none,quadratic,dropped,"year, month",2019,balanced,rebuilt,0.024881442,0.015607652,-0.006099502,0.055862385,13635,97,False
+log index,none,quadratic,dropped,"station-year, station-month",2018 and 2019,all,archived,0.0097928246,0.013131446,-0.016244407,0.035830056,21926,106,False
+log index,none,quadratic,dropped,"station-year, station-month",2018 and 2019,all,rebuilt,0.012174888,0.012694291,-0.012995545,0.037345322,22038,106,False
+log index,none,quadratic,dropped,"station-year, station-month",2018 and 2019,balanced,archived,0.010442873,0.013477789,-0.016317592,0.037203339,19795,95,False
+log index,none,quadratic,dropped,"station-year, station-month",2018 and 2019,balanced,rebuilt,0.013418547,0.013061071,-0.012514516,0.03935161,19765,95,False
+log index,none,quadratic,dropped,"station-year, station-month",2018,all,archived,0.01146698,0.01657836,-0.021404846,0.044338805,14549,106,False
+log index,none,quadratic,dropped,"station-year, station-month",2018,all,rebuilt,0.015622058,0.016175355,-0.016450683,0.047694799,14652,106,False
+log index,none,quadratic,dropped,"station-year, station-month",2018,balanced,archived,0.012608985,0.0165469,-0.020245273,0.045463243,13131,95,False
+log index,none,quadratic,dropped,"station-year, station-month",2018,balanced,rebuilt,0.017221482,0.016190871,-0.014925871,0.049368835,13143,95,False
+log index,none,quadratic,dropped,"station-year, station-month",2019,all,archived,0.021191417,0.015805545,-0.010155153,0.052537988,14780,104,False
+log index,none,quadratic,dropped,"station-year, station-month",2019,all,rebuilt,0.020877671,0.015458729,-0.0097810722,0.051536415,14786,104,False
+log index,none,quadratic,dropped,"station-year, station-month",2019,balanced,archived,0.019389001,0.015968655,-0.012308529,0.051086531,13713,97,False
+log index,none,quadratic,dropped,"station-year, station-month",2019,balanced,rebuilt,0.019471431,0.015621461,-0.011536925,0.050479786,13635,97,False
+log index,none,quadratic,kept,"state-year, state-month",2018 and 2019,all,archived,0.021381627,0.012925529,-0.0042473088,0.047010563,24135,106,False
+log index,none,quadratic,kept,"state-year, state-month",2018 and 2019,all,rebuilt,0.024162951,0.012559236,-0.00073969445,0.049065595,24245,106,False
+log index,none,quadratic,kept,"state-year, state-month",2018 and 2019,balanced,archived,0.026714146,0.013587457,-0.00026406906,0.053692362,21816,95,False
+log index,none,quadratic,kept,"state-year, state-month",2018 and 2019,balanced,rebuilt,0.030153349,0.013194767,0.0039548293,0.056351869,21751,95,False
+log index,none,quadratic,kept,"state-year, state-month",2018,all,archived,0.031280627,0.015607819,0.00033320489,0.062228048,16067,106,False
+log index,none,quadratic,kept,"state-year, state-month",2018,all,rebuilt,0.035317161,0.015199868,0.00517863,0.065455691,16167,106,False
+log index,none,quadratic,kept,"state-year, state-month",2018,balanced,archived,0.038843937,0.016283317,0.0065130288,0.071174845,14506,95,False
+log index,none,quadratic,kept,"state-year, state-month",2018,balanced,rebuilt,0.04373069,0.015887335,0.012186015,0.075275366,14494,95,False
+log index,none,quadratic,kept,"state-year, state-month",2019,all,archived,0.031230909,0.014397898,0.0026760735,0.059785745,16135,104,False
+log index,none,quadratic,kept,"state-year, state-month",2019,all,rebuilt,0.031854643,0.013981755,0.00412513,0.059584156,16139,104,False
+log index,none,quadratic,kept,"state-year, state-month",2019,balanced,archived,0.034568098,0.015012971,0.0047675867,0.064368609,14964,97,False
+log index,none,quadratic,kept,"state-year, state-month",2019,balanced,rebuilt,0.035587954,0.014597303,0.006612536,0.064563372,14864,97,False
+log index,none,quadratic,kept,"year, month",2018 and 2019,all,archived,0.022150997,0.012686456,-0.003003902,0.047305895,24135,106,False
+log index,none,quadratic,kept,"year, month",2018 and 2019,all,rebuilt,0.024904248,0.012443191,0.00023169872,0.049576798,24245,106,False
+log index,none,quadratic,kept,"year, month",2018 and 2019,balanced,archived,0.026790424,0.013393581,0.0001971545,0.053383693,21816,95,False
+log index,none,quadratic,kept,"year, month",2018 and 2019,balanced,rebuilt,0.029963704,0.013163327,0.0038276101,0.056099798,21751,95,False
+log index,none,quadratic,kept,"year, month",2018,all,archived,0.03050239,0.015380274,6.1477595e-06,0.060998632,16067,106,False
+log index,none,quadratic,kept,"year, month",2018,all,rebuilt,0.03418149,0.015122759,0.0041958532,0.064167127,16167,106,False
+log index,none,quadratic,kept,"year, month",2018,balanced,archived,0.039129062,0.016049038,0.0072633211,0.070994802,14506,95,False
+log index,none,quadratic,kept,"year, month",2018,balanced,rebuilt,0.043359932,0.015841568,0.011906127,0.074813737,14494,95,False
+log index,none,quadratic,kept,"year, month",2019,all,archived,0.033770671,0.01396352,0.0060773218,0.06146402,16135,104,False
+log index,none,quadratic,kept,"year, month",2019,all,rebuilt,0.034487907,0.013534036,0.0076463384,0.061329475,16139,104,False
+log index,none,quadratic,kept,"year, month",2019,balanced,archived,0.034941518,0.014623456,0.0059141866,0.063968848,14964,97,False
+log index,none,quadratic,kept,"year, month",2019,balanced,rebuilt,0.03593214,0.014203097,0.0077392142,0.064125065,14864,97,False
+log index,none,quadratic,kept,"station-year, station-month",2018 and 2019,all,archived,0.025984356,0.013182218,-0.00015354791,0.052122259,24135,106,False
+log index,none,quadratic,kept,"station-year, station-month",2018 and 2019,all,rebuilt,0.028312194,0.012750918,0.0030294788,0.05359491,24245,106,False
+log index,none,quadratic,kept,"station-year, station-month",2018 and 2019,balanced,archived,0.026873427,0.01351907,3.0997046e-05,0.053715858,21816,95,False
+log index,none,quadratic,kept,"station-year, station-month",2018 and 2019,balanced,rebuilt,0.029957925,0.013117358,0.0039131025,0.056002748,21751,95,False
+log index,none,quadratic,kept,"station-year, station-month",2018,all,archived,0.036901503,0.016085573,0.0050067826,0.068796223,16067,106,False
+log index,none,quadratic,kept,"station-year, station-month",2018,all,rebuilt,0.040544703,0.015672154,0.0094697168,0.07161969,16167,106,False
+log index,none,quadratic,kept,"station-year, station-month",2018,balanced,archived,0.039181559,0.016106312,0.0072021,0.071161019,14506,95,False
+log index,none,quadratic,kept,"station-year, station-month",2018,balanced,rebuilt,0.043399951,0.015744439,0.012138998,0.074660905,14494,95,False
+log index,none,quadratic,kept,"station-year, station-month",2019,all,archived,0.035925911,0.014834201,0.006505771,0.06534605,16135,104,False
+log index,none,quadratic,kept,"station-year, station-month",2019,all,rebuilt,0.03615723,0.014395162,0.0076078214,0.064706639,16139,104,False
+log index,none,quadratic,kept,"station-year, station-month",2019,balanced,archived,0.034402531,0.014948707,0.004729582,0.06407548,14964,97,False
+log index,none,quadratic,kept,"station-year, station-month",2019,balanced,rebuilt,0.035076824,0.014529656,0.0062356845,0.063917964,14864,97,False
+log index,none,flexible,dropped,"state-year, state-month",2018 and 2019,all,archived,0.0080042735,0.012641247,-0.017060983,0.03306953,21882,106,False
+log index,none,flexible,dropped,"state-year, state-month",2018 and 2019,all,rebuilt,0.011489702,0.012637582,-0.013568289,0.036547693,22036,106,False
+log index,none,flexible,dropped,"state-year, state-month",2018 and 2019,balanced,archived,0.01563804,0.013504275,-0.011175014,0.042451093,19760,95,False
+log index,none,flexible,dropped,"state-year, state-month",2018 and 2019,balanced,rebuilt,0.019651791,0.013494229,-0.0071413177,0.0464449,19764,95,False
+log index,none,flexible,dropped,"state-year, state-month",2018,all,archived,0.025686931,0.016070529,-0.0061779587,0.05755182,14512,106,False
+log index,none,flexible,dropped,"state-year, state-month",2018,all,rebuilt,0.030268708,0.016084119,-0.0016231283,0.062160544,14651,106,False
+log index,none,flexible,dropped,"state-year, state-month",2018,balanced,archived,0.034172239,0.01702441,0.00036987375,0.067974604,13101,95,False
+log index,none,flexible,dropped,"state-year, state-month",2018,balanced,rebuilt,0.039595069,0.017076493,0.0056892912,0.073500846,13143,95,False
+log index,none,flexible,dropped,"state-year, state-month",2019,all,archived,0.0058745517,0.015246642,-0.024363568,0.036112671,14761,104,False
+log index,none,flexible,dropped,"state-year, state-month",2019,all,rebuilt,0.0065991416,0.014935341,-0.023021586,0.036219869,14784,104,False
+log index,none,flexible,dropped,"state-year, state-month",2019,balanced,archived,0.010176644,0.015979791,-0.021542991,0.04189628,13700,97,False
+log index,none,flexible,dropped,"state-year, state-month",2019,balanced,rebuilt,0.010474511,0.015585028,-0.020461525,0.041410546,13634,97,False
+log index,none,flexible,dropped,"year, month",2018 and 2019,all,archived,0.013122634,0.012303076,-0.011272093,0.037517362,21882,106,False
+log index,none,flexible,dropped,"year, month",2018 and 2019,all,rebuilt,0.01647379,0.012570562,-0.0084513136,0.041398893,22036,106,False
+log index,none,flexible,dropped,"year, month",2018 and 2019,balanced,archived,0.021351311,0.013182441,-0.0048227346,0.047525356,19760,95,False
+log index,none,flexible,dropped,"year, month",2018 and 2019,balanced,rebuilt,0.024156252,0.013403869,-0.0024574454,0.050769949,19764,95,False
+log index,none,flexible,dropped,"year, month",2018,all,archived,0.028368015,0.015476411,-0.0023188481,0.059054879,14512,106,False
+log index,none,flexible,dropped,"year, month",2018,all,rebuilt,0.03237804,0.015699092,0.0012496406,0.06350644,14651,106,False
+log index,none,flexible,dropped,"year, month",2018,balanced,archived,0.03872053,0.016258086,0.0064397196,0.071001341,13101,95,False
+log index,none,flexible,dropped,"year, month",2018,balanced,rebuilt,0.042723608,0.016609023,0.009746004,0.075701212,13143,95,False
+log index,none,flexible,dropped,"year, month",2019,all,archived,0.013191357,0.015148431,-0.016851983,0.043234697,14761,104,False
+log index,none,flexible,dropped,"year, month",2019,all,rebuilt,0.013587998,0.014953651,-0.016069042,0.043245037,14784,104,False
+log index,none,flexible,dropped,"year, month",2019,balanced,archived,0.01652096,0.015996255,-0.015231355,0.048273275,13700,97,False
+log index,none,flexible,dropped,"year, month",2019,balanced,rebuilt,0.015246048,0.015643416,-0.015805888,0.046297983,13634,97,False
+log index,none,flexible,dropped,"station-year, station-month",2018 and 2019,all,archived,0.014387997,0.012931837,-0.011253448,0.040029441,21882,106,False
+log index,none,flexible,dropped,"station-year, station-month",2018 and 2019,all,rebuilt,0.017104446,0.012899708,-0.0084732928,0.042682184,22036,106,False
+log index,none,flexible,dropped,"station-year, station-month",2018 and 2019,balanced,archived,0.016374334,0.013410283,-0.010252097,0.043000765,19760,95,False
+log index,none,flexible,dropped,"station-year, station-month",2018 and 2019,balanced,rebuilt,0.019535464,0.0134324,-0.0071348797,0.046205809,19764,95,False
+log index,none,flexible,dropped,"station-year, station-month",2018,all,archived,0.034323388,0.016970502,0.00067401696,0.06797276,14512,106,False
+log index,none,flexible,dropped,"station-year, station-month",2018,all,rebuilt,0.038340891,0.01693239,0.0047670901,0.071914692,14651,106,False
+log index,none,flexible,dropped,"station-year, station-month",2018,balanced,archived,0.035305608,0.017018,0.0015159701,0.069095245,13101,95,False
+log index,none,flexible,dropped,"station-year, station-month",2018,balanced,rebuilt,0.039820585,0.017052238,0.0059629667,0.073678203,13143,95,False
+log index,none,flexible,dropped,"station-year, station-month",2019,all,archived,0.012371267,0.015561589,-0.018491475,0.043234008,14761,104,False
+log index,none,flexible,dropped,"station-year, station-month",2019,all,rebuilt,0.012285595,0.01528333,-0.018025284,0.042596475,14784,104,False
+log index,none,flexible,dropped,"station-year, station-month",2019,balanced,archived,0.011194181,0.015815086,-0.020198516,0.042586878,13700,97,False
+log index,none,flexible,dropped,"station-year, station-month",2019,balanced,rebuilt,0.010536276,0.01554,-0.020310381,0.041382933,13634,97,False
+log index,none,flexible,kept,"state-year, state-month",2018 and 2019,all,archived,0.025782295,0.012465009,0.0010664849,0.050498106,24088,106,False
+log index,none,flexible,kept,"state-year, state-month",2018 and 2019,all,rebuilt,0.029084432,0.012405732,0.0044861567,0.053682706,24243,106,False
+log index,none,flexible,kept,"state-year, state-month",2018 and 2019,balanced,archived,0.032580366,0.013123156,0.0065240329,0.058636699,21778,95,False
+log index,none,flexible,kept,"state-year, state-month",2018 and 2019,balanced,rebuilt,0.036308814,0.013056538,0.010384752,0.062232876,21750,95,False
+log index,none,flexible,kept,"state-year, state-month",2018,all,archived,0.050220072,0.015519433,0.019447903,0.08099224,16028,106,False
+log index,none,flexible,kept,"state-year, state-month",2018,all,rebuilt,0.05376255,0.015505843,0.023017327,0.084507772,16166,106,False
+log index,none,flexible,kept,"state-year, state-month",2018,balanced,archived,0.058046764,0.016252723,0.025776601,0.090316928,14474,95,False
+log index,none,flexible,kept,"state-year, state-month",2018,balanced,rebuilt,0.062701479,0.016215651,0.030504924,0.094898034,14494,95,False
+log index,none,flexible,kept,"state-year, state-month",2019,all,archived,0.019688271,0.013852898,-0.007785686,0.047162227,16114,104,False
+log index,none,flexible,kept,"state-year, state-month",2019,all,rebuilt,0.020607136,0.013608639,-0.0063823905,0.047596663,16137,104,False
+log index,none,flexible,kept,"state-year, state-month",2019,balanced,archived,0.023225487,0.014392675,-0.0053437466,0.051794721,14949,97,False
+log index,none,flexible,kept,"state-year, state-month",2019,balanced,rebuilt,0.023858803,0.014072632,-0.0040751505,0.051792756,14863,97,False
+log index,none,flexible,kept,"year, month",2018 and 2019,all,archived,0.027037594,0.012219981,0.0028076301,0.051267558,24088,106,False
+log index,none,flexible,kept,"year, month",2018 and 2019,all,rebuilt,0.030120842,0.012339837,0.0056532241,0.05458846,24243,106,False
+log index,none,flexible,kept,"year, month",2018 and 2019,balanced,archived,0.033392986,0.012900001,0.0077797309,0.059006241,21778,95,False
+log index,none,flexible,kept,"year, month",2018 and 2019,balanced,rebuilt,0.036637701,0.013047402,0.010731778,0.062543624,21750,95,False
+log index,none,flexible,kept,"year, month",2018,all,archived,0.049670119,0.015301215,0.019330636,0.080009602,16028,106,False
+log index,none,flexible,kept,"year, month",2018,all,rebuilt,0.052666733,0.015427795,0.022076266,0.083257201,16166,106,False
+log index,none,flexible,kept,"year, month",2018,balanced,archived,0.058732058,0.015991857,0.026979851,0.090484266,14474,95,False
+log index,none,flexible,kept,"year, month",2018,balanced,rebuilt,0.062463615,0.016135839,0.03042553,0.094501701,14494,95,False
+log index,none,flexible,kept,"year, month",2019,all,archived,0.02286414,0.013423363,-0.0037579334,0.049486214,16114,104,False
+log index,none,flexible,kept,"year, month",2019,all,rebuilt,0.023638446,0.013231524,-0.0026031603,0.049880053,16137,104,False
+log index,none,flexible,kept,"year, month",2019,balanced,archived,0.024616155,0.013977981,-0.0031299192,0.052362228,14949,97,False
+log index,none,flexible,kept,"year, month",2019,balanced,rebuilt,0.025029383,0.013708128,-0.0021810358,0.052239803,14863,97,False
+log index,none,flexible,kept,"station-year, station-month",2018 and 2019,all,archived,0.029703084,0.012729038,0.0044637528,0.054942415,24088,106,False
+log index,none,flexible,kept,"station-year, station-month",2018 and 2019,all,rebuilt,0.032442926,0.012627302,0.0074053196,0.057480532,24243,106,False
+log index,none,flexible,kept,"station-year, station-month",2018 and 2019,balanced,archived,0.032719183,0.013042196,0.0068235973,0.058614768,21778,95,False
+log index,none,flexible,kept,"station-year, station-month",2018 and 2019,balanced,rebuilt,0.035970116,0.012981715,0.010194617,0.061745615,21750,95,False
+log index,none,flexible,kept,"station-year, station-month",2018,all,archived,0.056307033,0.016113118,0.024357698,0.088256369,16028,106,False
+log index,none,flexible,kept,"station-year, station-month",2018,all,rebuilt,0.059275041,0.016111942,0.027328037,0.091222045,16166,106,False
+log index,none,flexible,kept,"station-year, station-month",2018,balanced,archived,0.058737562,0.016120346,0.026730238,0.090744886,14474,95,False
+log index,none,flexible,kept,"station-year, station-month",2018,balanced,rebuilt,0.062582409,0.016095862,0.030623697,0.09454112,14494,95,False
+log index,none,flexible,kept,"station-year, station-month",2019,all,archived,0.024185824,0.014168782,-0.0039146127,0.052286261,16114,104,False
+log index,none,flexible,kept,"station-year, station-month",2019,all,rebuilt,0.02454371,0.013846401,-0.0029173601,0.052004781,16137,104,False
+log index,none,flexible,kept,"station-year, station-month",2019,balanced,archived,0.023358456,0.014239079,-0.0049058914,0.051622804,14949,97,False
+log index,none,flexible,kept,"station-year, station-month",2019,balanced,rebuilt,0.023513465,0.013956221,-0.004189414,0.051216344,14863,97,False
+log NO2,by year,quadratic,dropped,"state-year, state-month",2018 and 2019,all,archived,-0.11257223,0.019409658,-0.15107119,-0.074073263,21562,103,True
+log NO2,by year,quadratic,dropped,"state-year, state-month",2018 and 2019,all,rebuilt,-0.11095092,0.018872293,-0.14838402,-0.073517815,21669,103,False
+log NO2,by year,quadratic,dropped,"state-year, state-month",2018 and 2019,balanced,archived,-0.10449375,0.019580548,-0.14338241,-0.065605089,19320,93,False
+log NO2,by year,quadratic,dropped,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.10120927,0.018909919,-0.138766,-0.063652537,19285,93,False
+log NO2,by year,quadratic,dropped,"state-year, state-month",2018,all,archived,-0.13133034,0.023882612,-0.17870139,-0.08395929,14300,103,False
+log NO2,by year,quadratic,dropped,"state-year, state-month",2018,all,rebuilt,-0.12942021,0.023526167,-0.17608425,-0.082756167,14398,103,False
+log NO2,by year,quadratic,dropped,"state-year, state-month",2018,balanced,archived,-0.1184786,0.024589662,-0.16731579,-0.069641409,12931,93,False
+log NO2,by year,quadratic,dropped,"state-year, state-month",2018,balanced,rebuilt,-0.11554803,0.024229429,-0.16366977,-0.067426294,12938,93,False
+log NO2,by year,quadratic,dropped,"state-year, state-month",2019,all,archived,-0.11912673,0.018991612,-0.15680555,-0.081447916,14515,101,False
+log NO2,by year,quadratic,dropped,"state-year, state-month",2019,all,rebuilt,-0.11725931,0.018418326,-0.15380074,-0.080717875,14516,101,False
+log NO2,by year,quadratic,dropped,"state-year, state-month",2019,balanced,archived,-0.11968277,0.019477891,-0.15835658,-0.081008957,13396,95,False
+log NO2,by year,quadratic,dropped,"state-year, state-month",2019,balanced,rebuilt,-0.11635246,0.018826873,-0.15373366,-0.078971265,13313,95,False
+log NO2,by year,quadratic,dropped,"year, month",2018 and 2019,all,archived,-0.075204035,0.021989521,-0.11882014,-0.031587925,21562,103,False
+log NO2,by year,quadratic,dropped,"year, month",2018 and 2019,all,rebuilt,-0.073868205,0.021794481,-0.11709745,-0.030638955,21669,103,False
+log NO2,by year,quadratic,dropped,"year, month",2018 and 2019,balanced,archived,-0.063891721,0.022259297,-0.10810061,-0.019682835,19320,93,False
+log NO2,by year,quadratic,dropped,"year, month",2018 and 2019,balanced,rebuilt,-0.062324537,0.022068681,-0.10615484,-0.018494231,19285,93,False
+log NO2,by year,quadratic,dropped,"year, month",2018,all,archived,-0.095744434,0.027384242,-0.15006095,-0.041427921,14300,103,False
+log NO2,by year,quadratic,dropped,"year, month",2018,all,rebuilt,-0.093970944,0.027333757,-0.14818732,-0.039754566,14398,103,False
+log NO2,by year,quadratic,dropped,"year, month",2018,balanced,archived,-0.078764761,0.028058354,-0.13449107,-0.023038449,12931,93,False
+log NO2,by year,quadratic,dropped,"year, month",2018,balanced,rebuilt,-0.077642471,0.027953338,-0.13316021,-0.022124729,12938,93,False
+log NO2,by year,quadratic,dropped,"year, month",2019,all,archived,-0.090144328,0.019186995,-0.12821078,-0.052077875,14515,101,False
+log NO2,by year,quadratic,dropped,"year, month",2019,all,rebuilt,-0.088643154,0.018828705,-0.12599877,-0.05128754,14516,101,False
+log NO2,by year,quadratic,dropped,"year, month",2019,balanced,archived,-0.085844748,0.019584846,-0.12473092,-0.046958577,13396,95,False
+log NO2,by year,quadratic,dropped,"year, month",2019,balanced,rebuilt,-0.083751887,0.019285567,-0.12204383,-0.045459941,13313,95,False
+log NO2,by year,quadratic,dropped,"station-year, station-month",2018 and 2019,all,archived,-0.15483821,0.014861463,-0.18431585,-0.12536057,21562,103,False
+log NO2,by year,quadratic,dropped,"station-year, station-month",2018 and 2019,all,rebuilt,-0.15231486,0.014815549,-0.18170143,-0.12292829,21669,103,False
+log NO2,by year,quadratic,dropped,"station-year, station-month",2018 and 2019,balanced,archived,-0.14825079,0.015135018,-0.17831024,-0.11819133,19320,93,False
+log NO2,by year,quadratic,dropped,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.1443665,0.015015959,-0.17418949,-0.11454351,19285,93,False
+log NO2,by year,quadratic,dropped,"station-year, station-month",2018,all,archived,-0.14318253,0.019864556,-0.18258378,-0.10378128,14300,103,False
+log NO2,by year,quadratic,dropped,"station-year, station-month",2018,all,rebuilt,-0.14168453,0.019806826,-0.18097127,-0.10239778,14398,103,False
+log NO2,by year,quadratic,dropped,"station-year, station-month",2018,balanced,archived,-0.13935207,0.020095729,-0.17926392,-0.099440217,12931,93,False
+log NO2,by year,quadratic,dropped,"station-year, station-month",2018,balanced,rebuilt,-0.13686298,0.020112534,-0.17680821,-0.096917749,12938,93,False
+log NO2,by year,quadratic,dropped,"station-year, station-month",2019,all,archived,-0.18370103,0.016863521,-0.21715777,-0.15024428,14515,101,False
+log NO2,by year,quadratic,dropped,"station-year, station-month",2019,all,rebuilt,-0.18089347,0.01645923,-0.21354812,-0.14823883,14516,101,False
+log NO2,by year,quadratic,dropped,"station-year, station-month",2019,balanced,archived,-0.18111888,0.017331138,-0.21553026,-0.1467075,13396,95,False
+log NO2,by year,quadratic,dropped,"station-year, station-month",2019,balanced,rebuilt,-0.17733638,0.016886244,-0.21086441,-0.14380835,13313,95,False
+log NO2,by year,quadratic,kept,"state-year, state-month",2018 and 2019,all,archived,-0.087415369,0.018218103,-0.12355089,-0.051279848,23692,103,False
+log NO2,by year,quadratic,kept,"state-year, state-month",2018 and 2019,all,rebuilt,-0.085931357,0.017784049,-0.12120593,-0.05065678,23797,103,False
+log NO2,by year,quadratic,kept,"state-year, state-month",2018 and 2019,balanced,archived,-0.082435176,0.018501932,-0.11918161,-0.045688742,21257,93,False
+log NO2,by year,quadratic,kept,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.079315638,0.01801874,-0.11510241,-0.043528865,21187,93,False
+log NO2,by year,quadratic,kept,"state-year, state-month",2018,all,archived,-0.10860505,0.021938121,-0.15211921,-0.065090892,15763,103,False
+log NO2,by year,quadratic,kept,"state-year, state-month",2018,all,rebuilt,-0.10685989,0.021570716,-0.1496453,-0.064074474,15858,103,False
+log NO2,by year,quadratic,kept,"state-year, state-month",2018,balanced,archived,-0.098775111,0.022403171,-0.14326974,-0.054280481,14253,93,False
+log NO2,by year,quadratic,kept,"state-year, state-month",2018,balanced,rebuilt,-0.09578075,0.022061266,-0.13959633,-0.051965172,14236,93,False
+log NO2,by year,quadratic,kept,"state-year, state-month",2019,all,archived,-0.090987288,0.017303445,-0.12531683,-0.056657747,15818,101,False
+log NO2,by year,quadratic,kept,"state-year, state-month",2019,all,rebuilt,-0.089274864,0.016883701,-0.12277165,-0.055778081,15817,101,False
+log NO2,by year,quadratic,kept,"state-year, state-month",2019,balanced,archived,-0.093221655,0.017993813,-0.12894879,-0.057494518,14592,95,False
+log NO2,by year,quadratic,kept,"state-year, state-month",2019,balanced,rebuilt,-0.090142858,0.017628258,-0.12514418,-0.055141539,14487,95,False
+log NO2,by year,quadratic,kept,"year, month",2018 and 2019,all,archived,-0.06663362,0.020881582,-0.10805214,-0.0252151,23692,103,False
+log NO2,by year,quadratic,kept,"year, month",2018 and 2019,all,rebuilt,-0.065701736,0.020586749,-0.10653546,-0.024868016,23797,103,False
+log NO2,by year,quadratic,kept,"year, month",2018 and 2019,balanced,archived,-0.059170294,0.021155155,-0.10118626,-0.017154329,21257,93,False
+log NO2,by year,quadratic,kept,"year, month",2018 and 2019,balanced,rebuilt,-0.05729546,0.020931839,-0.098867898,-0.015723021,21187,93,False
+log NO2,by year,quadratic,kept,"year, month",2018,all,archived,-0.083789553,0.025238162,-0.13384933,-0.033729778,15763,103,False
+log NO2,by year,quadratic,kept,"year, month",2018,all,rebuilt,-0.082530008,0.025000597,-0.13211857,-0.032941443,15858,103,False
+log NO2,by year,quadratic,kept,"year, month",2018,balanced,archived,-0.071623133,0.025802639,-0.1228694,-0.020376865,14253,93,False
+log NO2,by year,quadratic,kept,"year, month",2018,balanced,rebuilt,-0.070393071,0.025577756,-0.1211927,-0.019593439,14236,93,False
+log NO2,by year,quadratic,kept,"year, month",2019,all,archived,-0.07890517,0.017945889,-0.1145093,-0.043301037,15818,101,False
+log NO2,by year,quadratic,kept,"year, month",2019,all,rebuilt,-0.077575893,0.017564994,-0.11242434,-0.042727445,15817,101,False
+log NO2,by year,quadratic,kept,"year, month",2019,balanced,archived,-0.077048653,0.018448577,-0.11367873,-0.040418571,14592,95,False
+log NO2,by year,quadratic,kept,"year, month",2019,balanced,rebuilt,-0.074320195,0.018155191,-0.11036775,-0.038272637,14487,95,False
+log NO2,by year,quadratic,kept,"station-year, station-month",2018 and 2019,all,archived,-0.12878043,0.013581747,-0.15571976,-0.1018411,23692,103,False
+log NO2,by year,quadratic,kept,"station-year, station-month",2018 and 2019,all,rebuilt,-0.12593402,0.013537411,-0.15278541,-0.099082631,23797,103,False
+log NO2,by year,quadratic,kept,"station-year, station-month",2018 and 2019,balanced,archived,-0.1221558,0.013273368,-0.14851786,-0.095793749,21257,93,False
+log NO2,by year,quadratic,kept,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.11799274,0.013265771,-0.14433971,-0.091645779,21187,93,False
+log NO2,by year,quadratic,kept,"station-year, station-month",2018,all,archived,-0.12067197,0.017888726,-0.15615417,-0.085189764,15763,103,False
+log NO2,by year,quadratic,kept,"station-year, station-month",2018,all,rebuilt,-0.11883287,0.017811856,-0.15416261,-0.083503143,15858,103,False
+log NO2,by year,quadratic,kept,"station-year, station-month",2018,balanced,archived,-0.11605075,0.017726114,-0.15125634,-0.080845157,14253,93,False
+log NO2,by year,quadratic,kept,"station-year, station-month",2018,balanced,rebuilt,-0.11331814,0.017783673,-0.14863805,-0.077998231,14236,93,False
+log NO2,by year,quadratic,kept,"station-year, station-month",2019,all,archived,-0.15405142,0.014611051,-0.18303933,-0.12506351,15818,101,False
+log NO2,by year,quadratic,kept,"station-year, station-month",2019,all,rebuilt,-0.15095088,0.014253045,-0.17922852,-0.12267325,15817,101,False
+log NO2,by year,quadratic,kept,"station-year, station-month",2019,balanced,archived,-0.15125251,0.014757234,-0.18055334,-0.12195168,14592,95,False
+log NO2,by year,quadratic,kept,"station-year, station-month",2019,balanced,rebuilt,-0.14709812,0.014455869,-0.17580059,-0.11839565,14487,95,False
+log NO2,by year,flexible,dropped,"state-year, state-month",2018 and 2019,all,archived,-0.11616202,0.019620921,-0.15508003,-0.07724402,21519,103,False
+log NO2,by year,flexible,dropped,"state-year, state-month",2018 and 2019,all,rebuilt,-0.11295057,0.019234417,-0.15110194,-0.074799194,21668,103,False
+log NO2,by year,flexible,dropped,"state-year, state-month",2018 and 2019,balanced,archived,-0.10685613,0.019815889,-0.1462122,-0.067500062,19285,93,False
+log NO2,by year,flexible,dropped,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.10220882,0.019232866,-0.14040695,-0.064010687,19284,93,False
+log NO2,by year,flexible,dropped,"state-year, state-month",2018,all,archived,-0.11426105,0.024074894,-0.16201349,-0.066508615,14264,103,False
+log NO2,by year,flexible,dropped,"state-year, state-month",2018,all,rebuilt,-0.11064828,0.023746198,-0.15774875,-0.063547811,14398,103,False
+log NO2,by year,flexible,dropped,"state-year, state-month",2018,balanced,archived,-0.10030389,0.024854357,-0.14966679,-0.050940996,12901,93,False
+log NO2,by year,flexible,dropped,"state-year, state-month",2018,balanced,rebuilt,-0.09536077,0.024603448,-0.14422534,-0.046496199,12938,93,False
+log NO2,by year,flexible,dropped,"state-year, state-month",2019,all,archived,-0.13097568,0.021518846,-0.17366846,-0.088282901,14497,101,False
+log NO2,by year,flexible,dropped,"state-year, state-month",2019,all,rebuilt,-0.12691765,0.021068597,-0.16871714,-0.085118149,14515,101,False
+log NO2,by year,flexible,dropped,"state-year, state-month",2019,balanced,archived,-0.1294786,0.022078838,-0.17331665,-0.085640548,13383,95,False
+log NO2,by year,flexible,dropped,"state-year, state-month",2019,balanced,rebuilt,-0.12521379,0.021494025,-0.16789068,-0.082536904,13312,95,False
+log NO2,by year,flexible,dropped,"year, month",2018 and 2019,all,archived,-0.073756071,0.022287626,-0.11796347,-0.029548671,21519,103,False
+log NO2,by year,flexible,dropped,"year, month",2018 and 2019,all,rebuilt,-0.071533351,0.022342682,-0.11584996,-0.027216746,21668,103,False
+log NO2,by year,flexible,dropped,"year, month",2018 and 2019,balanced,archived,-0.061527329,0.022483103,-0.10618071,-0.016873946,19285,93,False
+log NO2,by year,flexible,dropped,"year, month",2018 and 2019,balanced,rebuilt,-0.059113193,0.022529134,-0.103858,-0.014368387,19284,93,False
+log NO2,by year,flexible,dropped,"year, month",2018,all,archived,-0.077885041,0.027708792,-0.1328453,-0.022924784,14264,103,False
+log NO2,by year,flexible,dropped,"year, month",2018,all,rebuilt,-0.074413848,0.027736639,-0.12942934,-0.019398357,14398,103,False
+log NO2,by year,flexible,dropped,"year, month",2018,balanced,archived,-0.060254126,0.028427846,-0.11671428,-0.00379397,12901,93,False
+log NO2,by year,flexible,dropped,"year, month",2018,balanced,rebuilt,-0.057287991,0.028449939,-0.11379203,-0.0007839571,12938,93,False
+log NO2,by year,flexible,dropped,"year, month",2019,all,archived,-0.098187679,0.021465586,-0.14077479,-0.055600568,14497,101,False
+log NO2,by year,flexible,dropped,"year, month",2019,all,rebuilt,-0.095021027,0.021336543,-0.13735212,-0.052689933,14515,101,False
+log NO2,by year,flexible,dropped,"year, month",2019,balanced,archived,-0.091675021,0.021845302,-0.13504938,-0.048300662,13383,95,False
+log NO2,by year,flexible,dropped,"year, month",2019,balanced,rebuilt,-0.089158523,0.021773489,-0.1323903,-0.04592675,13312,95,False
+log NO2,by year,flexible,dropped,"station-year, station-month",2018 and 2019,all,archived,-0.14952796,0.015490403,-0.18025311,-0.11880282,21519,103,False
+log NO2,by year,flexible,dropped,"station-year, station-month",2018 and 2019,all,rebuilt,-0.14609775,0.015687316,-0.17721347,-0.11498203,21668,103,False
+log NO2,by year,flexible,dropped,"station-year, station-month",2018 and 2019,balanced,archived,-0.14116304,0.015647139,-0.17223961,-0.11008647,19285,93,False
+log NO2,by year,flexible,dropped,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.13610085,0.015637463,-0.1671582,-0.1050435,19284,93,False
+log NO2,by year,flexible,dropped,"station-year, station-month",2018,all,archived,-0.1239401,0.020435278,-0.16447338,-0.083406825,14264,103,False
+log NO2,by year,flexible,dropped,"station-year, station-month",2018,all,rebuilt,-0.12087791,0.020479478,-0.16149886,-0.080256968,14398,103,False
+log NO2,by year,flexible,dropped,"station-year, station-month",2018,balanced,archived,-0.11778934,0.020490466,-0.15848517,-0.077093504,12901,93,False
+log NO2,by year,flexible,dropped,"station-year, station-month",2018,balanced,rebuilt,-0.11316378,0.020702796,-0.15428132,-0.072046238,12938,93,False
+log NO2,by year,flexible,dropped,"station-year, station-month",2019,all,archived,-0.19377668,0.019539304,-0.2325421,-0.15501126,14497,101,False
+log NO2,by year,flexible,dropped,"station-year, station-month",2019,all,rebuilt,-0.18925629,0.019138605,-0.22722674,-0.15128584,14515,101,False
+log NO2,by year,flexible,dropped,"station-year, station-month",2019,balanced,archived,-0.18860357,0.019896892,-0.22810932,-0.14909782,13383,95,False
+log NO2,by year,flexible,dropped,"station-year, station-month",2019,balanced,rebuilt,-0.18425275,0.019577409,-0.22312416,-0.14538135,13312,95,False
+log NO2,by year,flexible,kept,"state-year, state-month",2018 and 2019,all,archived,-0.0851825,0.018343928,-0.12156759,-0.048797405,23646,103,False
+log NO2,by year,flexible,kept,"state-year, state-month",2018 and 2019,all,rebuilt,-0.082020847,0.018017936,-0.11775934,-0.046282357,23796,103,False
+log NO2,by year,flexible,kept,"state-year, state-month",2018 and 2019,balanced,archived,-0.078057215,0.018740277,-0.11527702,-0.040837406,21219,93,False
+log NO2,by year,flexible,kept,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.07473764,0.018304849,-0.11109265,-0.03838263,21186,93,False
+log NO2,by year,flexible,kept,"state-year, state-month",2018,all,archived,-0.087334812,0.021977168,-0.13092642,-0.043743203,15725,103,False
+log NO2,by year,flexible,kept,"state-year, state-month",2018,all,rebuilt,-0.084422752,0.021633552,-0.1273328,-0.041512704,15858,103,False
+log NO2,by year,flexible,kept,"state-year, state-month",2018,balanced,archived,-0.077100462,0.02265946,-0.12210411,-0.032096818,14221,93,False
+log NO2,by year,flexible,kept,"state-year, state-month",2018,balanced,rebuilt,-0.072866158,0.022341794,-0.11723889,-0.028493426,14236,93,False
+log NO2,by year,flexible,kept,"state-year, state-month",2019,all,archived,-0.096078609,0.019818647,-0.13539824,-0.056758978,15798,101,False
+log NO2,by year,flexible,kept,"state-year, state-month",2019,all,rebuilt,-0.092528333,0.019539372,-0.13129389,-0.053762775,15816,101,False
+log NO2,by year,flexible,kept,"state-year, state-month",2019,balanced,archived,-0.096738296,0.020639617,-0.13771874,-0.055757852,14577,95,False
+log NO2,by year,flexible,kept,"state-year, state-month",2019,balanced,rebuilt,-0.093244029,0.020403083,-0.13375483,-0.052733229,14486,95,False
+log NO2,by year,flexible,kept,"year, month",2018 and 2019,all,archived,-0.063547256,0.021015636,-0.10523167,-0.021862842,23646,103,False
+log NO2,by year,flexible,kept,"year, month",2018 and 2019,all,rebuilt,-0.061526026,0.020923535,-0.10302776,-0.020024294,23796,103,False
+log NO2,by year,flexible,kept,"year, month",2018 and 2019,balanced,archived,-0.054392308,0.021387606,-0.09686994,-0.011914677,21219,93,False
+log NO2,by year,flexible,kept,"year, month",2018 and 2019,balanced,rebuilt,-0.052341563,0.021240502,-0.094527034,-0.010156091,21186,93,False
+log NO2,by year,flexible,kept,"year, month",2018,all,archived,-0.06430169,0.025361029,-0.11460517,-0.013998208,15725,103,False
+log NO2,by year,flexible,kept,"year, month",2018,all,rebuilt,-0.061815754,0.02521715,-0.11183385,-0.011797656,15858,103,False
+log NO2,by year,flexible,kept,"year, month",2018,balanced,archived,-0.051982804,0.026091904,-0.10380358,-0.00016203149,14221,93,False
+log NO2,by year,flexible,kept,"year, month",2018,balanced,rebuilt,-0.049578262,0.02593663,-0.10109065,0.001934123,14236,93,False
+log NO2,by year,flexible,kept,"year, month",2019,all,archived,-0.083075443,0.020000061,-0.12275499,-0.043395891,15798,101,False
+log NO2,by year,flexible,kept,"year, month",2019,all,rebuilt,-0.08048854,0.019836042,-0.11984268,-0.041134398,15816,101,False
+log NO2,by year,flexible,kept,"year, month",2019,balanced,archived,-0.079562115,0.020487598,-0.12024072,-0.038883509,14577,95,False
+log NO2,by year,flexible,kept,"year, month",2019,balanced,rebuilt,-0.076756931,0.020500999,-0.11746214,-0.036051717,14486,95,False
+log NO2,by year,flexible,kept,"station-year, station-month",2018 and 2019,all,archived,-0.11611775,0.014153137,-0.14419043,-0.088045069,23646,103,False
+log NO2,by year,flexible,kept,"station-year, station-month",2018 and 2019,all,rebuilt,-0.11199227,0.014174305,-0.14010694,-0.083877607,23796,103,False
+log NO2,by year,flexible,kept,"station-year, station-month",2018 and 2019,balanced,archived,-0.10740354,0.013852226,-0.13491526,-0.079891826,21219,93,False
+log NO2,by year,flexible,kept,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.10294579,0.013979065,-0.13070942,-0.075182162,21186,93,False
+log NO2,by year,flexible,kept,"station-year, station-month",2018,all,archived,-0.095501235,0.018295012,-0.1317893,-0.059213166,15725,103,False
+log NO2,by year,flexible,kept,"station-year, station-month",2018,all,rebuilt,-0.092545051,0.018297186,-0.12883743,-0.05625267,15858,103,False
+log NO2,by year,flexible,kept,"station-year, station-month",2018,balanced,archived,-0.089599155,0.018169528,-0.12568541,-0.053512903,14221,93,False
+log NO2,by year,flexible,kept,"station-year, station-month",2018,balanced,rebuilt,-0.085614231,0.018312073,-0.12198359,-0.049244874,14236,93,False
+log NO2,by year,flexible,kept,"station-year, station-month",2019,all,archived,-0.15384688,0.017241592,-0.18805371,-0.11964006,15798,101,False
+log NO2,by year,flexible,kept,"station-year, station-month",2019,all,rebuilt,-0.14937692,0.016841639,-0.18279025,-0.11596359,15816,101,False
+log NO2,by year,flexible,kept,"station-year, station-month",2019,balanced,archived,-0.149188,0.017530709,-0.18399563,-0.11438036,14577,95,False
+log NO2,by year,flexible,kept,"station-year, station-month",2019,balanced,rebuilt,-0.14496385,0.017346561,-0.17940585,-0.11052185,14486,95,False
+log NO2,common,quadratic,dropped,"state-year, state-month",2018 and 2019,all,archived,-0.091049406,0.015587486,-0.12196711,-0.060131701,21562,103,False
+log NO2,common,quadratic,dropped,"state-year, state-month",2018 and 2019,all,rebuilt,-0.090870171,0.014964433,-0.12055205,-0.061188289,21669,103,False
+log NO2,common,quadratic,dropped,"state-year, state-month",2018 and 2019,balanced,archived,-0.081026878,0.015295104,-0.11140427,-0.050649482,19320,93,False
+log NO2,common,quadratic,dropped,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.079419417,0.014566874,-0.10835048,-0.050488348,19285,93,False
+log NO2,common,quadratic,dropped,"state-year, state-month",2018,all,archived,-0.13017948,0.022480736,-0.17476992,-0.085589048,14300,103,False
+log NO2,common,quadratic,dropped,"state-year, state-month",2018,all,rebuilt,-0.12869073,0.022064929,-0.17245641,-0.08492505,14398,103,False
+log NO2,common,quadratic,dropped,"state-year, state-month",2018,balanced,archived,-0.11671564,0.023056253,-0.16250735,-0.07092393,12931,93,False
+log NO2,common,quadratic,dropped,"state-year, state-month",2018,balanced,rebuilt,-0.11436516,0.022636075,-0.15932236,-0.069407965,12938,93,False
+log NO2,common,quadratic,dropped,"state-year, state-month",2019,all,archived,-0.086969393,0.016857716,-0.12041462,-0.053524164,14515,101,False
+log NO2,common,quadratic,dropped,"state-year, state-month",2019,all,rebuilt,-0.086178485,0.016392468,-0.11870068,-0.053656295,14516,101,False
+log NO2,common,quadratic,dropped,"state-year, state-month",2019,balanced,archived,-0.08368755,0.0176055,-0.11864368,-0.048731416,13396,95,False
+log NO2,common,quadratic,dropped,"state-year, state-month",2019,balanced,rebuilt,-0.08188077,0.017124695,-0.11588225,-0.047879286,13313,95,False
+log NO2,common,quadratic,dropped,"year, month",2018 and 2019,all,archived,-0.064495435,0.015855822,-0.095945383,-0.033045487,21562,103,False
+log NO2,common,quadratic,dropped,"year, month",2018 and 2019,all,rebuilt,-0.064135954,0.015642199,-0.095162182,-0.033109726,21669,103,False
+log NO2,common,quadratic,dropped,"year, month",2018 and 2019,balanced,archived,-0.053453477,0.016106708,-0.08544279,-0.021464164,19320,93,False
+log NO2,common,quadratic,dropped,"year, month",2018 and 2019,balanced,rebuilt,-0.053342544,0.015799994,-0.084722695,-0.021962393,19285,93,False
+log NO2,common,quadratic,dropped,"year, month",2018,all,archived,-0.097983115,0.025554104,-0.14866956,-0.04729667,14300,103,False
+log NO2,common,quadratic,dropped,"year, month",2018,all,rebuilt,-0.096319937,0.025491116,-0.14688144,-0.04575843,14398,103,False
+log NO2,common,quadratic,dropped,"year, month",2018,balanced,archived,-0.080573455,0.026305869,-0.13281918,-0.028327729,12931,93,False
+log NO2,common,quadratic,dropped,"year, month",2018,balanced,rebuilt,-0.079851319,0.026161509,-0.13181033,-0.027892304,12938,93,False
+log NO2,common,quadratic,dropped,"year, month",2019,all,archived,-0.06244114,0.01631316,-0.094805983,-0.030076296,14515,101,False
+log NO2,common,quadratic,dropped,"year, month",2019,all,rebuilt,-0.06177454,0.016157022,-0.09382961,-0.029719469,14516,101,False
+log NO2,common,quadratic,dropped,"year, month",2019,balanced,archived,-0.057547913,0.017064243,-0.091429367,-0.023666459,13396,95,False
+log NO2,common,quadratic,dropped,"year, month",2019,balanced,rebuilt,-0.057714558,0.016796263,-0.091063932,-0.024365184,13313,95,False
+log NO2,common,quadratic,dropped,"station-year, station-month",2018 and 2019,all,archived,-0.10009879,0.014745138,-0.1293457,-0.070851874,21562,103,False
+log NO2,common,quadratic,dropped,"station-year, station-month",2018 and 2019,all,rebuilt,-0.10093029,0.01443543,-0.1295629,-0.07229768,21669,103,False
+log NO2,common,quadratic,dropped,"station-year, station-month",2018 and 2019,balanced,archived,-0.093459729,0.014406861,-0.122073,-0.06484646,19320,93,False
+log NO2,common,quadratic,dropped,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.092657489,0.013981502,-0.12042596,-0.064889019,19285,93,False
+log NO2,common,quadratic,dropped,"station-year, station-month",2018,all,archived,-0.13498505,0.019723122,-0.17410576,-0.095864327,14300,103,False
+log NO2,common,quadratic,dropped,"station-year, station-month",2018,all,rebuilt,-0.13536977,0.01946563,-0.17397976,-0.096759788,14398,103,False
+log NO2,common,quadratic,dropped,"station-year, station-month",2018,balanced,archived,-0.12897664,0.019780458,-0.16826234,-0.089690947,12931,93,False
+log NO2,common,quadratic,dropped,"station-year, station-month",2018,balanced,rebuilt,-0.12867133,0.019570241,-0.16753952,-0.089803146,12938,93,False
+log NO2,common,quadratic,dropped,"station-year, station-month",2019,all,archived,-0.097568114,0.017244006,-0.13177973,-0.063356496,14515,101,False
+log NO2,common,quadratic,dropped,"station-year, station-month",2019,all,rebuilt,-0.097034106,0.016939883,-0.13064235,-0.063425861,14516,101,False
+log NO2,common,quadratic,dropped,"station-year, station-month",2019,balanced,archived,-0.096901198,0.017571148,-0.13178913,-0.062013271,13396,95,False
+log NO2,common,quadratic,dropped,"station-year, station-month",2019,balanced,rebuilt,-0.095210752,0.017292548,-0.12954551,-0.060875992,13313,95,False
+log NO2,common,quadratic,kept,"state-year, state-month",2018 and 2019,all,archived,-0.070936545,0.014015637,-0.098736495,-0.043136595,23692,103,False
+log NO2,common,quadratic,kept,"state-year, state-month",2018 and 2019,all,rebuilt,-0.070736157,0.013549596,-0.097611716,-0.043860598,23797,103,False
+log NO2,common,quadratic,kept,"state-year, state-month",2018 and 2019,balanced,archived,-0.06502256,0.013916102,-0.09266114,-0.037383979,21257,93,False
+log NO2,common,quadratic,kept,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.06359281,0.013451424,-0.090308498,-0.036877122,21187,93,False
+log NO2,common,quadratic,kept,"state-year, state-month",2018,all,archived,-0.10916819,0.020320671,-0.14947415,-0.068862238,15763,103,False
+log NO2,common,quadratic,kept,"state-year, state-month",2018,all,rebuilt,-0.10779012,0.019908781,-0.14727909,-0.068301144,15858,103,False
+log NO2,common,quadratic,kept,"state-year, state-month",2018,balanced,archived,-0.098971487,0.020644295,-0.13997284,-0.057970135,14253,93,False
+log NO2,common,quadratic,kept,"state-year, state-month",2018,balanced,rebuilt,-0.096483858,0.020258856,-0.13671969,-0.056248021,14236,93,False
+log NO2,common,quadratic,kept,"state-year, state-month",2019,all,archived,-0.064361517,0.014723145,-0.093571817,-0.035151217,15818,101,False
+log NO2,common,quadratic,kept,"state-year, state-month",2019,all,rebuilt,-0.063586996,0.014444692,-0.092244853,-0.034929138,15817,101,False
+log NO2,common,quadratic,kept,"state-year, state-month",2019,balanced,archived,-0.063094147,0.015534177,-0.09393762,-0.032250674,14592,95,False
+log NO2,common,quadratic,kept,"state-year, state-month",2019,balanced,rebuilt,-0.061596126,0.015353941,-0.092081737,-0.031110515,14487,95,False
+log NO2,common,quadratic,kept,"year, month",2018 and 2019,all,archived,-0.056769684,0.015108541,-0.086737404,-0.026801964,23692,103,False
+log NO2,common,quadratic,kept,"year, month",2018 and 2019,all,rebuilt,-0.056572491,0.014827037,-0.085981849,-0.027163132,23797,103,False
+log NO2,common,quadratic,kept,"year, month",2018 and 2019,balanced,archived,-0.050280059,0.0152288,-0.080525771,-0.020034348,21257,93,False
+log NO2,common,quadratic,kept,"year, month",2018 and 2019,balanced,rebuilt,-0.049921513,0.014965037,-0.079643368,-0.020199658,21187,93,False
+log NO2,common,quadratic,kept,"year, month",2018,all,archived,-0.084586322,0.023280808,-0.13076369,-0.03840895,15763,103,False
+log NO2,common,quadratic,kept,"year, month",2018,all,rebuilt,-0.083423872,0.023028458,-0.12910071,-0.037747035,15858,103,False
+log NO2,common,quadratic,kept,"year, month",2018,balanced,archived,-0.072199764,0.023900495,-0.11966821,-0.024731318,14253,93,False
+log NO2,common,quadratic,kept,"year, month",2018,balanced,rebuilt,-0.071558012,0.023622632,-0.1184746,-0.024641426,14236,93,False
+log NO2,common,quadratic,kept,"year, month",2019,all,archived,-0.055343983,0.014789475,-0.08468588,-0.026002086,15818,101,False
+log NO2,common,quadratic,kept,"year, month",2019,all,rebuilt,-0.054684685,0.01464392,-0.083737805,-0.025631565,15817,101,False
+log NO2,common,quadratic,kept,"year, month",2019,balanced,archived,-0.053102753,0.015533983,-0.083945839,-0.022259666,14592,95,False
+log NO2,common,quadratic,kept,"year, month",2019,balanced,rebuilt,-0.052627752,0.01542792,-0.08326025,-0.021995254,14487,95,False
+log NO2,common,quadratic,kept,"station-year, station-month",2018 and 2019,all,archived,-0.083039241,0.01311961,-0.10906193,-0.057016556,23692,103,False
+log NO2,common,quadratic,kept,"station-year, station-month",2018 and 2019,all,rebuilt,-0.083649594,0.012850526,-0.10913855,-0.058160636,23797,103,False
+log NO2,common,quadratic,kept,"station-year, station-month",2018 and 2019,balanced,archived,-0.07706115,0.01278828,-0.10245978,-0.051662523,21257,93,False
+log NO2,common,quadratic,kept,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.076204638,0.012573665,-0.10117702,-0.051232254,21187,93,False
+log NO2,common,quadratic,kept,"station-year, station-month",2018,all,archived,-0.11820239,0.017297388,-0.15251167,-0.0838931,15763,103,False
+log NO2,common,quadratic,kept,"station-year, station-month",2018,all,rebuilt,-0.11818207,0.017011601,-0.1519245,-0.084439637,15858,103,False
+log NO2,common,quadratic,kept,"station-year, station-month",2018,balanced,archived,-0.11243365,0.017101842,-0.14639938,-0.078467911,14253,93,False
+log NO2,common,quadratic,kept,"station-year, station-month",2018,balanced,rebuilt,-0.11165295,0.016919292,-0.14525612,-0.078049772,14236,93,False
+log NO2,common,quadratic,kept,"station-year, station-month",2019,all,archived,-0.077007361,0.014886661,-0.10654207,-0.047472649,15818,101,False
+log NO2,common,quadratic,kept,"station-year, station-month",2019,all,rebuilt,-0.076442837,0.014713369,-0.10563374,-0.047251931,15817,101,False
+log NO2,common,quadratic,kept,"station-year, station-month",2019,balanced,archived,-0.075845356,0.015161972,-0.10594981,-0.045740905,14592,95,False
+log NO2,common,quadratic,kept,"station-year, station-month",2019,balanced,rebuilt,-0.074237345,0.015155738,-0.10432942,-0.044145273,14487,95,False
+log NO2,common,flexible,dropped,"state-year, state-month",2018 and 2019,all,archived,-0.099687061,0.015486321,-0.13040411,-0.068970016,21519,103,False
+log NO2,common,flexible,dropped,"state-year, state-month",2018 and 2019,all,rebuilt,-0.099096895,0.015212917,-0.12927164,-0.068922145,21668,103,False
+log NO2,common,flexible,dropped,"state-year, state-month",2018 and 2019,balanced,archived,-0.089381758,0.015190077,-0.11955056,-0.059212954,19285,93,False
+log NO2,common,flexible,dropped,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.086898082,0.01453022,-0.11575635,-0.05803981,19284,93,False
+log NO2,common,flexible,dropped,"state-year, state-month",2018,all,archived,-0.11347145,0.022745773,-0.15858758,-0.068355314,14264,103,False
+log NO2,common,flexible,dropped,"state-year, state-month",2018,all,rebuilt,-0.11038646,0.022375988,-0.15476913,-0.066003796,14398,103,False
+log NO2,common,flexible,dropped,"state-year, state-month",2018,balanced,archived,-0.099309853,0.023443101,-0.14586988,-0.052749831,12901,93,False
+log NO2,common,flexible,dropped,"state-year, state-month",2018,balanced,rebuilt,-0.095094961,0.023115959,-0.14100525,-0.049184672,12938,93,False
+log NO2,common,flexible,dropped,"state-year, state-month",2019,all,archived,-0.098349197,0.018951594,-0.13594862,-0.060749774,14497,101,False
+log NO2,common,flexible,dropped,"state-year, state-month",2019,all,rebuilt,-0.096681471,0.018634147,-0.13365109,-0.059711854,14515,101,False
+log NO2,common,flexible,dropped,"state-year, state-month",2019,balanced,archived,-0.093664894,0.019571881,-0.13252532,-0.054804466,13383,95,False
+log NO2,common,flexible,dropped,"state-year, state-month",2019,balanced,rebuilt,-0.091545088,0.019169245,-0.12960607,-0.053484102,13312,95,False
+log NO2,common,flexible,dropped,"year, month",2018 and 2019,all,archived,-0.068805153,0.016004823,-0.10055064,-0.037059663,21519,103,False
+log NO2,common,flexible,dropped,"year, month",2018 and 2019,all,rebuilt,-0.068218056,0.016093193,-0.10013883,-0.036297285,21668,103,False
+log NO2,common,flexible,dropped,"year, month",2018 and 2019,balanced,archived,-0.056992052,0.016064561,-0.088897657,-0.025086447,19285,93,False
+log NO2,common,flexible,dropped,"year, month",2018 and 2019,balanced,rebuilt,-0.056382966,0.015928062,-0.088017471,-0.02474846,19284,93,False
+log NO2,common,flexible,dropped,"year, month",2018,all,archived,-0.081053101,0.025626857,-0.13188385,-0.030222352,14264,103,False
+log NO2,common,flexible,dropped,"year, month",2018,all,rebuilt,-0.077684145,0.02565726,-0.1285752,-0.026793092,14398,103,False
+log NO2,common,flexible,dropped,"year, month",2018,balanced,archived,-0.06323841,0.026444728,-0.11575992,-0.010716898,12901,93,False
+log NO2,common,flexible,dropped,"year, month",2018,balanced,rebuilt,-0.060673932,0.02643002,-0.11316623,-0.0081816315,12938,93,False
+log NO2,common,flexible,dropped,"year, month",2019,all,archived,-0.072803072,0.018965453,-0.11042999,-0.035176152,14497,101,False
+log NO2,common,flexible,dropped,"year, month",2019,all,rebuilt,-0.071325899,0.018990468,-0.10900245,-0.033649352,14515,101,False
+log NO2,common,flexible,dropped,"year, month",2019,balanced,archived,-0.066063423,0.019528057,-0.10483684,-0.027290009,13383,95,False
+log NO2,common,flexible,dropped,"year, month",2019,balanced,rebuilt,-0.066216218,0.01930124,-0.10453928,-0.027893152,13312,95,False
+log NO2,common,flexible,dropped,"station-year, station-month",2018 and 2019,all,archived,-0.10978868,0.014884799,-0.13931261,-0.080264756,21519,103,False
+log NO2,common,flexible,dropped,"station-year, station-month",2018 and 2019,all,rebuilt,-0.11049823,0.01497968,-0.14021035,-0.080786103,21668,103,False
+log NO2,common,flexible,dropped,"station-year, station-month",2018 and 2019,balanced,archived,-0.10286727,0.01429263,-0.13125367,-0.074480878,19285,93,False
+log NO2,common,flexible,dropped,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.10122988,0.013915147,-0.12886657,-0.073593202,19284,93,False
+log NO2,common,flexible,dropped,"station-year, station-month",2018,all,archived,-0.11846407,0.020400637,-0.15892864,-0.077999503,14264,103,False
+log NO2,common,flexible,dropped,"station-year, station-month",2018,all,rebuilt,-0.11760201,0.020250591,-0.15776896,-0.077435055,14398,103,False
+log NO2,common,flexible,dropped,"station-year, station-month",2018,balanced,archived,-0.11146097,0.020357988,-0.15189369,-0.071028252,12901,93,False
+log NO2,common,flexible,dropped,"station-year, station-month",2018,balanced,rebuilt,-0.10945809,0.020296933,-0.14976955,-0.069146627,12938,93,False
+log NO2,common,flexible,dropped,"station-year, station-month",2019,all,archived,-0.10811641,0.019139476,-0.14608859,-0.070144237,14497,101,False
+log NO2,common,flexible,dropped,"station-year, station-month",2019,all,rebuilt,-0.10722732,0.019001641,-0.14492603,-0.069528603,14515,101,False
+log NO2,common,flexible,dropped,"station-year, station-month",2019,balanced,archived,-0.10599409,0.01943493,-0.1445826,-0.067405582,13383,95,False
+log NO2,common,flexible,dropped,"station-year, station-month",2019,balanced,rebuilt,-0.1041321,0.01924668,-0.14234683,-0.065917363,13312,95,False
+log NO2,common,flexible,kept,"state-year, state-month",2018 and 2019,all,archived,-0.075118701,0.013851438,-0.10259296,-0.04764444,23646,103,False
+log NO2,common,flexible,kept,"state-year, state-month",2018 and 2019,all,rebuilt,-0.074232205,0.01350643,-0.10102214,-0.047442266,23796,103,False
+log NO2,common,flexible,kept,"state-year, state-month",2018 and 2019,balanced,archived,-0.067809824,0.013638478,-0.094897019,-0.040722629,21219,93,False
+log NO2,common,flexible,kept,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.066421882,0.013202487,-0.092643161,-0.040200604,21186,93,False
+log NO2,common,flexible,kept,"state-year, state-month",2018,all,archived,-0.089132697,0.020395952,-0.12958797,-0.048677424,15725,103,False
+log NO2,common,flexible,kept,"state-year, state-month",2018,all,rebuilt,-0.086672285,0.020002249,-0.12634665,-0.046997918,15858,103,False
+log NO2,common,flexible,kept,"state-year, state-month",2018,balanced,archived,-0.07865254,0.020958205,-0.12027734,-0.037027736,14221,93,False
+log NO2,common,flexible,kept,"state-year, state-month",2018,balanced,rebuilt,-0.074946615,0.020571527,-0.11580344,-0.034089788,14236,93,False
+log NO2,common,flexible,kept,"state-year, state-month",2019,all,archived,-0.071070832,0.01695333,-0.10470576,-0.037435907,15798,101,False
+log NO2,common,flexible,kept,"state-year, state-month",2019,all,rebuilt,-0.069443766,0.016786775,-0.10274825,-0.036139283,15816,101,False
+log NO2,common,flexible,kept,"state-year, state-month",2019,balanced,archived,-0.068696382,0.017655974,-0.10375273,-0.033640031,14577,95,False
+log NO2,common,flexible,kept,"state-year, state-month",2019,balanced,rebuilt,-0.067165997,0.01759521,-0.1021017,-0.032230295,14486,95,False
+log NO2,common,flexible,kept,"year, month",2018 and 2019,all,archived,-0.059439704,0.015084824,-0.089360381,-0.029519027,23646,103,False
+log NO2,common,flexible,kept,"year, month",2018 and 2019,all,rebuilt,-0.058768618,0.014972845,-0.088467185,-0.029070051,23796,103,False
+log NO2,common,flexible,kept,"year, month",2018 and 2019,balanced,archived,-0.051381406,0.015134227,-0.081439287,-0.021323525,21219,93,False
+log NO2,common,flexible,kept,"year, month",2018 and 2019,balanced,rebuilt,-0.051108959,0.014927902,-0.080757062,-0.021460856,21186,93,False
+log NO2,common,flexible,kept,"year, month",2018,all,archived,-0.066398101,0.023224889,-0.11246456,-0.020331644,15725,103,False
+log NO2,common,flexible,kept,"year, month",2018,all,rebuilt,-0.063996868,0.023053373,-0.10972312,-0.018270612,15858,103,False
+log NO2,common,flexible,kept,"year, month",2018,balanced,archived,-0.053922319,0.024031625,-0.1016512,-0.0061934365,14221,93,False
+log NO2,common,flexible,kept,"year, month",2018,balanced,rebuilt,-0.052048764,0.023819006,-0.099355365,-0.0047421616,14236,93,False
+log NO2,common,flexible,kept,"year, month",2019,all,archived,-0.062563013,0.01739027,-0.097064812,-0.028061213,15798,101,False
+log NO2,common,flexible,kept,"year, month",2019,all,rebuilt,-0.06118723,0.017384682,-0.095677943,-0.026696516,15816,101,False
+log NO2,common,flexible,kept,"year, month",2019,balanced,archived,-0.058821119,0.01798774,-0.094536197,-0.02310604,14577,95,False
+log NO2,common,flexible,kept,"year, month",2019,balanced,rebuilt,-0.058418497,0.017963202,-0.094084854,-0.022752139,14486,95,False
+log NO2,common,flexible,kept,"station-year, station-month",2018 and 2019,all,archived,-0.088170177,0.013170647,-0.11429409,-0.062046262,23646,103,False
+log NO2,common,flexible,kept,"station-year, station-month",2018 and 2019,all,rebuilt,-0.088423329,0.013025774,-0.11425989,-0.062586767,23796,103,False
+log NO2,common,flexible,kept,"station-year, station-month",2018 and 2019,balanced,archived,-0.080983567,0.012562242,-0.10593326,-0.056033871,21219,93,False
+log NO2,common,flexible,kept,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.080115927,0.012319392,-0.1045833,-0.055648551,21186,93,False
+log NO2,common,flexible,kept,"station-year, station-month",2018,all,archived,-0.098635963,0.017676212,-0.13369665,-0.063575282,15725,103,False
+log NO2,common,flexible,kept,"station-year, station-month",2018,all,rebuilt,-0.097677773,0.017447009,-0.13228383,-0.063071714,15858,103,False
+log NO2,common,flexible,kept,"station-year, station-month",2018,balanced,archived,-0.092369399,0.017469251,-0.12706484,-0.057673959,14221,93,False
+log NO2,common,flexible,kept,"station-year, station-month",2018,balanced,rebuilt,-0.090396218,0.017329938,-0.12481497,-0.055977465,14236,93,False
+log NO2,common,flexible,kept,"station-year, station-month",2019,all,archived,-0.082722683,0.017001613,-0.1164534,-0.048991966,15798,101,False
+log NO2,common,flexible,kept,"station-year, station-month",2019,all,rebuilt,-0.081744453,0.016946488,-0.1153658,-0.048123104,15816,101,False
+log NO2,common,flexible,kept,"station-year, station-month",2019,balanced,archived,-0.080386555,0.017309562,-0.1147551,-0.046018014,14577,95,False
+log NO2,common,flexible,kept,"station-year, station-month",2019,balanced,rebuilt,-0.078850079,0.017412362,-0.11342273,-0.044277427,14486,95,False
+log NO2,none,quadratic,dropped,"state-year, state-month",2018 and 2019,all,archived,-0.05181075,0.013063925,-0.077722983,-0.025898517,21562,103,False
+log NO2,none,quadratic,dropped,"state-year, state-month",2018 and 2019,all,rebuilt,-0.05056219,0.012264397,-0.074888564,-0.026235815,21669,103,False
+log NO2,none,quadratic,dropped,"state-year, state-month",2018 and 2019,balanced,archived,-0.044024853,0.013049344,-0.069941976,-0.01810773,19320,93,False
+log NO2,none,quadratic,dropped,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.042854018,0.012287783,-0.067258616,-0.018449419,19285,93,False
+log NO2,none,quadratic,dropped,"state-year, state-month",2018,all,archived,-0.037682075,0.019604155,-0.076566824,0.0012026743,14300,103,False
+log NO2,none,quadratic,dropped,"state-year, state-month",2018,all,rebuilt,-0.036080211,0.019012714,-0.073791839,0.0016314169,14398,103,False
+log NO2,none,quadratic,dropped,"state-year, state-month",2018,balanced,archived,-0.029315537,0.020015547,-0.069068141,0.010437067,12931,93,False
+log NO2,none,quadratic,dropped,"state-year, state-month",2018,balanced,rebuilt,-0.028496163,0.019551664,-0.067327455,0.010335129,12938,93,False
+log NO2,none,quadratic,dropped,"state-year, state-month",2019,all,archived,-0.067486304,0.012736814,-0.09275578,-0.042216829,14515,101,False
+log NO2,none,quadratic,dropped,"state-year, state-month",2019,all,rebuilt,-0.067236038,0.012119865,-0.091281505,-0.04319057,14516,101,False
+log NO2,none,quadratic,dropped,"state-year, state-month",2019,balanced,archived,-0.065025017,0.013154909,-0.091144398,-0.038905636,13396,95,False
+log NO2,none,quadratic,dropped,"state-year, state-month",2019,balanced,rebuilt,-0.064344291,0.012556746,-0.089276004,-0.039412579,13313,95,False
+log NO2,none,quadratic,dropped,"year, month",2018 and 2019,all,archived,-0.04438023,0.012330718,-0.068838151,-0.019922309,21562,103,False
+log NO2,none,quadratic,dropped,"year, month",2018 and 2019,all,rebuilt,-0.043481447,0.011924278,-0.067133195,-0.019829699,21669,103,False
+log NO2,none,quadratic,dropped,"year, month",2018 and 2019,balanced,archived,-0.036152606,0.012600596,-0.061178477,-0.011126734,19320,93,False
+log NO2,none,quadratic,dropped,"year, month",2018 and 2019,balanced,rebuilt,-0.035974182,0.012144168,-0.060093548,-0.011854817,19285,93,False
+log NO2,none,quadratic,dropped,"year, month",2018,all,archived,-0.032971651,0.018864516,-0.070389329,0.0044460276,14300,103,False
+log NO2,none,quadratic,dropped,"year, month",2018,all,rebuilt,-0.032057095,0.018593823,-0.068937854,0.0048236651,14398,103,False
+log NO2,none,quadratic,dropped,"year, month",2018,balanced,archived,-0.022339962,0.019494226,-0.061057179,0.016377254,12931,93,False
+log NO2,none,quadratic,dropped,"year, month",2018,balanced,rebuilt,-0.022750992,0.019216332,-0.060916285,0.015414301,12938,93,False
+log NO2,none,quadratic,dropped,"year, month",2019,all,archived,-0.060551181,0.012327665,-0.085008917,-0.036093445,14515,101,False
+log NO2,none,quadratic,dropped,"year, month",2019,all,rebuilt,-0.060324071,0.011963299,-0.084058916,-0.036589225,14516,101,False
+log NO2,none,quadratic,dropped,"year, month",2019,balanced,archived,-0.057661464,0.012745156,-0.082967271,-0.032355657,13396,95,False
+log NO2,none,quadratic,dropped,"year, month",2019,balanced,rebuilt,-0.05774836,0.012379093,-0.08232734,-0.033169381,13313,95,False
+log NO2,none,quadratic,dropped,"station-year, station-month",2018 and 2019,all,archived,-0.048010183,0.012833393,-0.073465158,-0.022555209,21562,103,False
+log NO2,none,quadratic,dropped,"station-year, station-month",2018 and 2019,all,rebuilt,-0.048053969,0.012257433,-0.072366528,-0.02374141,21669,103,False
+log NO2,none,quadratic,dropped,"station-year, station-month",2018 and 2019,balanced,archived,-0.0434182,0.012816531,-0.068872936,-0.017963463,19320,93,False
+log NO2,none,quadratic,dropped,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.043134432,0.012210501,-0.067385542,-0.018883322,19285,93,False
+log NO2,none,quadratic,dropped,"station-year, station-month",2018,all,archived,-0.029271559,0.019910643,-0.068764224,0.010221107,14300,103,False
+log NO2,none,quadratic,dropped,"station-year, station-month",2018,all,rebuilt,-0.029805654,0.019531148,-0.068545594,0.0089342867,14398,103,False
+log NO2,none,quadratic,dropped,"station-year, station-month",2018,balanced,archived,-0.028235254,0.019876702,-0.0677121,0.011241592,12931,93,False
+log NO2,none,quadratic,dropped,"station-year, station-month",2018,balanced,rebuilt,-0.029022244,0.01959477,-0.067939149,0.0098946619,12938,93,False
+log NO2,none,quadratic,dropped,"station-year, station-month",2019,all,archived,-0.066473905,0.013037469,-0.092339873,-0.040607937,14515,101,False
+log NO2,none,quadratic,dropped,"station-year, station-month",2019,all,rebuilt,-0.066778467,0.01252894,-0.091635526,-0.041921408,14516,101,False
+log NO2,none,quadratic,dropped,"station-year, station-month",2019,balanced,archived,-0.065368548,0.012923562,-0.091028584,-0.039708512,13396,95,False
+log NO2,none,quadratic,dropped,"station-year, station-month",2019,balanced,rebuilt,-0.065239298,0.012429513,-0.089918386,-0.040560209,13313,95,False
+log NO2,none,quadratic,kept,"state-year, state-month",2018 and 2019,all,archived,-0.035339948,0.011836434,-0.05881746,-0.011862437,23692,103,False
+log NO2,none,quadratic,kept,"state-year, state-month",2018 and 2019,all,rebuilt,-0.034082246,0.011212853,-0.056322886,-0.011841607,23797,103,False
+log NO2,none,quadratic,kept,"state-year, state-month",2018 and 2019,balanced,archived,-0.030927443,0.011898793,-0.054559474,-0.0072954129,21257,93,False
+log NO2,none,quadratic,kept,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.02981863,0.011301959,-0.052265297,-0.0073719644,21187,93,False
+log NO2,none,quadratic,kept,"state-year, state-month",2018,all,archived,-0.025461903,0.018175327,-0.061512578,0.010588773,15763,103,False
+log NO2,none,quadratic,kept,"state-year, state-month",2018,all,rebuilt,-0.023892039,0.017578892,-0.058759689,0.010975611,15858,103,False
+log NO2,none,quadratic,kept,"state-year, state-month",2018,balanced,archived,-0.020226748,0.01846541,-0.056900647,0.01644715,14253,93,False
+log NO2,none,quadratic,kept,"state-year, state-month",2018,balanced,rebuilt,-0.019416721,0.017982531,-0.055131579,0.016298138,14236,93,False
+log NO2,none,quadratic,kept,"state-year, state-month",2019,all,archived,-0.04678145,0.01117954,-0.068961338,-0.024601562,15818,101,False
+log NO2,none,quadratic,kept,"state-year, state-month",2019,all,rebuilt,-0.046486638,0.0107577,-0.067829609,-0.025143668,15817,101,False
+log NO2,none,quadratic,kept,"state-year, state-month",2019,balanced,archived,-0.04667657,0.011527124,-0.069563944,-0.023789195,14592,95,False
+log NO2,none,quadratic,kept,"state-year, state-month",2019,balanced,rebuilt,-0.04620719,0.011179216,-0.068403785,-0.024010595,14487,95,False
+log NO2,none,quadratic,kept,"year, month",2018 and 2019,all,archived,-0.035085521,0.011561415,-0.058017531,-0.01215351,23692,103,False
+log NO2,none,quadratic,kept,"year, month",2018 and 2019,all,rebuilt,-0.034330333,0.011133944,-0.056414458,-0.012246208,23797,103,False
+log NO2,none,quadratic,kept,"year, month",2018 and 2019,balanced,archived,-0.030281154,0.011727144,-0.053572275,-0.0069900335,21257,93,False
+log NO2,none,quadratic,kept,"year, month",2018 and 2019,balanced,rebuilt,-0.029878028,0.011291983,-0.05230488,-0.0074511756,21187,93,False
+log NO2,none,quadratic,kept,"year, month",2018,all,archived,-0.023955476,0.017426194,-0.05852025,0.010609297,15763,103,False
+log NO2,none,quadratic,kept,"year, month",2018,all,rebuilt,-0.023212377,0.017108424,-0.057146856,0.010722101,15858,103,False
+log NO2,none,quadratic,kept,"year, month",2018,balanced,archived,-0.01752109,0.017996791,-0.053264271,0.01822209,14253,93,False
+log NO2,none,quadratic,kept,"year, month",2018,balanced,rebuilt,-0.01776616,0.01767347,-0.052867197,0.017334878,14236,93,False
+log NO2,none,quadratic,kept,"year, month",2019,all,archived,-0.050125748,0.011435095,-0.072812651,-0.027438845,15818,101,False
+log NO2,none,quadratic,kept,"year, month",2019,all,rebuilt,-0.049844485,0.011055811,-0.071778899,-0.027910071,15817,101,False
+log NO2,none,quadratic,kept,"year, month",2019,balanced,archived,-0.049968374,0.011748407,-0.073295112,-0.026641637,14592,95,False
+log NO2,none,quadratic,kept,"year, month",2019,balanced,rebuilt,-0.049493326,0.011407349,-0.072142885,-0.026843767,14487,95,False
+log NO2,none,quadratic,kept,"station-year, station-month",2018 and 2019,all,archived,-0.035110244,0.011711452,-0.058339852,-0.011880635,23692,103,False
+log NO2,none,quadratic,kept,"station-year, station-month",2018 and 2019,all,rebuilt,-0.035047198,0.011208729,-0.057279658,-0.012814738,23797,103,False
+log NO2,none,quadratic,kept,"station-year, station-month",2018 and 2019,balanced,archived,-0.030778208,0.011719298,-0.054053745,-0.0075026711,21257,93,False
+log NO2,none,quadratic,kept,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.030359033,0.011218051,-0.052639051,-0.0080790153,21187,93,False
+log NO2,none,quadratic,kept,"station-year, station-month",2018,all,archived,-0.020776252,0.018340921,-0.057155382,0.015602877,15763,103,False
+log NO2,none,quadratic,kept,"station-year, station-month",2018,all,rebuilt,-0.021125906,0.017922617,-0.056675331,0.01442352,15858,103,False
+log NO2,none,quadratic,kept,"station-year, station-month",2018,balanced,archived,-0.019532191,0.018284668,-0.05584712,0.016782738,14253,93,False
+log NO2,none,quadratic,kept,"station-year, station-month",2018,balanced,rebuilt,-0.020194005,0.017967839,-0.055879685,0.015491674,14236,93,False
+log NO2,none,quadratic,kept,"station-year, station-month",2019,all,archived,-0.048930689,0.011479315,-0.071705324,-0.026156054,15818,101,False
+log NO2,none,quadratic,kept,"station-year, station-month",2019,all,rebuilt,-0.049204498,0.011092039,-0.071210787,-0.027198209,15817,101,False
+log NO2,none,quadratic,kept,"station-year, station-month",2019,balanced,archived,-0.047706602,0.011366571,-0.070275195,-0.025138009,14592,95,False
+log NO2,none,quadratic,kept,"station-year, station-month",2019,balanced,rebuilt,-0.047515518,0.011061791,-0.069478963,-0.025552072,14487,95,False
+log NO2,none,flexible,dropped,"state-year, state-month",2018 and 2019,all,archived,-0.050959453,0.012256376,-0.075269917,-0.026648989,21519,103,False
+log NO2,none,flexible,dropped,"state-year, state-month",2018 and 2019,all,rebuilt,-0.049142872,0.011667386,-0.072285077,-0.026000667,21668,103,False
+log NO2,none,flexible,dropped,"state-year, state-month",2018 and 2019,balanced,archived,-0.042929273,0.012223428,-0.067206056,-0.01865249,19285,93,False
+log NO2,none,flexible,dropped,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.041198683,0.011562139,-0.064162088,-0.018235277,19284,93,False
+log NO2,none,flexible,dropped,"state-year, state-month",2018,all,archived,-0.020147762,0.019151436,-0.058134544,0.017839021,14264,103,False
+log NO2,none,flexible,dropped,"state-year, state-month",2018,all,rebuilt,-0.017876215,0.018585065,-0.054739603,0.018987173,14398,103,False
+log NO2,none,flexible,dropped,"state-year, state-month",2018,balanced,archived,-0.011418251,0.019750365,-0.050644179,0.027807678,12901,93,False
+log NO2,none,flexible,dropped,"state-year, state-month",2018,balanced,rebuilt,-0.010064847,0.019308077,-0.048412354,0.02828266,12938,93,False
+log NO2,none,flexible,dropped,"state-year, state-month",2019,all,archived,-0.080587475,0.015426639,-0.11119349,-0.049981463,14497,101,False
+log NO2,none,flexible,dropped,"state-year, state-month",2019,all,rebuilt,-0.079485883,0.01508631,-0.10941669,-0.049555073,14515,101,False
+log NO2,none,flexible,dropped,"state-year, state-month",2019,balanced,archived,-0.077196173,0.015782923,-0.10853354,-0.045858809,13383,95,False
+log NO2,none,flexible,dropped,"state-year, state-month",2019,balanced,rebuilt,-0.076474592,0.015450318,-0.10715156,-0.045797625,13312,95,False
+log NO2,none,flexible,dropped,"year, month",2018 and 2019,all,archived,-0.042882844,0.01166475,-0.066019821,-0.019745867,21519,103,False
+log NO2,none,flexible,dropped,"year, month",2018 and 2019,all,rebuilt,-0.041710578,0.01153945,-0.064599022,-0.018822134,21668,103,False
+log NO2,none,flexible,dropped,"year, month",2018 and 2019,balanced,archived,-0.034064185,0.011860029,-0.057619226,-0.010509144,19285,93,False
+log NO2,none,flexible,dropped,"year, month",2018 and 2019,balanced,rebuilt,-0.033720541,0.011568646,-0.05669687,-0.010744213,19284,93,False
+log NO2,none,flexible,dropped,"year, month",2018,all,archived,-0.015314987,0.018490282,-0.051990374,0.0213604,14264,103,False
+log NO2,none,flexible,dropped,"year, month",2018,all,rebuilt,-0.014035694,0.018254471,-0.05024335,0.022171962,14398,103,False
+log NO2,none,flexible,dropped,"year, month",2018,balanced,archived,-0.0041991285,0.019327702,-0.042585612,0.034187355,12901,93,False
+log NO2,none,flexible,dropped,"year, month",2018,balanced,rebuilt,-0.004474581,0.019094883,-0.042398667,0.033449505,12938,93,False
+log NO2,none,flexible,dropped,"year, month",2019,all,archived,-0.073752533,0.015402724,-0.1043111,-0.043193966,14497,101,False
+log NO2,none,flexible,dropped,"year, month",2019,all,rebuilt,-0.072767106,0.015280123,-0.10308243,-0.042451778,14515,101,False
+log NO2,none,flexible,dropped,"year, month",2019,balanced,archived,-0.069521985,0.015615834,-0.10052759,-0.038516381,13383,95,False
+log NO2,none,flexible,dropped,"year, month",2019,balanced,rebuilt,-0.069803203,0.015423624,-0.10042717,-0.039179236,13312,95,False
+log NO2,none,flexible,dropped,"station-year, station-month",2018 and 2019,all,archived,-0.047014335,0.012149973,-0.07111375,-0.022914921,21519,103,False
+log NO2,none,flexible,dropped,"station-year, station-month",2018 and 2019,all,rebuilt,-0.046889549,0.011772961,-0.070241161,-0.023537936,21668,103,False
+log NO2,none,flexible,dropped,"station-year, station-month",2018 and 2019,balanced,archived,-0.041739722,0.011854873,-0.065284523,-0.018194921,19285,93,False
+log NO2,none,flexible,dropped,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.041078229,0.011384448,-0.063688726,-0.018467732,19284,93,False
+log NO2,none,flexible,dropped,"station-year, station-month",2018,all,archived,-0.010987132,0.019610237,-0.049883944,0.027909681,14264,103,False
+log NO2,none,flexible,dropped,"station-year, station-month",2018,all,rebuilt,-0.011412284,0.019191977,-0.04947948,0.026654912,14398,103,False
+log NO2,none,flexible,dropped,"station-year, station-month",2018,balanced,archived,-0.0092885501,0.019604504,-0.048224787,0.029647686,12901,93,False
+log NO2,none,flexible,dropped,"station-year, station-month",2018,balanced,rebuilt,-0.0099679719,0.019342177,-0.048383204,0.028447261,12938,93,False
+log NO2,none,flexible,dropped,"station-year, station-month",2019,all,archived,-0.079221928,0.015609512,-0.11019076,-0.0482531,14497,101,False
+log NO2,none,flexible,dropped,"station-year, station-month",2019,all,rebuilt,-0.079172613,0.015416234,-0.10975798,-0.048587244,14515,101,False
+log NO2,none,flexible,dropped,"station-year, station-month",2019,balanced,archived,-0.077269819,0.015543633,-0.10813207,-0.046407572,13383,95,False
+log NO2,none,flexible,dropped,"station-year, station-month",2019,balanced,rebuilt,-0.077194207,0.015336563,-0.10764531,-0.046743102,13312,95,False
+log NO2,none,flexible,kept,"state-year, state-month",2018 and 2019,all,archived,-0.031125639,0.010789313,-0.05252619,-0.0097250881,23646,103,False
+log NO2,none,flexible,kept,"state-year, state-month",2018 and 2019,all,rebuilt,-0.029218658,0.010249283,-0.049548062,-0.0088892548,23796,103,False
+log NO2,none,flexible,kept,"state-year, state-month",2018 and 2019,balanced,archived,-0.025776167,0.010734342,-0.047095497,-0.0044568376,21219,93,False
+log NO2,none,flexible,kept,"state-year, state-month",2018 and 2019,balanced,rebuilt,-0.024773728,0.010214206,-0.045060022,-0.0044874334,21186,93,False
+log NO2,none,flexible,kept,"state-year, state-month",2018,all,archived,-0.0051611432,0.017373825,-0.039622043,0.029299756,15725,103,False
+log NO2,none,flexible,kept,"state-year, state-month",2018,all,rebuilt,-0.0031256692,0.016835526,-0.036518856,0.030267517,15858,103,False
+log NO2,none,flexible,kept,"state-year, state-month",2018,balanced,archived,6.2471264e-05,0.017923188,-0.035534527,0.03565947,14221,93,False
+log NO2,none,flexible,kept,"state-year, state-month",2018,balanced,rebuilt,0.0011943967,0.017451806,-0.033466397,0.03585519,14236,93,False
+log NO2,none,flexible,kept,"state-year, state-month",2019,all,archived,-0.056394068,0.013958727,-0.084087785,-0.028700352,15798,101,False
+log NO2,none,flexible,kept,"state-year, state-month",2019,all,rebuilt,-0.055276016,0.013741952,-0.082539657,-0.028012375,15816,101,False
+log NO2,none,flexible,kept,"state-year, state-month",2019,balanced,archived,-0.055290031,0.014278695,-0.083640715,-0.026939347,14577,95,False
+log NO2,none,flexible,kept,"state-year, state-month",2019,balanced,rebuilt,-0.055080565,0.014145221,-0.083166233,-0.026994897,14486,95,False
+log NO2,none,flexible,kept,"year, month",2018 and 2019,all,archived,-0.030346732,0.010484728,-0.05114314,-0.0095503244,23646,103,False
+log NO2,none,flexible,kept,"year, month",2018 and 2019,all,rebuilt,-0.029445027,0.010245424,-0.049766777,-0.0091232779,23796,103,False
+log NO2,none,flexible,kept,"year, month",2018 and 2019,balanced,archived,-0.024476588,0.010485463,-0.045301622,-0.003651554,21219,93,False
+log NO2,none,flexible,kept,"year, month",2018 and 2019,balanced,rebuilt,-0.024685857,0.010233379,-0.045010232,-0.0043614825,21186,93,False
+log NO2,none,flexible,kept,"year, month",2018,all,archived,-0.0032215516,0.016644278,-0.036235399,0.029792295,15725,103,False
+log NO2,none,flexible,kept,"year, month",2018,all,rebuilt,-0.0024178138,0.01639716,-0.034941503,0.030105875,15858,103,False
+log NO2,none,flexible,kept,"year, month",2018,balanced,archived,0.0033466758,0.017449393,-0.031309325,0.038002676,14221,93,False
+log NO2,none,flexible,kept,"year, month",2018,balanced,rebuilt,0.0029215707,0.017149727,-0.031139267,0.036982408,14236,93,False
+log NO2,none,flexible,kept,"year, month",2019,all,archived,-0.059809296,0.014111334,-0.087805781,-0.03181281,15798,101,False
+log NO2,none,flexible,kept,"year, month",2019,all,rebuilt,-0.058925551,0.013950724,-0.08660339,-0.031247712,15816,101,False
+log NO2,none,flexible,kept,"year, month",2019,balanced,archived,-0.05843044,0.014250119,-0.086724386,-0.030136494,14577,95,False
+log NO2,none,flexible,kept,"year, month",2019,balanced,rebuilt,-0.058409074,0.014131319,-0.086467139,-0.03035101,14486,95,False
+log NO2,none,flexible,kept,"station-year, station-month",2018 and 2019,all,archived,-0.030877189,0.010804306,-0.052307478,-0.0094468999,23646,103,False
+log NO2,none,flexible,kept,"station-year, station-month",2018 and 2019,all,rebuilt,-0.030576453,0.010387661,-0.051180329,-0.0099725764,23796,103,False
+log NO2,none,flexible,kept,"station-year, station-month",2018 and 2019,balanced,archived,-0.025447068,0.010464,-0.046229475,-0.00466466,21219,93,False
+log NO2,none,flexible,kept,"station-year, station-month",2018 and 2019,balanced,rebuilt,-0.025148089,0.010061596,-0.045131288,-0.0051648899,21186,93,False
+log NO2,none,flexible,kept,"station-year, station-month",2018,all,archived,0.00020231262,0.01775953,-0.035023631,0.035428256,15725,103,False
+log NO2,none,flexible,kept,"station-year, station-month",2018,all,rebuilt,-5.3776765e-05,0.0173417,-0.034450957,0.034343403,15858,103,False
+log NO2,none,flexible,kept,"station-year, station-month",2018,balanced,archived,0.0016156188,0.017744791,-0.033627067,0.036858305,14221,93,False
+log NO2,none,flexible,kept,"station-year, station-month",2018,balanced,rebuilt,0.0010449024,0.01742581,-0.033564259,0.035654064,14236,93,False
+log NO2,none,flexible,kept,"station-year, station-month",2019,all,archived,-0.058247457,0.014155355,-0.086331277,-0.030163636,15798,101,False
+log NO2,none,flexible,kept,"station-year, station-month",2019,all,rebuilt,-0.058092584,0.013979445,-0.085827404,-0.030357763,15816,101,False
+log NO2,none,flexible,kept,"station-year, station-month",2019,balanced,archived,-0.056101818,0.014117563,-0.08413257,-0.028071065,14577,95,False
+log NO2,none,flexible,kept,"station-year, station-month",2019,balanced,rebuilt,-0.056227818,0.014037262,-0.084099131,-0.028356506,14486,95,False
