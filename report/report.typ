@@ -4,7 +4,7 @@
 #let blue = rgb("#1b5fae")
 #let title = "Did Germany’s €9 ticket clean the air?"
 
-#set document(title: title, date: auto)
+#set document(title: title, author: "Kamal Marandskiy", date: auto)
 #set page(paper: "a4", margin: (x: 2.0cm, top: 2.1cm, bottom: 2.0cm), numbering: "1", footer-descent: 35%)
 #set text(font: "Libertinus Serif", size: 10.4pt, lang: "en", region: "GB")
 #set par(justify: true, leading: 0.62em, spacing: 0.85em)
@@ -29,7 +29,7 @@
 #v(-0.5em)
 #text(size: 12pt, fill: luma(60))[A replication and stress test of Gohl and Schrauth (2024)]
 #v(-0.3em)
-#text(size: 9.5pt, fill: luma(90))[24 December 2026]
+#text(size: 9.5pt, fill: luma(90))[Kamal Marandskiy, 24 December 2026]
 
 #block(fill: rgb("#eef4fb"), inset: 11pt, radius: 3pt, width: 100%)[
   *Summary.* From June to August 2022, a €9 monthly ticket covered local and regional public transport in all of Germany. Gohl and Schrauth estimate that an index of air pollution at traffic stations fell by about #n.headline.percent in the ticket’s first month. This report reproduces their result, rebuilds their data from public sources and tests what the result can bear.
