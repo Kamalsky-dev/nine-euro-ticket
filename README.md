@@ -31,7 +31,7 @@ Results that were not planned are labelled in each note.
 
 ## Run it
 
-This needs Python 3.12 and the authors' `.dta` files from Mendeley in `third_party/gohl_schrauth_2024/dta/`. From the repository root in PowerShell:
+This needs Python 3.12. From the repository root in PowerShell:
 
 ```powershell
 py -3.12 -m venv .venv
@@ -39,7 +39,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pytest
 ```
 
-The data downloads, rebuilds and later analyses are described in [docs/reproduce.md](docs/reproduce.md).
+Without the data, `pytest` checks the stored results and the report and skips the rest. To repeat the 57 regressions, first put the authors' three `.dta` files from [Mendeley](https://doi.org/10.17632/hvk9hknxcm.1) in `third_party/gohl_schrauth_2024/dta/`. The other downloads, rebuilds and analyses are described in [docs/reproduce.md](docs/reproduce.md).
 
 | Path | Contents |
 |---|---|
@@ -48,11 +48,13 @@ The data downloads, rebuilds and later analyses are described in [docs/reproduce
 | `tests/` | Checks against the archive and between implementations |
 | `data/` | Hashes and URLs of the downloaded data, which are not in Git, and the school-holiday dates |
 | `pilot/` | The first pilot, kept unchanged ([README](pilot/README.md)) |
-| `third_party/` | The authors' code and archived tables, unchanged |
+| `third_party/` | The authors' code and archived tables, unchanged ([README](third_party/README.md)) |
 
 ## Credit and licences
+
+The code and text of this project are under the [MIT licence](LICENSE). It does not cover the authors' files in `third_party/`, or data and measured values from the sources below, such as those in `pilot/`, `data/` and some files in `results/`. Those keep their own terms.
 
 - **Gohl and Schrauth's replication package.** Niklas Gohl and Philipp Schrauth (2024), replication package, [Mendeley Data V1](https://doi.org/10.17632/hvk9hknxcm.1), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Their files in `third_party/` are unchanged. This project's changes are filtering, format conversion, extraction of the table targets, and reimplementations in Python and R.
 - **UBA air-quality data.** Hourly data come from the German Environment Agency, "Umweltbundesamt mit Daten der Messnetze der Länder und des Bundes" ([data and API](https://luftdaten.umweltbundesamt.de/en), [terms of use](https://luftdaten.umweltbundesamt.de/en/disclaimer-privacy-policy-and-copyright)). This project reshapes and summarises them.
 - **DWD weather data.** Daily station observations come from the Deutscher Wetterdienst, Climate Data Center ([data](https://opendata.dwd.de/climate_environment/CDC/), [CC BY 4.0](https://opendata.dwd.de/climate_environment/CDC/Terms_of_use.txt)). This project matches, fills and reshapes them.
-- **Data for other years.** Hourly pollution data come from the European Environment Agency's [Air Quality download service](https://eeadmz1-downloads-webapp.azurewebsites.net/), as reported by Germany. School holidays come from the [Kultusministerkonferenz](https://www.kmk.org/service/ferienregelung.html), and fuel prices from the European Commission's Weekly Oil Bulletin.
+- **Data for other years.** Hourly pollution data come from the European Environment Agency's [Air Quality download service](https://eeadmz1-downloads-webapp.azurewebsites.net/), as reported by Germany ([terms](https://www.eea.europa.eu/en/legal-notice)). School holidays come from the [Kultusministerkonferenz](https://www.kmk.org/service/ferienregelung.html), and fuel prices from the European Commission's [Weekly Oil Bulletin](https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en) ([CC BY 4.0](https://commission.europa.eu/legal-notice_en)). Only the holiday dates and results computed from these data are included here.

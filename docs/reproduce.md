@@ -2,9 +2,15 @@
 
 All commands run from the repository root in PowerShell. Each analysis can be run on its own once the steps it names are done. The stored results in `results/` can be read without running anything.
 
+The commands that start with `python.exe -m nine_euro` need this setting once in every new PowerShell window:
+
+```powershell
+$env:PYTHONPATH = "src"
+```
+
 ## Run the replication
 
-This needs Python 3.12 and the authors' `.dta` files from Mendeley in `third_party/gohl_schrauth_2024/dta/`. From the repository root in PowerShell:
+This needs Python 3.12 and the authors' three `.dta` files from [Mendeley](https://doi.org/10.17632/hvk9hknxcm.1) in `third_party/gohl_schrauth_2024/dta/`. Tests whose data are missing are skipped. From the repository root in PowerShell:
 
 ```powershell
 py -3.12 -m venv .venv
@@ -19,7 +25,6 @@ The R implementation needs R 4.6 and is described in [docs/replication.md](repli
 The rebuild reads UBA's hourly data from `data/raw/uba/`, which is not in Git. `data/uba_manifest.csv` records the SHA-256 of every response used here, and the rebuild stops if a file does not match. To download the data again, move the manifest aside first; the downloader then writes a new one. UBA revises its data, so a new download can differ from the one used here, and comparing the two manifests shows which files changed. From the repository root in PowerShell:
 
 ```powershell
-$env:PYTHONPATH = "src"
 .\.venv\Scripts\python.exe -m nine_euro.uba_download
 .\.venv\Scripts\python.exe -m nine_euro.rebuild
 ```
